@@ -132,6 +132,15 @@
       ]
     },
     {
+      "name": "Kite MCP",
+      "url": "https://github.com/kitedotnew/kite-agent-plugins",
+      "description": "Hosted MCP server for Kite (kite.new), a collaborative design canvas where agents create and edit frames, text, components and auto layout in the same file a team edits",
+      "tags": [
+        "design"
+      ],
+      "official": true
+    },
+    {
       "name": "Blender MCP",
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "description": "Controls Blender 3D scenes from an LLM client",
