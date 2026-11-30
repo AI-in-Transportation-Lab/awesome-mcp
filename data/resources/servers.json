@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Worklittle Jobs",
+      "url": "https://github.com/worklittle/jobs-mcp",
+      "description": "Official remote server to search 7.5M+ open jobs from company career pages by title, location, salary and visa sponsorship, and apply to them for the user from their connected Worklittle account",
+      "tags": [
+        "jobs",
+        "remote"
+      ],
+      "official": true
     }
   ]
 }
