@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**694** preprints · **532** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**694** preprints · **532** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -139,6 +139,7 @@ MCP servers that expose tools, resources and prompts for real systems
 | [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) | HashiCorp's server for the Terraform registry and workspaces | **official** `devops` |
 | [Stripe agent toolkit](https://github.com/stripe/ai) | Stripe's tools for AI agents, including an MCP server for payments APIs | **official** `payments` |
 | [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) | Gives coding agents Figma layout and style information | `design` |
+| [Kite MCP](https://github.com/kitedotnew/kite-agent-plugins) | Hosted MCP server for Kite (kite.new), a collaborative design canvas where agents create and edit frames, text, components and auto layout in the same file a team edits | **official** `design` |
 | [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | Controls Blender 3D scenes from an LLM client | `3d` |
 | [ROS MCP Server](https://github.com/robotmcp/ros-mcp-server) | Connects LLMs to ROS and ROS 2 robots through MCP | `robotics` `transportation` |
 | [lit-mcp](https://github.com/gauravfs-14/lit-mcp) | Academic literature search across databases, for LLM-assisted literature reviews | `research` |
