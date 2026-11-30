@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**686** preprints · **526** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**694** preprints · **532** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,18 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 686 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 694 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-11-27 | [Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools](https://arxiv.org/abs/2611.37276) | Dominik Mair, Daniel Baumgarten |
+| 2026-11-26 | [Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools](https://arxiv.org/abs/2611.36609) | Md Nazrul Huda Shanto, Paritosh Ramanan |
+| 2026-11-26 | [Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools](https://arxiv.org/abs/2611.36552) | Mingming Zha, Ying Li, Yuan Tian et al. |
+| 2026-11-26 | [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](https://arxiv.org/abs/2611.35948) | Boyang Ma, XueLong Dai, Minghui Xu et al. |
+| 2026-11-26 | [WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation](https://arxiv.org/abs/2611.35783) | Martin Lukasiewycz |
+| 2026-11-25 | [Capturing Design Intent Before The Code](https://arxiv.org/abs/2611.35056) | Jens Krijgsman, Gideon Maillette de Buy Wenniger, Clara Maathuis |
+| 2026-11-25 | [Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments](https://arxiv.org/abs/2611.34254) | Yinjun Liu, Xinye Li, Ruisen Peng et al. |
+| 2026-11-25 | [Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol](https://arxiv.org/abs/2611.33926) | Yusong Han, Ryosuke Uzuoka, Kyohei Ueda |
 | 2026-11-23 | [LimoBench: How Street Smart Are Large Language Models?](https://arxiv.org/abs/2611.31682) | Gautam Choudhary, Jack Peng, Udesh Kumarasinghe et al. |
 | 2026-11-22 | [EMIP: Embodied Multi-Party Interaction Platform](https://arxiv.org/abs/2611.29333) | Koichiro Terao, Rikunari Sagara, Moe Nagao et al. |
 | 2026-11-22 | [IteraSong: LLM-Guided Iterative Symbolic Music Creation in a Web DAW](https://arxiv.org/abs/2611.29225) | Di Lu, Xinran Zhang, Yan Gao et al. |
@@ -67,23 +75,18 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-11-18 | [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) | Meenakshi Rajpurohit, Anna Phan, Ravikumar Komandur Narayanan et al. |
 | 2026-11-17 | [Foundation Model-Driven Agentic AI for 6G](https://arxiv.org/abs/2611.23494) | Mohammad Ghassemi, Han Zhang, Akram Bin Sediq et al. |
 | 2026-11-16 | [When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents](https://arxiv.org/abs/2611.21577) | Zeynab Anbiaee, Sajjad Dadkhah, Ali A. Ghorbani |
-| 2026-11-16 | [Experience Rot: Experienced Agents Fail Where Novices Succeed](https://arxiv.org/abs/2611.20922) | Zhen Xu, Hang Yin, Zitao Zhang et al. |
-| 2026-11-15 | [Type-Confusion Security](https://arxiv.org/abs/2611.20298) | Silei Ren, Hanxi Chen, Suraaj Kanniwadi et al. |
-| 2026-11-14 | [Do Rule-Based Tools Help LLMs Translate Endangered Uralic Languages in the Prompt or over MCP?](https://arxiv.org/abs/2611.19439) | Iaroslav Chelombitko, Mika Hämäläinen |
-| 2026-11-14 | [Beyond Plain MCP: Do Decision Models and Code Mode Make Tool Use Cheaper and Faster?](https://arxiv.org/abs/2611.19123) | Abhishek Rai |
-| 2026-11-12 | [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) | Pranay Gupta, Deepanshu Rohilla |
-| 2026-11-11 | [ProdPilot: A Layered Model Context Protocol System for Automated Production Readiness and Deployment of Vibe-Coded Projects](https://arxiv.org/abs/2611.17381) | Muhammad Sudais Khalid, Muhammad Junaid Asif, Rehan Naveed Abbasi et al. |
-| 2026-11-11 | [SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol](https://arxiv.org/abs/2611.15680) | Ameen Izhac, Nobuko Yoshida, Ronald Clark |
-| 2026-11-10 | [OverServe: Resource Amplification Attacks on SaaS Agents via Tool--Prompt Co-Design](https://arxiv.org/abs/2611.14808) | Ruiheng Yu, Oteo Mamo, Siyu Gan et al. |
 
-<sub>Last updated 2026-11-25.</sub>
+<sub>Last updated 2026-11-30.</sub>
 
 ## Latest published papers
 
-Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 526 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 532 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Venue |
 | --- | --- | --- |
+| 2026-11-27 | [БЕЗПЕКА MCP-СЕРВЕРІВ: ПРИНЦИПИ РОЗМЕЖУВАННЯ ДОСТУПУ ТА ЗАХИСТ ВІД АТАК](https://doi.org/10.36074/grail-of-science.27.11.2026.104) | ГРААЛЬ НАУКИ |
+| 2026-11-25 | [Human–Agent Collaboration in CAD-to-Revit Reconstruction: An MCP-Based Framework and Case Study](https://doi.org/10.3390/buildings16234723) | Buildings |
+| 2026-11-24 | [Azure Functions as Scalable Agent MCP Tools: Architecture and Model-Based Evaluation of Elastic, Serverless Tool Invocation for AI Agents](https://doi.org/10.5120/ijcaf628698ff2b2) | International Journal of Computer Applications |
 | 2026-11-23 | [A Multilingual Security Benchmark for Indirect Prompt Injection in a Local Model Context Protocol File‐Summarization Workflow](https://doi.org/10.1002/spy2.70272) | Security and Privacy |
 | 2026-11-22 | [Fully automated safety monitoring via sensor-based agentic LLM with Model Context Protocol](https://doi.org/10.1016/j.autcon.2026.107392) | Automation in Construction |
 | 2026-11-21 | [Beyond Jenkins Logs: Benchmarking MCP-Enabled AI for Root-Cause Analysis and Remediation in Enterprise CI/CD](https://openalex.org/W7238546181) | International Journal of Business & Computational Science |
@@ -91,9 +94,6 @@ Journal and conference papers found through [OpenAlex](https://openalex.org), ne
 | 2026-11-14 | [MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study](https://doi.org/10.1145/3847352.3848107) | ACM Workshop on Artificial Intelligence and Security (AISec) |
 | 2026-11-14 | [POSTER: From Signals to Risk: Taxonomy-Guided Mapping of Security-Relevant Signals in Open-Source MCP Servers](https://doi.org/10.1145/3830454.3846460) | ACM SIGSAC Conference on Computer and Communications Security (CCS) |
 | 2026-11-10 | [Tool-augmented LLMs for chemical engineering: A model-source-driven MCP framework for membrane process simulation](https://doi.org/10.1016/j.cherd.2026.11.026) | Chemical Engineering Research and Design |
-| 2026-11-09 | [Directional Contract Transition Revalidation for Model Context Protocol Tools: An Approval Continuity Framework for Evolving Agent Capabilities](https://doi.org/10.3390/fi18110615) | Future Internet |
-| 2026-11-07 | [Finlet AI: An Evidence-Driven Multi-Agent Financial Intelligence Platform Using Model Context Protocol and Deterministic Risk Governance](https://doi.org/10.48175/ijarsct-40710) | International Journal of Advanced Research in Science Communication and Technology |
-| 2026-11-07 | [MULTI-AGENT COORDINATION AND DISCOVERY USING MODEL CONTEXT PROTOCOL](https://doi.org/10.62441/actainnovations.vi.3587) | Acta Innovations |
 
 ## Survey references
 

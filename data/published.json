@@ -1,5 +1,58 @@
 [
   {
+    "id": "W7240222109",
+    "title": "БЕЗПЕКА MCP-СЕРВЕРІВ: ПРИНЦИПИ РОЗМЕЖУВАННЯ ДОСТУПУ ТА ЗАХИСТ ВІД АТАК",
+    "authors": [
+      "Андрій Євгенович Панкратович"
+    ],
+    "published": "2026-11-27",
+    "venue": "ГРААЛЬ НАУКИ",
+    "type": "article",
+    "url": "https://doi.org/10.36074/grail-of-science.27.11.2026.104",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-11-30",
+    "topics": []
+  },
+  {
+    "id": "W7239816560",
+    "title": "Human–Agent Collaboration in CAD-to-Revit Reconstruction: An MCP-Based Framework and Case Study",
+    "authors": [
+      "Guangyao Zhang",
+      "Bojin Hao",
+      "Wenliang Ma",
+      "Lingxin Zeng",
+      "Jiaomei Wang",
+      "Qiuya Liu",
+      "Sijin Zhu",
+      "Shangfei Yang",
+      "Qikai Yang"
+    ],
+    "published": "2026-11-25",
+    "venue": "Buildings",
+    "type": "article",
+    "url": "https://doi.org/10.3390/buildings16234723",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-11-30",
+    "topics": []
+  },
+  {
+    "id": "W7239766195",
+    "title": "Azure Functions as Scalable Agent MCP Tools: Architecture and Model-Based Evaluation of Elastic, Serverless Tool Invocation for AI Agents",
+    "authors": [
+      "Roshan Kumar Choudhary"
+    ],
+    "published": "2026-11-24",
+    "venue": "International Journal of Computer Applications",
+    "type": "article",
+    "url": "https://doi.org/10.5120/ijcaf628698ff2b2",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-11-30",
+    "topics": []
+  },
+  {
     "id": "W7239350100",
     "title": "A Multilingual Security Benchmark for Indirect Prompt Injection in a Local Model Context Protocol File‐Summarization Workflow",
     "authors": [
@@ -214,6 +267,21 @@
     "topics": []
   },
   {
+    "id": "W7239600223",
+    "title": "Natural language querying of RDF-based process models through an MCP interaction using Codex and GraphDB tools",
+    "authors": [
+      "Damaris-Naomi Dolha"
+    ],
+    "published": "2026-11-05",
+    "venue": "CEUR Workshop Proceedings",
+    "type": "conference-paper",
+    "url": "https://openalex.org/W7239600223",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-11-30",
+    "topics": []
+  },
+  {
     "id": "W7168413686",
     "title": "Confused Deputy Attack against Model Context Protocol",
     "authors": [
@@ -278,7 +346,7 @@
     "title": "An MCP-style modular multi-view RAG-fusion method for question answering over HAZOP reports",
     "authors": [
       "Shuo Guo",
-      "YUCHI LIU",
+      "Yuchi Liu",
       "Yue Hong"
     ],
     "published": "2026-11-01",
@@ -310,21 +378,6 @@
       "robotics",
       "industrial"
     ]
-  },
-  {
-    "id": "W7221173968",
-    "title": "ZERO TRUST FOR MCP-CONNECTED ENTERPRISE AI AGENTS",
-    "authors": [
-      "Adedamola Abiodun Solanke"
-    ],
-    "published": "2026-10-31",
-    "venue": "World Journal of Advanced Engineering Technology and Sciences",
-    "type": "article",
-    "url": "https://doi.org/10.30574/wjaets.2026.21.1.0467",
-    "openAccess": true,
-    "citedBy": 0,
-    "added": "2026-11-25",
-    "topics": []
   },
   {
     "id": "W7225034338",
@@ -609,7 +662,7 @@
       "Álvaro Michelena",
       "Daniel Rodríguez Olmo",
       "Esteban Jove",
-      "JOSE LUIS CALVO  ROLLE"
+      "Jose Luis Calvo  Rolle"
     ],
     "published": "2026-10-08",
     "venue": "Simposios del Comité Español de Automática (CEA)",
@@ -621,12 +674,27 @@
     "topics": []
   },
   {
+    "id": "W7221173968",
+    "title": "ZERO TRUST FOR MCP-CONNECTED ENTERPRISE AI AGENTS",
+    "authors": [
+      "Adedamola Abiodun Solanke"
+    ],
+    "published": "2026-10-08",
+    "venue": "World Journal of Advanced Engineering Technology and Sciences",
+    "type": "article",
+    "url": "https://doi.org/10.30574/wjaets.2026.21.1.0467",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-11-25",
+    "topics": []
+  },
+  {
     "id": "W7220867526",
     "title": "stMCP: spatial transcriptomics with a Model Context Protocol server",
     "authors": [
       "Jordan J. Smith",
       "Xi Wang",
-      "M.T. McPheeters",
+      "Matthew T. McPheeters",
       "Made Airanthi K. Widjaja‐Adhi",
       "Sejiro Littleton",
       "Daniel R. Saban",
@@ -638,7 +706,7 @@
     "type": "article",
     "url": "https://doi.org/10.1186/s12859-026-06693-9",
     "openAccess": true,
-    "citedBy": 2,
+    "citedBy": 3,
     "added": "2026-11-25",
     "topics": []
   },
@@ -647,7 +715,7 @@
     "title": "The next generation of business intelligence: Large language models, model context protocol, and enterprise Bedrock",
     "authors": [
       "Blerim Emruli",
-      "Guido Geerts",
+      "Guido L. Geerts",
       "Daniel E. O’Leary"
     ],
     "published": "2026-10-07",
@@ -731,6 +799,23 @@
     "openAccess": true,
     "citedBy": 2,
     "added": "2026-11-25",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "W7138866253",
+    "title": "MCPCommerce: Designing a Secure Multi-Tenant MCP Gateway for Natural Language E-Commerce Operations",
+    "authors": [
+      "Venkata Sai Roshan Goli"
+    ],
+    "published": "2026-10-01",
+    "venue": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/smc63593.2026.11788179",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-11-30",
     "topics": [
       "security"
     ]
@@ -885,6 +970,25 @@
     "topics": []
   },
   {
+    "id": "W7239829863",
+    "title": "MCP-Guard: Detecting and Governing High-Risk Startup Semantics in Project-Level MCP Configurations",
+    "authors": [
+      "Yudong Huang",
+      "Yisen Wang",
+      "Jiajun Du",
+      "Tianchan Yang",
+      "Zirui Jiang"
+    ],
+    "published": "2026-10-01",
+    "venue": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/smc63593.2026.11789125",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-11-30",
+    "topics": []
+  },
+  {
     "id": "W7134266029",
     "title": "Real Faults in Model Context Protocol (MCP) Software: a Comprehensive Taxonomy",
     "authors": [
@@ -958,7 +1062,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.48550/arxiv.2606.02470",
     "openAccess": true,
-    "citedBy": 6,
+    "citedBy": 7,
     "added": "2026-11-25",
     "topics": [
       "benchmark"
@@ -1037,7 +1141,7 @@
     "type": "article",
     "url": "https://doi.org/10.1016/j.jisa.2026.104645",
     "openAccess": true,
-    "citedBy": 48,
+    "citedBy": 49,
     "added": "2026-11-25",
     "topics": [
       "security",
@@ -1130,7 +1234,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1042,
+    "citedBy": 1064,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1356,11 +1460,11 @@
       "W.R. Green",
       "S Philbrook",
       "N. Molina",
-      "R. McBeth"
+      "Rafe McBeth"
     ],
     "published": "2026-09-01",
     "venue": "International Journal of Radiation Oncology*Biology*Physics",
-    "type": "article",
+    "type": "conference-abstract",
     "url": "https://doi.org/10.1016/j.ijrobp.2026.06.1862",
     "openAccess": false,
     "citedBy": 0,

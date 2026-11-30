@@ -1,9 +1,17 @@
 # Preprints
 
-686 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+694 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## November 2026 (40)
+## November 2026 (48)
 
+- [Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools](https://arxiv.org/abs/2611.37276) · Dominik Mair, Daniel Baumgarten
+- [Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools](https://arxiv.org/abs/2611.36609) · Md Nazrul Huda Shanto, Paritosh Ramanan
+- [Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools](https://arxiv.org/abs/2611.36552) · Mingming Zha, Ying Li, Yuan Tian et al.
+- [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](https://arxiv.org/abs/2611.35948) · Boyang Ma, XueLong Dai, Minghui Xu et al.
+- [WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation](https://arxiv.org/abs/2611.35783) · Martin Lukasiewycz
+- [Capturing Design Intent Before The Code](https://arxiv.org/abs/2611.35056) · Jens Krijgsman, Gideon Maillette de Buy Wenniger, Clara Maathuis
+- [Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments](https://arxiv.org/abs/2611.34254) · Yinjun Liu, Xinye Li, Ruisen Peng et al.
+- [Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol](https://arxiv.org/abs/2611.33926) · Yusong Han, Ryosuke Uzuoka, Kyohei Ueda
 - [LimoBench: How Street Smart Are Large Language Models?](https://arxiv.org/abs/2611.31682) · Gautam Choudhary, Jack Peng, Udesh Kumarasinghe et al.
 - [EMIP: Embodied Multi-Party Interaction Platform](https://arxiv.org/abs/2611.29333) · Koichiro Terao, Rikunari Sagara, Moe Nagao et al.
 - [IteraSong: LLM-Guided Iterative Symbolic Music Creation in a Web DAW](https://arxiv.org/abs/2611.29225) · Di Lu, Xinran Zhang, Yan Gao et al.

@@ -1,9 +1,12 @@
 # Published papers
 
-526 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+532 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## November 2026 (17)
+## November 2026 (21)
 
+- [БЕЗПЕКА MCP-СЕРВЕРІВ: ПРИНЦИПИ РОЗМЕЖУВАННЯ ДОСТУПУ ТА ЗАХИСТ ВІД АТАК](https://doi.org/10.36074/grail-of-science.27.11.2026.104) · ГРААЛЬ НАУКИ
+- [Human–Agent Collaboration in CAD-to-Revit Reconstruction: An MCP-Based Framework and Case Study](https://doi.org/10.3390/buildings16234723) · Buildings
+- [Azure Functions as Scalable Agent MCP Tools: Architecture and Model-Based Evaluation of Elastic, Serverless Tool Invocation for AI Agents](https://doi.org/10.5120/ijcaf628698ff2b2) · International Journal of Computer Applications
 - [A Multilingual Security Benchmark for Indirect Prompt Injection in a Local Model Context Protocol File‐Summarization Workflow](https://doi.org/10.1002/spy2.70272) · Security and Privacy
 - [Fully automated safety monitoring via sensor-based agentic LLM with Model Context Protocol](https://doi.org/10.1016/j.autcon.2026.107392) · Automation in Construction
 - [Beyond Jenkins Logs: Benchmarking MCP-Enabled AI for Root-Cause Analysis and Remediation in Enterprise CI/CD](https://openalex.org/W7238546181) · International Journal of Business & Computational Science
@@ -16,15 +19,15 @@
 - [MULTI-AGENT COORDINATION AND DISCOVERY USING MODEL CONTEXT PROTOCOL](https://doi.org/10.62441/actainnovations.vi.3587) · Acta Innovations
 - [Toward Research Knowledge Graphs for AI Agents: Automatic Metadata Extraction from Research Notes Using Japanese Open LLMs and the Model Context Protocol — A Proof of Concept on GakuNin RDM](https://openalex.org/W7239683516) · CEUR Workshop Proceedings
 - [MediFlow: MCP-Based Healthcare Workflow Orchestration System](https://doi.org/10.55248/gengpi.07.1126.36041) · International Journal of Research Publication and Reviews
+- [Natural language querying of RDF-based process models through an MCP interaction using Codex and GraphDB tools](https://openalex.org/W7239600223) · CEUR Workshop Proceedings
 - [Confused Deputy Attack against Model Context Protocol](https://doi.org/10.1145/3830467) · ACM Transactions on Software Engineering and Methodology
 - [Argument-Aware Runtime Least-Privilege Enforcement Against Tool-Poisoning-Induced Actions in MCP-Based Agentic Systems](https://doi.org/10.3390/fi18110606) · Future Internet
 - [Enabling Large Model Inference in Dynamic and Heterogeneous Mobile Robots by Incorporating Collaborative Inference and Model Context Protocol](https://doi.org/10.3390/s26216976) · Sensors
 - [An MCP-style modular multi-view RAG-fusion method for question answering over HAZOP reports](https://doi.org/10.1088/2631-8695/aebaee) · Engineering Research Express
 - [Industrial Model Context Protocol (I-MCP): LLM-enabled conversational robotics for next-generation manufacturing systems](https://doi.org/10.1016/j.jii.2026.101236) · Journal of Industrial Information Integration
 
-## October 2026 (31)
+## October 2026 (33)
 
-- [ZERO TRUST FOR MCP-CONNECTED ENTERPRISE AI AGENTS](https://doi.org/10.30574/wjaets.2026.21.1.0467) · World Journal of Advanced Engineering Technology and Sciences
 - [Evaluating Security and Reliability of Stateless Model Context Protocol Gateways](https://doi.org/10.32996/jcsts.2026.8.7) · Journal of Computer Science and Technology Studies
 - [Development of MCP-Based Natural-Language Simulation System for Mine-Truck Dispatch Analysis](https://doi.org/10.32390/ksmer.2026.63.5.586) · Journal of the Korean Society of Mineral and Energy Resources Engineers
 - [An Intelligent Workflow for Two-Dimensional Magnetotelluric Inversion Using the Model Context Protocol](https://doi.org/10.32390/ksmer.2026.63.5.526) · Journal of the Korean Society of Mineral and Energy Resources Engineers
@@ -41,12 +44,14 @@
 - [Technē: A Deterministic Craft Layer for Model Context Protocol Servers, Grounded in LLM-Authored X3D](https://doi.org/10.1145/3822516.3834883) · international conference on 3D web technology
 - [Hard-KLAIM: Hardening MCP-enabled agentic workflows with a locality-aware type-and-effect system for trace safety](https://doi.org/10.1016/j.jlamp.2026.101191) · Journal of Logical and Algebraic Methods in Programming
 - [Integraci´on de agentes basados en modelos de lenguaje en sistemas SCADA mediante el protocolo MCP: arquitectura y consideraciones de dise˜no](https://doi.org/10.64117/simposioscea.v2i3.229) · Simposios del Comité Español de Automática (CEA)
+- [ZERO TRUST FOR MCP-CONNECTED ENTERPRISE AI AGENTS](https://doi.org/10.30574/wjaets.2026.21.1.0467) · World Journal of Advanced Engineering Technology and Sciences
 - [stMCP: spatial transcriptomics with a Model Context Protocol server](https://doi.org/10.1186/s12859-026-06693-9) · BMC Bioinformatics
 - [The next generation of business intelligence: Large language models, model context protocol, and enterprise Bedrock](https://doi.org/10.1177/20438869261489086) · Journal of Information Technology Teaching Cases
 - [ARGUS: An MCP-Based Agentic LLM Architecture for Distribution Grid Decision Support](https://doi.org/10.3390/computers15100680) · Computers
 - [Assessing the Impact of MCP-Augmented LLMs in MDE Tasks: A Quantitative Comparative Evaluation Framework on Fault Tree Modeling and Analysis Through Petri Nets](https://doi.org/10.1145/3837062.3839378) · ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS)
 - [Realizing a Model Context Protocol (MCP) Server for the Graphical Language Server Platform (GLSP)](https://doi.org/10.1145/3822455.3830317) · ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS)
 - [MCP-in-SOS: Measuring the Security Posture of Open-Source MCP Servers](https://doi.org/10.1109/icnp70509.2026.11782993) · IEEE International Conference on Network Protocols (ICNP)
+- [MCPCommerce: Designing a Secure Multi-Tenant MCP Gateway for Natural Language E-Commerce Operations](https://doi.org/10.1109/smc63593.2026.11788179) · Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics
 - [FATB and LinTS: reinforcement learning-based multi-agent coordination within the model context protocol](https://doi.org/10.1049/icp.2026.3773) · IET conference proceedings.
 - [Automated Implementation of Penetration Testing Framework using Model Context Protocol](https://doi.org/10.1109/icimia69818.2026.11744861) · International Conference on Innovative Mechanisms for Industry Applications
 - [Grounded AI tutoring for chemical engineering: Coupling LLMs and validated numerical simulators via the Model Context Protocol](https://doi.org/10.1016/j.ece.2026.100522) · Education for Chemical Engineers
@@ -55,6 +60,7 @@
 - [MCP as a Standardized Agent Boundary for Retrofitting Heterogeneous, Sovereignty-Preserving Cybersecurity Tooling](https://doi.org/10.1109/cloudcom71355.2026.00072) · IEEE International Conference on Cloud Computing Technology and Science
 - [A Scalable Context-Aware Decentralized Coordination Framework for Multi-UAV Swarms Using Model Context Protocol and Reinforcement Learning](https://doi.org/10.1109/spices70425.2026.11789464) · IEEE International Conference on Signal Processing, Informatics, Communication and Energy Systems (SPICES)
 - [An Offline-First Voice AI Assistant with MCP-Style Dynamic Tool Invocation for Real-Time Information Retrieval](https://doi.org/10.1109/iceca70594.2026.11790177) · International Conference on Electronics, Communication and Aerospace Technology (ICECA)
+- [MCP-Guard: Detecting and Governing High-Risk Startup Semantics in Project-Level MCP Configurations](https://doi.org/10.1109/smc63593.2026.11789125) · Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics
 
 ## September 2026 (38)
 
