@@ -68,6 +68,14 @@
       "tags": [
         "list"
       ]
+    },
+    {
+      "name": "Lordevo Agent Directory",
+      "url": "https://lordevo.com/agents",
+      "description": "Searchable directory of remote MCP servers and x402 pay-per-call APIs with its own uptime and price checks, also queryable through a read-only MCP server at https://lordevo.com/mcp",
+      "tags": [
+        "registry"
+      ]
     }
   ]
 }

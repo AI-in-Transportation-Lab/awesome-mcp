@@ -266,6 +266,7 @@ Where to find more servers and clients
 | [awesome-mcp-servers (wong2)](https://github.com/wong2/awesome-mcp-servers) | Curated list of MCP servers | `list` |
 | [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) | Collection of MCP clients | `list` |
 | [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | Collection of remote MCP servers | `list` |
+| [Lordevo Agent Directory](https://lordevo.com/agents) | Searchable directory of remote MCP servers and x402 pay-per-call APIs with its own uptime and price checks, also queryable through a read-only MCP server at https://lordevo.com/mcp | `registry` |
 
 ## Benchmark and reference server
 
