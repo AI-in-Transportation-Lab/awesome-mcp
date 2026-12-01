@@ -1,9 +1,14 @@
 # Preprints
 
-694 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+699 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## November 2026 (48)
+## November 2026 (53)
 
+- [Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions](https://arxiv.org/abs/2611.41880) · Ziyuan Wang, Genliang Zhu, Xiaobo Chen et al.
+- [One Policy, Four Interception Points: Differential Testing of Agent Governance](https://arxiv.org/abs/2611.40820) · Animesh Shaw
+- [A Data-Isolated Agent Harness for Analytical Workflows](https://arxiv.org/abs/2611.39978) · Fredrik A. Dahl
+- [Suzuri: A Local-First, AI-Native Research Development Environment](https://arxiv.org/abs/2611.39125) · Harry Jiannan Wang
+- [Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation](https://arxiv.org/abs/2611.39113) · Mina Taraghi, Mohammad Mehdi Morovati, Foutse Khomh
 - [Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools](https://arxiv.org/abs/2611.37276) · Dominik Mair, Daniel Baumgarten
 - [Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools](https://arxiv.org/abs/2611.36609) · Md Nazrul Huda Shanto, Paritosh Ramanan
 - [Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools](https://arxiv.org/abs/2611.36552) · Mingming Zha, Ying Li, Yuan Tian et al.

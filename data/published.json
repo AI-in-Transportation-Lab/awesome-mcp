@@ -270,7 +270,7 @@
     "id": "W7239600223",
     "title": "Natural language querying of RDF-based process models through an MCP interaction using Codex and GraphDB tools",
     "authors": [
-      "Damaris-Naomi Dolha"
+      "Damaris Naomi Dolha"
     ],
     "published": "2026-11-05",
     "venue": "CEUR Workshop Proceedings",
@@ -388,7 +388,7 @@
     "published": "2026-10-31",
     "venue": "Journal of Computer Science and Technology Studies",
     "type": "article",
-    "url": "https://doi.org/10.32996/jcsts.2026.8.7",
+    "url": "https://openalex.org/W7225034338",
     "openAccess": true,
     "citedBy": 0,
     "added": "2026-11-25",
@@ -456,7 +456,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 32,
+    "citedBy": 35,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -514,7 +514,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 41,
+    "citedBy": 43,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1234,7 +1234,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1064,
+    "citedBy": 1076,
     "added": "2026-11-25",
     "topics": [
       "security"

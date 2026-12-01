@@ -28,7 +28,7 @@
 
 ## October 2026 (33)
 
-- [Evaluating Security and Reliability of Stateless Model Context Protocol Gateways](https://doi.org/10.32996/jcsts.2026.8.7) · Journal of Computer Science and Technology Studies
+- [Evaluating Security and Reliability of Stateless Model Context Protocol Gateways](https://openalex.org/W7225034338) · Journal of Computer Science and Technology Studies
 - [Development of MCP-Based Natural-Language Simulation System for Mine-Truck Dispatch Analysis](https://doi.org/10.32390/ksmer.2026.63.5.586) · Journal of the Korean Society of Mineral and Energy Resources Engineers
 - [An Intelligent Workflow for Two-Dimensional Magnetotelluric Inversion Using the Model Context Protocol](https://doi.org/10.32390/ksmer.2026.63.5.526) · Journal of the Korean Society of Mineral and Energy Resources Engineers
 - [Prospects for transforming user experience in web interfaces with ai assistants based on the Model Context Protocol](https://doi.org/10.32743/unitech.2026.151.10.23574) · Universum Technical sciences

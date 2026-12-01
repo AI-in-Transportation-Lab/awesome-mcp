@@ -1,5 +1,82 @@
 [
   {
+    "id": "2611.41880",
+    "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
+    "authors": [
+      "Ziyuan Wang",
+      "Genliang Zhu",
+      "Xiaobo Chen",
+      "Chu Wang"
+    ],
+    "published": "2026-11-30",
+    "category": "cs.CR",
+    "summary": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover request and one legacy initialize request, without credentials or tool invocation. We classify the evidence exposed by each selected endpoint as legacy-observed-only, dual-era, modern-observed-only, or era-unobservable. Among era-observable entries, the legacy-observed-only share is 0.797 in October and 0.729 in November; a domain-cluster sensitivity interval for the November entry-weighted share is [0.592, 0.824]. Of 422 entries that are legacy-observed-only in October and era-observable at both dates, 27 show an observed transition to dual-era evidence. This entry-level transition is concentrated: 16 occur under one domain, and 17 begin with an HTTP 401 response to modern discovery. A conservative sensitivity analysis restricted to the 386 eligible pairs with baseline-observable modern discovery yields 10 newly observed modern-interface transitions. The study estimates endpoint-response compatibility behavior, separating protocol-era visibility from release provenance. For clients seeking broad reach across the sampled population, the observed prevalence supports retaining legacy initialization fallback. An earlier preprint probed the same registry four weeks after the revision (Sunkavalli, 2026); both studies find legacy-observed-only behavior dominant. Data and code are public.",
+    "url": "https://arxiv.org/abs/2611.41880",
+    "added": "2026-12-01",
+    "topics": []
+  },
+  {
+    "id": "2611.40820",
+    "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
+    "authors": [
+      "Animesh Shaw"
+    ],
+    "published": "2026-11-30",
+    "category": "cs.CR",
+    "summary": "Governance layers for AI agents decide, before an agent's action runs, whether it may run, and record why. They can sit at four interception points: inside the agent's process (through a software development kit, SDK), in front of a Model Context Protocol (MCP) server, on the network path (egress proxy), or in a coding agent's pre-tool hook. Operators expect one policy to mean the same thing at all four. We test this on one system, Oathpost, whose four interception points call one policy decision point (PDP) that cross-checks two policy engines. We replay its test cases and 1,360 generated cases through all four, and measure how well its tests detect faults, using 30 injected front-end fault runs, 149 mutants of front-end code and 350 mutants of the engines. Wherever an interception point could carry a case, its decision, rule verdicts and audit record equalled the SDK path's (1,865 comparisons per run), except for one defect that the generated cases found: for an integer argument of magnitude 2^53 or more, the hook bridge never consulted the PDP, so the call was refused with no decision record in fail-closed sessions and, in fail-open sessions, was not stopped but only counted as an evidence gap. As the test adapters drive them, 77% of drivable cases cannot be carried by the hook mode, and 878 of the 1,195 for MCP reflect adapter configuration, not the gateway. The tests flagged all 2,660 applicable case-fault pairs, but 97 of 217 dropped-argument faults only by comparing the recorded request, not the decision. Of the engine mutants that loaded, the two engines disagreed on some case for 66% and 25% survived every case. Median decision latency was 39.5 ms (SDK), 43.9 (hook), 54.7 (egress) and 91.8 (MCP), measured on one laptop.",
+    "url": "https://arxiv.org/abs/2611.40820",
+    "added": "2026-12-01",
+    "topics": [
+      "networks"
+    ]
+  },
+  {
+    "id": "2611.39978",
+    "title": "A Data-Isolated Agent Harness for Analytical Workflows",
+    "authors": [
+      "Fredrik A. Dahl"
+    ],
+    "published": "2026-11-29",
+    "category": "cs.AI",
+    "summary": "Externally hosted language models can help develop analyses even when the data and results must remain local. We present an agent harness that separates the construction of an analytical procedure from its execution on private data. One model role specifies the task in dialogue with the user, while another explores tool calls against an empty database created from an approved schema. The host freezes the operations required to produce the selected outputs into a parameterized pipeline. Execution on private data, including reporting and export, requires no model calls. A third model role, without tool access, supports minor revisions to the pipeline. The fixed sequence of operations can be inspected and reused, while SQL and the tools handle data-dependent computation. We demonstrate the generic harness in a chess case study by supplying a chess database, domain-specific tools exposed through the Model Context Protocol (MCP) and Skills, without modifying the harness itself. Chess was chosen for its analytical complexity, the availability of large public game collections, and its comparatively low privacy risks. Two applications use the author's own games: an analysis of game outcomes stratified by the evaluation of the first pawn-ending position, and the preparation of a dataset for subsequent analysis. The resulting pipelines illustrate how the same construction and replay mechanism supports both statistical analysis and research data preparation.",
+    "url": "https://arxiv.org/abs/2611.39978",
+    "added": "2026-12-01",
+    "topics": [
+      "security",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2611.39125",
+    "title": "Suzuri: A Local-First, AI-Native Research Development Environment",
+    "authors": [
+      "Harry Jiannan Wang"
+    ],
+    "published": "2026-11-28",
+    "category": "cs.HC",
+    "summary": "AI has already changed how research is done: agents search literature, draft prose, and write and run analysis code. What has not changed is where. The work remains scattered across a reference manager, a notes app, a writing tool, a code editor, and a chat window: what human and agent produce crosses tool boundaries as pasted text and exported files, the author pays in constant application-switching, and the agent never sees the whole project. Part of the solution has already emerged bottom-up: local-first, plain-markdown knowledge management -- vaults of files that humans read rendered and agents read raw -- has gained wide traction. But writing still happens in another tool and code in a third, and agents are native to the code editor and the chat window -- not to the place where notes, sources, and the manuscript live. We name the missing tool the Research Development Environment (RDE) -- the scholarly analogue of the IDE, defined by five properties -- and present Suzuri, an open-source RDE built as a fork of the Zed editor, in which agent chat, skill runs, and Model Context Protocol (MCP) calls to external services, scientific writing and typesetting, and code and data analysis all happen in one folder on local disk. Suzuri is extensible by design: we demonstrate Kiroku, a skill for human-agent behavior analytics that reconstructs and analyzes the research process from Claude Code logs, and present key features under development and the future roadmap.",
+    "url": "https://arxiv.org/abs/2611.39125",
+    "added": "2026-12-01",
+    "topics": []
+  },
+  {
+    "id": "2611.39113",
+    "title": "Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation",
+    "authors": [
+      "Mina Taraghi",
+      "Mohammad Mehdi Morovati",
+      "Foutse Khomh"
+    ],
+    "published": "2026-11-28",
+    "category": "cs.SE",
+    "summary": "Model Context Protocol (MCP) servers connect language models to external tools and services. Prior work has characterized where MCP servers fail, but less is known about how developers repair them or how well automated systems can perform these repairs. We analyze 221 issues with verified fixes and classify 197 of those repairs into 10 repair groups and 60 action patterns using independent open coding and affinity diagramming. Fixes change a median of two files and 59 lines. Patch structure differs across repair groups, but we find no significant differences in repair timing. From a separate corpus of bug reports, we construct MCP-RepairBench, a benchmark of 60 real repair tasks from 25 repositories with pinned buggy and fixed revisions, behavioral evaluators, and reproducible offline environments. An MCP-aware repair agent with evaluator feedback resolves 34 tasks on the first attempt and 41 within three attempts, compared with 18 and 26 for a baseline using the same model and per-attempt limits. Remaining failures often involve configuration, packaging, exact response requirements, or changes that must be coordinated across files.",
+    "url": "https://arxiv.org/abs/2611.39113",
+    "added": "2026-12-01",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
     "id": "2611.37276",
     "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
     "authors": [
