@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**699** preprints · **532** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**700** preprints · **534** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,11 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 699 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 700 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-01 | [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) | Wei Alexander Xin, Akshat Bhandari, Aaron Fan et al. |
 | 2026-11-30 | [Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions](https://arxiv.org/abs/2611.41880) | Ziyuan Wang, Genliang Zhu, Xiaobo Chen et al. |
 | 2026-11-30 | [One Policy, Four Interception Points: Differential Testing of Agent Governance](https://arxiv.org/abs/2611.40820) | Animesh Shaw |
 | 2026-11-29 | [A Data-Isolated Agent Harness for Analytical Workflows](https://arxiv.org/abs/2611.39978) | Fredrik A. Dahl |
@@ -74,16 +75,16 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-11-21 | [Ads for Agents: Measuring Ad-Serving MCP Servers](https://arxiv.org/abs/2611.28911) | Shahrooz Pouryousef, Sohini Chakraborty, Ali Montazer et al. |
 | 2026-11-20 | [Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents](https://arxiv.org/abs/2611.27095) | Sean Maxwell |
 | 2026-11-20 | [Subverting Tool Arguments: Defense-Evading Metadata Poisoning in LLM Agents](https://arxiv.org/abs/2611.27041) | Shih-Chieh Dai, Xinyu Sun, Haichuan Zhang et al. |
-| 2026-11-19 | [SYLVA: Self-Correcting Multi-Agent Markets over Frozen LLMs via Escrow Settlement, Step-Level Fault Isolation, and Contextual Routing](https://arxiv.org/abs/2611.28148) | Hui Zhao |
 
-<sub>Last updated 2026-12-01.</sub>
+<sub>Last updated 2026-12-02.</sub>
 
 ## Latest published papers
 
-Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 532 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 534 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Venue |
 | --- | --- | --- |
+| 2026-11-30 | [Integración de MCP y LLM para consultas conversacionales en bases de datos empresariales](https://doi.org/10.56124/encriptar.v9i18.008) | Revista Científica de Informática ENCRIPTAR |
 | 2026-11-27 | [БЕЗПЕКА MCP-СЕРВЕРІВ: ПРИНЦИПИ РОЗМЕЖУВАННЯ ДОСТУПУ ТА ЗАХИСТ ВІД АТАК](https://doi.org/10.36074/grail-of-science.27.11.2026.104) | ГРААЛЬ НАУКИ |
 | 2026-11-25 | [Human–Agent Collaboration in CAD-to-Revit Reconstruction: An MCP-Based Framework and Case Study](https://doi.org/10.3390/buildings16234723) | Buildings |
 | 2026-11-24 | [Azure Functions as Scalable Agent MCP Tools: Architecture and Model-Based Evaluation of Elastic, Serverless Tool Invocation for AI Agents](https://doi.org/10.5120/ijcaf628698ff2b2) | International Journal of Computer Applications |
@@ -93,7 +94,6 @@ Journal and conference papers found through [OpenAlex](https://openalex.org), ne
 | 2026-11-18 | [Spatio-Temporal Provenance Guard: Detecting Privilege Escalation Attacks That Exploit Spatio-Temporal Data Loss in Multi-Agent MCP Environments](https://doi.org/10.3390/app162211449) | Applied Sciences |
 | 2026-11-14 | [MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study](https://doi.org/10.1145/3847352.3848107) | ACM Workshop on Artificial Intelligence and Security (AISec) |
 | 2026-11-14 | [POSTER: From Signals to Risk: Taxonomy-Guided Mapping of Security-Relevant Signals in Open-Source MCP Servers](https://doi.org/10.1145/3830454.3846460) | ACM SIGSAC Conference on Computer and Communications Security (CCS) |
-| 2026-11-10 | [Tool-augmented LLMs for chemical engineering: A model-source-driven MCP framework for membrane process simulation](https://doi.org/10.1016/j.cherd.2026.11.026) | Chemical Engineering Research and Design |
 
 ## Survey references
 

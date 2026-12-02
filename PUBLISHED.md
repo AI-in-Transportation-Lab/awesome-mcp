@@ -1,9 +1,10 @@
 # Published papers
 
-532 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+534 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## November 2026 (21)
+## November 2026 (22)
 
+- [Integración de MCP y LLM para consultas conversacionales en bases de datos empresariales](https://doi.org/10.56124/encriptar.v9i18.008) · Revista Científica de Informática ENCRIPTAR
 - [БЕЗПЕКА MCP-СЕРВЕРІВ: ПРИНЦИПИ РОЗМЕЖУВАННЯ ДОСТУПУ ТА ЗАХИСТ ВІД АТАК](https://doi.org/10.36074/grail-of-science.27.11.2026.104) · ГРААЛЬ НАУКИ
 - [Human–Agent Collaboration in CAD-to-Revit Reconstruction: An MCP-Based Framework and Case Study](https://doi.org/10.3390/buildings16234723) · Buildings
 - [Azure Functions as Scalable Agent MCP Tools: Architecture and Model-Based Evaluation of Elastic, Serverless Tool Invocation for AI Agents](https://doi.org/10.5120/ijcaf628698ff2b2) · International Journal of Computer Applications
@@ -26,7 +27,7 @@
 - [An MCP-style modular multi-view RAG-fusion method for question answering over HAZOP reports](https://doi.org/10.1088/2631-8695/aebaee) · Engineering Research Express
 - [Industrial Model Context Protocol (I-MCP): LLM-enabled conversational robotics for next-generation manufacturing systems](https://doi.org/10.1016/j.jii.2026.101236) · Journal of Industrial Information Integration
 
-## October 2026 (33)
+## October 2026 (34)
 
 - [Evaluating Security and Reliability of Stateless Model Context Protocol Gateways](https://openalex.org/W7225034338) · Journal of Computer Science and Technology Studies
 - [Development of MCP-Based Natural-Language Simulation System for Mine-Truck Dispatch Analysis](https://doi.org/10.32390/ksmer.2026.63.5.586) · Journal of the Korean Society of Mineral and Energy Resources Engineers
@@ -61,6 +62,7 @@
 - [A Scalable Context-Aware Decentralized Coordination Framework for Multi-UAV Swarms Using Model Context Protocol and Reinforcement Learning](https://doi.org/10.1109/spices70425.2026.11789464) · IEEE International Conference on Signal Processing, Informatics, Communication and Energy Systems (SPICES)
 - [An Offline-First Voice AI Assistant with MCP-Style Dynamic Tool Invocation for Real-Time Information Retrieval](https://doi.org/10.1109/iceca70594.2026.11790177) · International Conference on Electronics, Communication and Aerospace Technology (ICECA)
 - [MCP-Guard: Detecting and Governing High-Risk Startup Semantics in Project-Level MCP Configurations](https://doi.org/10.1109/smc63593.2026.11789125) · Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics
+- [A Framework Integrating Large Language Models, Retrieval-Augmented Generation, and Model Context Protocol for Animation Application in a 2D Skeletal Editor](https://doi.org/10.1109/icic71916.2026.11798876) · International Conference on Informatics and Computing (ICIC)
 
 ## September 2026 (38)
 

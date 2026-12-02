@@ -1,5 +1,22 @@
 [
   {
+    "id": "W7241964070",
+    "title": "Integración de MCP y LLM para consultas conversacionales en bases de datos empresariales",
+    "authors": [
+      "Josselyn Tatiana Gómez Bravo",
+      "Byron Santiago Serrano Zambrano",
+      "Julio Ramón Vinces Barreto"
+    ],
+    "published": "2026-11-30",
+    "venue": "Revista Científica de Informática ENCRIPTAR",
+    "type": "article",
+    "url": "https://doi.org/10.56124/encriptar.v9i18.008",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-02",
+    "topics": []
+  },
+  {
     "id": "W7240222109",
     "title": "БЕЗПЕКА MCP-СЕРВЕРІВ: ПРИНЦИПИ РОЗМЕЖУВАННЯ ДОСТУПУ ТА ЗАХИСТ ВІД АТАК",
     "authors": [
@@ -925,7 +942,7 @@
     "venue": "IEEE International Conference on Cloud Computing Technology and Science",
     "type": "conference-paper",
     "url": "https://doi.org/10.1109/cloudcom71355.2026.00072",
-    "openAccess": false,
+    "openAccess": true,
     "citedBy": 0,
     "added": "2026-11-25",
     "topics": []
@@ -989,6 +1006,23 @@
     "topics": []
   },
   {
+    "id": "W7241971217",
+    "title": "A Framework Integrating Large Language Models, Retrieval-Augmented Generation, and Model Context Protocol for Animation Application in a 2D Skeletal Editor",
+    "authors": [
+      "I Gusti Ngurah Agung Putu Kresna Putra",
+      "Gede Angga Pradipta",
+      "Roy Rudolf Huizen"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Informatics and Computing (ICIC)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/icic71916.2026.11798876",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-02",
+    "topics": []
+  },
+  {
     "id": "W7134266029",
     "title": "Real Faults in Model Context Protocol (MCP) Software: a Comprehensive Taxonomy",
     "authors": [
@@ -1001,7 +1035,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3850159",
     "openAccess": true,
-    "citedBy": 12,
+    "citedBy": 13,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1234,7 +1268,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1076,
+    "citedBy": 1083,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1458,7 +1492,7 @@
     "authors": [
       "A. Zhao",
       "W.R. Green",
-      "S Philbrook",
+      "Steven Philbrook",
       "N. Molina",
       "Rafe McBeth"
     ],
