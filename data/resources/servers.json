@@ -196,6 +196,18 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "CheapCarRent Search",
+      "url": "https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp",
+      "description": "Read-only remote server that searches car rental offers from local rental companies with live availability and prices, using list_locations and search_cars.",
+      "tags": [
+        "travel",
+        "transport",
+        "car-rental",
+        "remote"
+      ],
+      "official": false
     }
   ]
 }
