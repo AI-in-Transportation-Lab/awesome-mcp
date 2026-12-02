@@ -196,6 +196,22 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "CutVoke",
+      "url": "https://github.com/frankShan001/CutVoke",
+      "description": "Local-first desktop video editor with a built-in MCP server, so a coding agent can cut, caption and add effects on the same timeline you edit by hand",
+      "tags": [
+        "video"
+      ]
     }
+
+
+
+
+
+
+
+
   ]
 }
