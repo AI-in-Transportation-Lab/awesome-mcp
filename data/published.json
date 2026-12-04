@@ -1,5 +1,45 @@
 [
   {
+    "id": "W7162802301",
+    "title": "mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol",
+    "authors": [
+      "Peter W. Rose",
+      "Benjamin M. Good",
+      "Amanda Saravia-Butler",
+      "Charlotte Nelson",
+      "James P. Balhoff",
+      "Yaphet Kebede",
+      "Patricia L. Whetzel",
+      "Christopher Bizon",
+      "Andrew I. Su",
+      "Sergio E. Baranzini"
+    ],
+    "published": "2026-12-02",
+    "venue": "Bioinformatics Advances",
+    "type": "article",
+    "url": "https://doi.org/10.1093/bioadv/vbag365",
+    "openAccess": true,
+    "citedBy": 2,
+    "added": "2026-12-04",
+    "topics": []
+  },
+  {
+    "id": "W7242239625",
+    "title": "LLM-MCP-based ship behavior recognition method",
+    "authors": [
+      "Yichao Zhang",
+      "Yi Liu"
+    ],
+    "published": "2026-12-02",
+    "venue": "International Conference on Intelligent Traffic Systems and Smart City (ITSSC)",
+    "type": "conference-abstract",
+    "url": "https://doi.org/10.1117/12.3136972",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-04",
+    "topics": []
+  },
+  {
     "id": "W7241964070",
     "title": "Integración de MCP y LLM para consultas conversacionales en bases de datos empresariales",
     "authors": [
@@ -80,7 +120,7 @@
     "venue": "Security and Privacy",
     "type": "article",
     "url": "https://doi.org/10.1002/spy2.70272",
-    "openAccess": true,
+    "openAccess": false,
     "citedBy": 0,
     "added": "2026-11-25",
     "topics": [
@@ -152,7 +192,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3847352.3848107",
     "openAccess": true,
-    "citedBy": 1,
+    "citedBy": 2,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -531,7 +571,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 43,
+    "citedBy": 44,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1006,6 +1046,26 @@
     "topics": []
   },
   {
+    "id": "W7241944512",
+    "title": "Design and Evaluation of a Resilient MCP-Orchestrated Multi-Agent AI Security Operations Center with Telephony-Based Human Validation for Critical Infrastructure Protection",
+    "authors": [
+      "Tomakon Landry YELOME",
+      "Khalifa Sylla",
+      "Samuel Ouya"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Security of Information and Networks (SIN)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/sin71704.2026.11797227",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-04",
+    "topics": [
+      "security",
+      "agents"
+    ]
+  },
+  {
     "id": "W7241971217",
     "title": "A Framework Integrating Large Language Models, Retrieval-Augmented Generation, and Model Context Protocol for Animation Application in a 2D Skeletal Editor",
     "authors": [
@@ -1268,7 +1328,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1083,
+    "citedBy": 1088,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1723,6 +1783,24 @@
     "topics": [
       "agents"
     ]
+  },
+  {
+    "id": "W7242369190",
+    "title": "Revisiting Android Forensics: An MCP-Based Contextual Review of Modern Mobile Investigations",
+    "authors": [
+      "Amina Naseem",
+      "Ali Sufyan",
+      "Hamad Moiz Chodhry",
+      "Atika Athar"
+    ],
+    "published": "2026-09-01",
+    "venue": "Journal of Computing & Biomedical Informatics",
+    "type": "article",
+    "url": "https://openalex.org/W7242369190",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-04",
+    "topics": []
   },
   {
     "id": "W7204819842",

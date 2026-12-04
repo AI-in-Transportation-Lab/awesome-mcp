@@ -1,13 +1,20 @@
 # Preprints
 
-700 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+707 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (1)
+## December 2026 (7)
 
+- [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/abs/2612.03735) · Riccardo D'Ercole, Kaushik Pillalamarri, Eva Gmelich Meijling et al.
+- [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) · Ridwan Amure, Precious Sanni
+- [Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries](https://arxiv.org/abs/2612.03557) · Jeremy Canale, Fabien Soulis
+- [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](https://arxiv.org/abs/2612.02770) · Pierre-Luc Bacon, Vincent Taboga, Jean-Maxime Larouche
+- [Understanding the Evolution of Quantum Circuits via Agentic Systems](https://arxiv.org/abs/2612.02678) · Devroop Kar, Travis Desell
+- [Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams](https://arxiv.org/abs/2612.02549) · Phillip Lee, Vladimir Demidov, Manuel Meinert et al.
 - [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) · Wei Alexander Xin, Akshat Bhandari, Aaron Fan et al.
 
-## November 2026 (53)
+## November 2026 (54)
 
+- [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](https://arxiv.org/abs/2612.02513) · Cesar R. Beltrán-Hernández
 - [Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions](https://arxiv.org/abs/2611.41880) · Ziyuan Wang, Genliang Zhu, Xiaobo Chen et al.
 - [One Policy, Four Interception Points: Differential Testing of Agent Governance](https://arxiv.org/abs/2611.40820) · Animesh Shaw
 - [A Data-Isolated Agent Harness for Analytical Workflows](https://arxiv.org/abs/2611.39978) · Fredrik A. Dahl

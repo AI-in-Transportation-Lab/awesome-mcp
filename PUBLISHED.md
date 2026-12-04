@@ -1,6 +1,11 @@
 # Published papers
 
-534 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+538 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+
+## December 2026 (2)
+
+- [mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol](https://doi.org/10.1093/bioadv/vbag365) · Bioinformatics Advances
+- [LLM-MCP-based ship behavior recognition method](https://doi.org/10.1117/12.3136972) · International Conference on Intelligent Traffic Systems and Smart City (ITSSC)
 
 ## November 2026 (22)
 
@@ -27,7 +32,7 @@
 - [An MCP-style modular multi-view RAG-fusion method for question answering over HAZOP reports](https://doi.org/10.1088/2631-8695/aebaee) · Engineering Research Express
 - [Industrial Model Context Protocol (I-MCP): LLM-enabled conversational robotics for next-generation manufacturing systems](https://doi.org/10.1016/j.jii.2026.101236) · Journal of Industrial Information Integration
 
-## October 2026 (34)
+## October 2026 (35)
 
 - [Evaluating Security and Reliability of Stateless Model Context Protocol Gateways](https://openalex.org/W7225034338) · Journal of Computer Science and Technology Studies
 - [Development of MCP-Based Natural-Language Simulation System for Mine-Truck Dispatch Analysis](https://doi.org/10.32390/ksmer.2026.63.5.586) · Journal of the Korean Society of Mineral and Energy Resources Engineers
@@ -62,9 +67,10 @@
 - [A Scalable Context-Aware Decentralized Coordination Framework for Multi-UAV Swarms Using Model Context Protocol and Reinforcement Learning](https://doi.org/10.1109/spices70425.2026.11789464) · IEEE International Conference on Signal Processing, Informatics, Communication and Energy Systems (SPICES)
 - [An Offline-First Voice AI Assistant with MCP-Style Dynamic Tool Invocation for Real-Time Information Retrieval](https://doi.org/10.1109/iceca70594.2026.11790177) · International Conference on Electronics, Communication and Aerospace Technology (ICECA)
 - [MCP-Guard: Detecting and Governing High-Risk Startup Semantics in Project-Level MCP Configurations](https://doi.org/10.1109/smc63593.2026.11789125) · Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics
+- [Design and Evaluation of a Resilient MCP-Orchestrated Multi-Agent AI Security Operations Center with Telephony-Based Human Validation for Critical Infrastructure Protection](https://doi.org/10.1109/sin71704.2026.11797227) · International Conference on Security of Information and Networks (SIN)
 - [A Framework Integrating Large Language Models, Retrieval-Augmented Generation, and Model Context Protocol for Animation Application in a 2D Skeletal Editor](https://doi.org/10.1109/icic71916.2026.11798876) · International Conference on Informatics and Computing (ICIC)
 
-## September 2026 (38)
+## September 2026 (39)
 
 - [Real Faults in Model Context Protocol (MCP) Software: a Comprehensive Taxonomy](https://doi.org/10.1145/3850159) · ACM Transactions on Software Engineering and Methodology
 - [Comparative analysis of selected containerization tools in terms of MCP](https://doi.org/10.35784/jcsi.9816) · Journal of Computer Sciences Institute
@@ -104,6 +110,7 @@
 - [Design and Evaluation of a Modular MCP-Based Architecture for Real-Time RAG-Enabled Fact-Checking Systems](https://doi.org/10.1109/isse70179.2026.11763020) · IEEE International Symposium on Systems Engineering
 - [Entropy-Based Adaptive Isolation for Indirect Prompt Injection Defense in MCP-Integrated LLM Agents](https://doi.org/10.1109/eiect71327.2026.11771960) · International Conference on Electronic Information Engineering and Computer Technology (EIECT)
 - [MVC-Based Multi-Agent Architecture with MCP Integration for Intelligent Administrative Chatbots in Educational Information Systems](https://doi.org/10.1109/comsci71283.2026.11782730) · International Scientific Conference on Computer Science (COMSCI)
+- [Revisiting Android Forensics: An MCP-Based Contextual Review of Modern Mobile Investigations](https://openalex.org/W7242369190) · Journal of Computing & Biomedical Informatics
 
 ## August 2026 (33)
 
