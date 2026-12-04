@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Eventtia MCP",
+      "url": "https://github.com/Eventtia/connect-mcp-server",
+      "description": "Hosted server for the Eventtia event management platform with 51 tools for events, attendees, registrations, agendas, check-ins and payments, over Streamable HTTP with OAuth 2.1; needs an Eventtia account",
+      "tags": [
+        "events",
+        "productivity"
+      ],
+      "official": true
     }
   ]
 }
