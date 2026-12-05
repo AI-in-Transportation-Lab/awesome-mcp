@@ -1,5 +1,97 @@
 [
   {
+    "id": "2612.05992",
+    "title": "RECOON - Research Environment for Cyber Offensive Operations on Networks",
+    "authors": [
+      "Rui Fernandes",
+      "Nuno Lopes",
+      "Joaquim Gonçalves",
+      "John Cosgrove"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.CR",
+    "summary": "Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services. Currently, platforms that allow the creation and management of vulnerable machines and allow Pentesting as software are commercial, or the open-source ones lack scenario-adaptability and scalability. This paper introduces a novel Research Environment for Cyber Offensive Operations on Networks (RECOON), providing a platform for emulating vulnerable targets in an isolated network and a UI platform for Vulnerability Scans and Penetration Testing using a Pentesting Model Context Protocol (MCP). Deployment and usable performance metrics show that RECOON uses less RAM than a usual Kali Linux running in a virtual machine. It is also able to perform Pentesting tasks, from scanning different types of targets and exploiting to achieve Remote Code Execution (RCE) with root access.",
+    "url": "https://arxiv.org/abs/2612.05992",
+    "added": "2026-12-05",
+    "topics": [
+      "security",
+      "adaptive"
+    ]
+  },
+  {
+    "id": "2612.05877",
+    "title": "Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI",
+    "authors": [
+      "Fathima Nuzla Ismail",
+      "Shanika Amarasoma",
+      "Abira Sengupta"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.DC",
+    "summary": "The exponential growth of big data continues to transform how large organisations leverage information to drive innovation, optimise processes, and preserve competitive advantage. Managing and extracting insights from vast, heterogeneous data sources requires a scalable, secure, and well-integrated architecture. This paper presents a state-of-the-art big data framework that corresponds to organisational objectives while ensuring flexibility, scalability, and governance. The architecture introduces two foundational advances over prior work: a dedicated Agentic AI layer supporting multi-agent orchestration, tool registries based on the Model Context Protocol (MCP), agent memory systems, and Human-In-The-Loop (HITL) controls; and an expanded AI infrastructure tier that unifies classical Machine Learning Operations (MLOps) with Large Language Model Operations (LLMOps), vector and knowledge stores, and a multi-provider AI gateway. Additional updates include formal Data Contracts within the Data Ocean layer, a restructured AI Trust, Governance and Security layer with agent audit trails and responsible AI dashboards, and a consolidated Analytics and Business Intelligence tier augmented by agentic analytics capabilities. Cloud-based implementations across Google Cloud, AWS, and Microsoft Azure are analysed.",
+    "url": "https://arxiv.org/abs/2612.05877",
+    "added": "2026-12-05",
+    "topics": [
+      "security",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.05686",
+    "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems",
+    "authors": [
+      "Boyang Ma",
+      "Jinku Li",
+      "Ming Li",
+      "Jiasi Weng",
+      "Yue Zhang"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.SE",
+    "summary": "The Model Context Protocol (MCP) enables large language model (LLM) agents to interact with Internet of Things (IoT) devices through standardized tools. However, authorizing tool invocations does not necessarily authorize their resulting device effects. Discrepancies in execution paths, operation semantics, and authorization states may produce unauthorized effects, a problem we term device-effect authorization inconsistency. We present MICE, an automated detection framework that recovers tool-to-device execution paths, constructs policy-driven stateful test scenarios, and independently validates observed device effects against authorization policies. Evaluated on 98 benchmark specimens spanning eight authorization issue families, MICE detects all 48 constructed defects without false positives. We further investigate 1,616 candidate GitHub repositories, successfully process 1,524, identify 349 potentially vulnerable repositories, and conduct case studies of real-world BLE and MQTT implementations. Our MQTT experiments reveal that device data may remain accessible beyond requested collection windows and retained commands may reach subsequently connected devices.",
+    "url": "https://arxiv.org/abs/2612.05686",
+    "added": "2026-12-05",
+    "topics": [
+      "security",
+      "benchmark",
+      "networks"
+    ]
+  },
+  {
+    "id": "2612.05213",
+    "title": "From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries",
+    "authors": [
+      "David Schmidt",
+      "Patrick Felbauer",
+      "Gabriel Gegenhuber",
+      "Philip König",
+      "Sebastian Raubitzek",
+      "Georg Goldenits",
+      "Sebastian Schrittwieser"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.CR",
+    "summary": "Software obfuscation protects intellectual property in Man-at-the-End (MATE) settings. Recent advances in Large Language Models (LLMs) challenge the protection that obfuscation provides by making automated reverse engineering increasingly effective. However, the extent to which obfuscation of native binaries withstands deobfuscation by frontier LLMs is unclear. In this paper, we systematically evaluate the capability of a frontier LLM, GPT 5.5, to reconstruct obfuscated native binaries. We construct a benchmark dataset of 40 C programs augmented with backdoor functionality, enabling us to distinguish complete semantic reconstruction from solutions that reproduce only parts of the program's algorithm. We apply 18 Tigress obfuscation options individually and in pairs, and provide the model with access to the Ghidra and Binary Ninja decompilers through Model Context Protocol (MCP). We evaluate the reconstructed programs based on syntactic correctness, semantic correctness, code simplification, and similarity to the original source code. With extra-high reasoning effort, the model reconstructs functionally equivalent programs for up to 91.7% of the evaluated binaries. Virtualization provides the strongest protection and reduces the execution pass rate to 78.8%. Ghidra and Binary Ninja achieve similar overall reconstruction performance, but Ghidra's settings require up to 59.7% more tokens. Layering transformations can further reduce reconstruction success, although the resulting protection depends on the selected techniques and the order in which they are applied. Overall, our results show that frontier LLMs substantially weaken the protection provided by obfuscation. At the same time, virtualization and selected combinations of transformations continue to provide measurable resistance against automated LLM-based reverse engineering.",
+    "url": "https://arxiv.org/abs/2612.05213",
+    "added": "2026-12-05",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.04826",
+    "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+    "authors": [
+      "Nguyen Tran Thanh Lam"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.CR",
+    "summary": "AI agents reach issue trackers and other multi-user systems through Model Context Protocol (MCP) servers, and operators restrict them with gateways that check each tool call, by its name and arguments, against a least-privilege policy. The backend, however, resolves related objects: a permitted read of one issue can return the issue that blocks it, and a permitted comment can append a cross-reference to another issue. We call such a permitted call an over-reach. We present OverReach, a method for measuring what a permitted call returns or changes: policy authors do not see the test cases, benign and violating calls are compared at the policy decision point, and a database oracle decides the outcome. Behind ToolHive and agentgateway, blind policies permitted over-reach on four backends: two issue trackers, a wiki and a calendar. On Gitea, reads delivered another user's private issue in 10 of 10 repetitions per gateway, and the benign and the violating call were identical on every attribute the policies read. Our response filter missed locators in generated text, which agentgateway's native guardrails, with our rules, caught; neither response-side control stopped the writes. The user's own unscoped credential removed cross-user cases but not those reaching the user's other objects. A GitLab project token stopped every measured cross-project disclosure and write, leaving only a count, but its unit is the project. A filter that deleted foreign records made two LLM agents deny existing dependencies; behind a placeholder, this was not observed.",
+    "url": "https://arxiv.org/abs/2612.04826",
+    "added": "2026-12-05",
+    "topics": []
+  },
+  {
     "id": "2612.03735",
     "title": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
     "authors": [

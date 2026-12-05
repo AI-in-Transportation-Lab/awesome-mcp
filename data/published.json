@@ -513,7 +513,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 35,
+    "citedBy": 37,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1156,7 +1156,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.48550/arxiv.2606.02470",
     "openAccess": true,
-    "citedBy": 7,
+    "citedBy": 8,
     "added": "2026-11-25",
     "topics": [
       "benchmark"
@@ -1212,7 +1212,7 @@
     "type": "conference-paper",
     "url": "https://openalex.org/W7238549198",
     "openAccess": true,
-    "citedBy": 4,
+    "citedBy": 5,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1328,7 +1328,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1088,
+    "citedBy": 1099,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1813,7 +1813,7 @@
     "type": "article",
     "url": "https://doi.org/10.1371/journal.pcbi.1014543",
     "openAccess": true,
-    "citedBy": 0,
+    "citedBy": 1,
     "added": "2026-11-25",
     "topics": []
   },

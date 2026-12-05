@@ -1,9 +1,14 @@
 # Preprints
 
-707 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+712 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (7)
+## December 2026 (12)
 
+- [RECOON - Research Environment for Cyber Offensive Operations on Networks](https://arxiv.org/abs/2612.05992) · Rui Fernandes, Nuno Lopes, Joaquim Gonçalves et al.
+- [Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI](https://arxiv.org/abs/2612.05877) · Fathima Nuzla Ismail, Shanika Amarasoma, Abira Sengupta
+- [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) · Boyang Ma, Jinku Li, Ming Li et al.
+- [From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries](https://arxiv.org/abs/2612.05213) · David Schmidt, Patrick Felbauer, Gabriel Gegenhuber et al.
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) · Nguyen Tran Thanh Lam
 - [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/abs/2612.03735) · Riccardo D'Ercole, Kaushik Pillalamarri, Eva Gmelich Meijling et al.
 - [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) · Ridwan Amure, Precious Sanni
 - [Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries](https://arxiv.org/abs/2612.03557) · Jeremy Canale, Fabien Soulis

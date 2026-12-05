@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**707** preprints · **538** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**712** preprints · **538** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,15 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 707 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 712 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-03 | [RECOON - Research Environment for Cyber Offensive Operations on Networks](https://arxiv.org/abs/2612.05992) | Rui Fernandes, Nuno Lopes, Joaquim Gonçalves et al. |
+| 2026-12-03 | [Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI](https://arxiv.org/abs/2612.05877) | Fathima Nuzla Ismail, Shanika Amarasoma, Abira Sengupta |
+| 2026-12-03 | [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) | Boyang Ma, Jinku Li, Ming Li et al. |
+| 2026-12-03 | [From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries](https://arxiv.org/abs/2612.05213) | David Schmidt, Patrick Felbauer, Gabriel Gegenhuber et al. |
+| 2026-12-03 | [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) | Nguyen Tran Thanh Lam |
 | 2026-12-02 | [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/abs/2612.03735) | Riccardo D'Ercole, Kaushik Pillalamarri, Eva Gmelich Meijling et al. |
 | 2026-12-02 | [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) | Ridwan Amure, Precious Sanni |
 | 2026-12-02 | [Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries](https://arxiv.org/abs/2612.03557) | Jeremy Canale, Fabien Soulis |
@@ -70,13 +75,8 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-11-28 | [Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation](https://arxiv.org/abs/2611.39113) | Mina Taraghi, Mohammad Mehdi Morovati, Foutse Khomh |
 | 2026-11-27 | [Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools](https://arxiv.org/abs/2611.37276) | Dominik Mair, Daniel Baumgarten |
 | 2026-11-26 | [Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools](https://arxiv.org/abs/2611.36609) | Md Nazrul Huda Shanto, Paritosh Ramanan |
-| 2026-11-26 | [Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools](https://arxiv.org/abs/2611.36552) | Mingming Zha, Ying Li, Yuan Tian et al. |
-| 2026-11-26 | [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](https://arxiv.org/abs/2611.35948) | Boyang Ma, XueLong Dai, Minghui Xu et al. |
-| 2026-11-26 | [WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation](https://arxiv.org/abs/2611.35783) | Martin Lukasiewycz |
-| 2026-11-25 | [Capturing Design Intent Before The Code](https://arxiv.org/abs/2611.35056) | Jens Krijgsman, Gideon Maillette de Buy Wenniger, Clara Maathuis |
-| 2026-11-25 | [Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments](https://arxiv.org/abs/2611.34254) | Yinjun Liu, Xinye Li, Ruisen Peng et al. |
 
-<sub>Last updated 2026-12-04.</sub>
+<sub>Last updated 2026-12-05.</sub>
 
 ## Latest published papers
 
