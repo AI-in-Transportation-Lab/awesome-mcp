@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Kling AI MCP",
+      "url": "https://github.com/klingai-tech/claude-plugin",
+      "description": "Official remote Streamable HTTP OAuth 2.1 MCP server and client plugin for video, image, storyboard and motion generation",
+      "tags": [
+        "video",
+        "media"
+      ],
+      "official": true
     }
   ]
 }
