@@ -1,6 +1,6 @@
 # Published papers
 
-538 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+539 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
 ## December 2026 (2)
 
@@ -32,7 +32,7 @@
 - [An MCP-style modular multi-view RAG-fusion method for question answering over HAZOP reports](https://doi.org/10.1088/2631-8695/aebaee) · Engineering Research Express
 - [Industrial Model Context Protocol (I-MCP): LLM-enabled conversational robotics for next-generation manufacturing systems](https://doi.org/10.1016/j.jii.2026.101236) · Journal of Industrial Information Integration
 
-## October 2026 (35)
+## October 2026 (36)
 
 - [Evaluating Security and Reliability of Stateless Model Context Protocol Gateways](https://openalex.org/W7225034338) · Journal of Computer Science and Technology Studies
 - [Development of MCP-Based Natural-Language Simulation System for Mine-Truck Dispatch Analysis](https://doi.org/10.32390/ksmer.2026.63.5.586) · Journal of the Korean Society of Mineral and Energy Resources Engineers
@@ -58,6 +58,7 @@
 - [Realizing a Model Context Protocol (MCP) Server for the Graphical Language Server Platform (GLSP)](https://doi.org/10.1145/3822455.3830317) · ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS)
 - [MCP-in-SOS: Measuring the Security Posture of Open-Source MCP Servers](https://doi.org/10.1109/icnp70509.2026.11782993) · IEEE International Conference on Network Protocols (ICNP)
 - [MCPCommerce: Designing a Secure Multi-Tenant MCP Gateway for Natural Language E-Commerce Operations](https://doi.org/10.1109/smc63593.2026.11788179) · Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics
+- [Understanding Tool Selection for AI Agents in Multi-Server MCP Environments](https://doi.org/10.23919/cnsm71600.2026.11814833) · International Conference on Network and Service Management (CNSM)
 - [FATB and LinTS: reinforcement learning-based multi-agent coordination within the model context protocol](https://doi.org/10.1049/icp.2026.3773) · IET conference proceedings.
 - [Automated Implementation of Penetration Testing Framework using Model Context Protocol](https://doi.org/10.1109/icimia69818.2026.11744861) · International Conference on Innovative Mechanisms for Industry Applications
 - [Grounded AI tutoring for chemical engineering: Coupling LLMs and validated numerical simulators via the Model Context Protocol](https://doi.org/10.1016/j.ece.2026.100522) · Education for Chemical Engineers

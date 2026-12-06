@@ -878,6 +878,24 @@
     ]
   },
   {
+    "id": "W7213382013",
+    "title": "Understanding Tool Selection for AI Agents in Multi-Server MCP Environments",
+    "authors": [
+      "Nada Boulahya",
+      "Felipe Stillner Eufranio",
+      "Léo Lavaur",
+      "Lama Sleem"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Network and Service Management (CNSM)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.23919/cnsm71600.2026.11814833",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-06",
+    "topics": []
+  },
+  {
     "id": "W7224431648",
     "title": "FATB and LinTS: reinforcement learning-based multi-agent coordination within the model context protocol",
     "authors": [
@@ -1328,7 +1346,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1099,
+    "citedBy": 1105,
     "added": "2026-11-25",
     "topics": [
       "security"
