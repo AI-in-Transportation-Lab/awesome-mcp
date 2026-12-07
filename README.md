@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**712** preprints · **539** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**715** preprints · **539** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,13 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 712 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 715 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-04 | [urgap - unified resource governance and data provenance](https://arxiv.org/abs/2612.07439) | Christian Fufezan, Tristan Ranff, Valentin Petzold et al. |
+| 2026-12-04 | [SoK: Security Benchmarking for Autonomous AI Agents](https://arxiv.org/abs/2612.06948) | Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera et al. |
+| 2026-12-03 | [Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery](https://arxiv.org/abs/2612.06553) | Olympia Saha, Suraj Arulmozhi, Srinivasan Manoharan |
 | 2026-12-03 | [RECOON - Research Environment for Cyber Offensive Operations on Networks](https://arxiv.org/abs/2612.05992) | Rui Fernandes, Nuno Lopes, Joaquim Gonçalves et al. |
 | 2026-12-03 | [Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI](https://arxiv.org/abs/2612.05877) | Fathima Nuzla Ismail, Shanika Amarasoma, Abira Sengupta |
 | 2026-12-03 | [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) | Boyang Ma, Jinku Li, Ming Li et al. |
@@ -72,11 +75,8 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-11-30 | [One Policy, Four Interception Points: Differential Testing of Agent Governance](https://arxiv.org/abs/2611.40820) | Animesh Shaw |
 | 2026-11-29 | [A Data-Isolated Agent Harness for Analytical Workflows](https://arxiv.org/abs/2611.39978) | Fredrik A. Dahl |
 | 2026-11-28 | [Suzuri: A Local-First, AI-Native Research Development Environment](https://arxiv.org/abs/2611.39125) | Harry Jiannan Wang |
-| 2026-11-28 | [Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation](https://arxiv.org/abs/2611.39113) | Mina Taraghi, Mohammad Mehdi Morovati, Foutse Khomh |
-| 2026-11-27 | [Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools](https://arxiv.org/abs/2611.37276) | Dominik Mair, Daniel Baumgarten |
-| 2026-11-26 | [Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools](https://arxiv.org/abs/2611.36609) | Md Nazrul Huda Shanto, Paritosh Ramanan |
 
-<sub>Last updated 2026-12-05.</sub>
+<sub>Last updated 2026-12-07.</sub>
 
 ## Latest published papers
 

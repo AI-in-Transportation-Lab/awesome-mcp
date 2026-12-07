@@ -1,9 +1,12 @@
 # Preprints
 
-712 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+715 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (12)
+## December 2026 (15)
 
+- [urgap - unified resource governance and data provenance](https://arxiv.org/abs/2612.07439) · Christian Fufezan, Tristan Ranff, Valentin Petzold et al.
+- [SoK: Security Benchmarking for Autonomous AI Agents](https://arxiv.org/abs/2612.06948) · Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera et al.
+- [Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery](https://arxiv.org/abs/2612.06553) · Olympia Saha, Suraj Arulmozhi, Srinivasan Manoharan
 - [RECOON - Research Environment for Cyber Offensive Operations on Networks](https://arxiv.org/abs/2612.05992) · Rui Fernandes, Nuno Lopes, Joaquim Gonçalves et al.
 - [Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI](https://arxiv.org/abs/2612.05877) · Fathima Nuzla Ismail, Shanika Amarasoma, Abira Sengupta
 - [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) · Boyang Ma, Jinku Li, Ming Li et al.

@@ -773,7 +773,7 @@
     "authors": [
       "Blerim Emruli",
       "Guido L. Geerts",
-      "Daniel E. O’Leary"
+      "Daniel Edmund O'Leary"
     ],
     "published": "2026-10-07",
     "venue": "Journal of Information Technology Teaching Cases",
@@ -1346,7 +1346,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1105,
+    "citedBy": 1107,
     "added": "2026-11-25",
     "topics": [
       "security"
