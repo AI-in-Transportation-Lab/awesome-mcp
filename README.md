@@ -147,6 +147,7 @@ MCP servers that expose tools, resources and prompts for real systems
 | [Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) | Search locally captured screen text and audio history from an MCP client; needs a running Screenpipe instance and is source-available | `recall` `local` |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Lets a coding agent edit footage, add narration and captions, and render a checked MP4, as a CLI and MCP server | `video` |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local-first payment runtime for agents with a stdio MCP server, owner-set limits and approval, and x402 payments; macOS on Apple Silicon only | `payments` |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | Hosted Streamable HTTP Docs (keyless) and Ed25519 prepaid Spend MCP servers for issuing virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards with zero crypto-withdrawal endpoints | `payments` `commerce` |
 
 ## Clients
 
