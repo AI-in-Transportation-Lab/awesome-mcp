@@ -57,6 +57,23 @@
     "topics": []
   },
   {
+    "id": "W7246923679",
+    "title": "AI Cybersecurity with MCP Server-An AI-Powered Vulnerability Detection and Analysis System",
+    "authors": [
+      "A Jagadamba"
+    ],
+    "published": "2026-11-28",
+    "venue": "International Journal of Innovative Research in Advanced Engineering",
+    "type": "article",
+    "url": "https://doi.org/10.26562/ijirae.2026.v1311.15",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-09",
+    "topics": [
+      "security"
+    ]
+  },
+  {
     "id": "W7240222109",
     "title": "БЕЗПЕКА MCP-СЕРВЕРІВ: ПРИНЦИПИ РОЗМЕЖУВАННЯ ДОСТУПУ ТА ЗАХИСТ ВІД АТАК",
     "authors": [
@@ -179,6 +196,21 @@
       "security",
       "agents"
     ]
+  },
+  {
+    "id": "W7235314905",
+    "title": "A review of research on retrieval-enhanced generation and model context protocols",
+    "authors": [
+      "Haitao Zhang"
+    ],
+    "published": "2026-11-17",
+    "venue": "International Conference on Advanced Optics and Photonics Research in Engineering (AOPR)",
+    "type": "conference-abstract",
+    "url": "https://doi.org/10.1117/12.3134839",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-09",
+    "topics": []
   },
   {
     "id": "W7225183999",
@@ -1174,7 +1206,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.48550/arxiv.2606.02470",
     "openAccess": true,
-    "citedBy": 8,
+    "citedBy": 9,
     "added": "2026-11-25",
     "topics": [
       "benchmark"
@@ -1253,7 +1285,7 @@
     "type": "article",
     "url": "https://doi.org/10.1016/j.jisa.2026.104645",
     "openAccess": true,
-    "citedBy": 49,
+    "citedBy": 50,
     "added": "2026-11-25",
     "topics": [
       "security",
@@ -1346,7 +1378,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1107,
+    "citedBy": 1113,
     "added": "2026-11-25",
     "topics": [
       "security"

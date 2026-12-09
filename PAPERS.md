@@ -1,9 +1,14 @@
 # Preprints
 
-715 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+720 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (15)
+## December 2026 (20)
 
+- [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) · Hemanth HM
+- [A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform](https://arxiv.org/abs/2612.11377) · Elias Grünewald, Louis Agha-Mir-Salim, Anna Brabeck et al.
+- [GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning](https://arxiv.org/abs/2612.10184) · Feiyang Li, Arijit Khan, Zhan Shi et al.
+- [Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents](https://arxiv.org/abs/2612.09322) · Tomisin Fagbola, Olaoluwa Akerele
+- [Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826) · Tim Frey, Christian Schmitt
 - [urgap - unified resource governance and data provenance](https://arxiv.org/abs/2612.07439) · Christian Fufezan, Tristan Ranff, Valentin Petzold et al.
 - [SoK: Security Benchmarking for Autonomous AI Agents](https://arxiv.org/abs/2612.06948) · Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera et al.
 - [Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery](https://arxiv.org/abs/2612.06553) · Olympia Saha, Suraj Arulmozhi, Srinivasan Manoharan
