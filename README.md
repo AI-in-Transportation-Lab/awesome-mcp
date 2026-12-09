@@ -222,6 +222,8 @@ Scanning and guidance for MCP deployments
 | [MCP security best practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) | Official guidance on attacks and mitigations for MCP implementations | **official** `guidance` |
 | [MCPSecBench](https://github.com/AIS2Lab/MCPSecBench) | Systematic security benchmark and playground for MCP | `benchmark` |
 | [MCPTox](https://github.com/zhiqiangwang4/MCPTox-Benchmark) | Benchmark for tool-poisoning attacks on real-world MCP servers | `benchmark` |
+| [mcp-pulse](https://github.com/foredstudio/mcp-pulse) | Open-source Rust MCP security and observability proxy with policy enforcement, secret/injection detection, and audit trails | `proxy` `rust` `security` |
+| [OLEG x402 Security Audit MCP](https://x402.fored.id/mcp) | Remote Streamable HTTP MCP server with 226 deterministic security, TLS/DNS, OpenAPI, Solidity, and MCP manifest audit tools (x402 Base USDC) | `remote` `scanner` `x402` |
 
 ## Benchmarks
 
