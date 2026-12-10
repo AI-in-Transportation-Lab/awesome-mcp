@@ -196,6 +196,15 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "SF Tech Events (Luma)",
+      "url": "https://github.com/KishSiva/luma-events-mcp",
+      "description": "Remote, read-only server to search upcoming San Francisco tech events from Luma by keyword, topic, date and price, no API key",
+      "tags": [
+        "events",
+        "search"
+      ]
     }
   ]
 }
