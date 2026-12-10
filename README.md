@@ -133,6 +133,7 @@ MCP servers that expose tools, resources and prompts for real systems
 | [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) | Notion's official server for reading and editing workspaces | **official** `productivity` |
 | [Atlassian Remote MCP Server](https://github.com/atlassian/atlassian-mcp-server) | Atlassian's official remote server for Jira and Confluence | **official** `productivity` |
 | [Cloudflare MCP servers](https://github.com/cloudflare/mcp-server-cloudflare) | Product-specific Cloudflare servers for Workers, DNS, logs and more | **official** `cloud` |
+| [YPipe](https://github.com/iunera/ypipe) | Self-hosted KnowledgePipe Context and MCP server for multi-tenant RAG, knowledge graphs, and deterministic PII/secret redaction | `rag` `knowledge-graph` `security` |
 | [Supabase MCP](https://github.com/supabase/mcp) | Connects assistants to Supabase projects, databases and edge functions | **official** `database` `cloud` |
 | [AWS MCP servers](https://github.com/awslabs/mcp) | Open-source MCP servers for AWS services and documentation | **official** `cloud` |
 | [Microsoft MCP catalog](https://github.com/microsoft/mcp) | Catalog of official Microsoft MCP server implementations | **official** `cloud` |
