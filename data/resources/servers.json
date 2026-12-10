@@ -69,6 +69,16 @@
       "official": true
     },
     {
+      "name": "Revenue Scout MCP",
+      "url": "https://github.com/akii-technologies/revenue-scout-plugins",
+      "description": "Hosted OAuth server for finding public buying signals and reviewing source-linked leads in a Revenue Scout workspace",
+      "tags": [
+        "sales",
+        "research"
+      ],
+      "official": true
+    },
+    {
       "name": "Cloudflare MCP servers",
       "url": "https://github.com/cloudflare/mcp-server-cloudflare",
       "description": "Product-specific Cloudflare servers for Workers, DNS, logs and more",
