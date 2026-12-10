@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**721** preprints · **545** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**721** preprints · **545** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -132,6 +132,7 @@ MCP servers that expose tools, resources and prompts for real systems
 | [Context7](https://github.com/upstash/context7) | Serves up-to-date, version-specific library documentation to agents | `docs` |
 | [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) | Notion's official server for reading and editing workspaces | **official** `productivity` |
 | [Atlassian Remote MCP Server](https://github.com/atlassian/atlassian-mcp-server) | Atlassian's official remote server for Jira and Confluence | **official** `productivity` |
+| [Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins) | Hosted OAuth server for finding public buying signals and reviewing source-linked leads in a Revenue Scout workspace | **official** `sales` `research` |
 | [Cloudflare MCP servers](https://github.com/cloudflare/mcp-server-cloudflare) | Product-specific Cloudflare servers for Workers, DNS, logs and more | **official** `cloud` |
 | [Supabase MCP](https://github.com/supabase/mcp) | Connects assistants to Supabase projects, databases and edge functions | **official** `database` `cloud` |
 | [AWS MCP servers](https://github.com/awslabs/mcp) | Open-source MCP servers for AWS services and documentation | **official** `cloud` |
