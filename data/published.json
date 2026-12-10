@@ -1,5 +1,37 @@
 [
   {
+    "id": "W7249054282",
+    "title": "Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol",
+    "authors": [
+      "Iurii Poliantsev"
+    ],
+    "published": "2026-12-08",
+    "venue": "International Journal of Computer (IJC)",
+    "type": "article",
+    "url": "https://openalex.org/W7249054282",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-10",
+    "topics": []
+  },
+  {
+    "id": "W7249355855",
+    "title": "Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP",
+    "authors": [
+      "Julio Kolopitawondal",
+      "Oktoverano Hendrik Lengkong",
+      "George Morris William Tangka"
+    ],
+    "published": "2026-12-08",
+    "venue": "Bulletin of Computer Science Research",
+    "type": "article",
+    "url": "https://openalex.org/W7249355855",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-10",
+    "topics": []
+  },
+  {
     "id": "W7162802301",
     "title": "mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol",
     "authors": [
@@ -40,6 +72,23 @@
     "topics": []
   },
   {
+    "id": "W7249436110",
+    "title": "“Multimodal Information Synthesis for AI-Assisted Agricultural Field Assessment Using Model Context Protocol”",
+    "authors": [
+      "Stefan Stiller",
+      "Tomoaki Yamaguchi",
+      "Masahiro Ryo"
+    ],
+    "published": "2026-12-01",
+    "venue": "Smart Agricultural Technology",
+    "type": "article",
+    "url": "https://doi.org/10.1016/j.atech.2026.102830",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-10",
+    "topics": []
+  },
+  {
     "id": "W7241964070",
     "title": "Integración de MCP y LLM para consultas conversacionales en bases de datos empresariales",
     "authors": [
@@ -54,6 +103,27 @@
     "openAccess": true,
     "citedBy": 0,
     "added": "2026-12-02",
+    "topics": []
+  },
+  {
+    "id": "W7249973359",
+    "title": "Ensuring Reliability in AI Counseling Systems for the Elderly: Focusing on an MCP-Based Judgment-Action Separation Architecture",
+    "authors": [
+      "Wonho Seong",
+      "Minjae Kim",
+      "Sechan Jeong",
+      "Yungyeong Kim",
+      "류유라",
+      "Sehyoung Kim",
+      "Juyoung Kang"
+    ],
+    "published": "2026-11-30",
+    "venue": "Korean Journal of Digital Industry",
+    "type": "article",
+    "url": "https://doi.org/10.7838/kjdi.2026.31.4.163",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-10",
     "topics": []
   },
   {
@@ -545,7 +615,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 37,
+    "citedBy": 38,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -603,7 +673,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 44,
+    "citedBy": 45,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1285,7 +1355,7 @@
     "type": "article",
     "url": "https://doi.org/10.1016/j.jisa.2026.104645",
     "openAccess": true,
-    "citedBy": 50,
+    "citedBy": 52,
     "added": "2026-11-25",
     "topics": [
       "security",
@@ -1378,7 +1448,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1113,
+    "citedBy": 1123,
     "added": "2026-11-25",
     "topics": [
       "security"

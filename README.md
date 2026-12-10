@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**720** preprints · **541** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**721** preprints · **545** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,11 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 720 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 721 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-08 | [DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029) | Yang Zhang, Chengquan Guo, Qichang Liu et al. |
 | 2026-12-08 | [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) | Hemanth HM |
 | 2026-12-07 | [A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform](https://arxiv.org/abs/2612.11377) | Elias Grünewald, Louis Agha-Mir-Salim, Anna Brabeck et al. |
 | 2026-12-07 | [GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning](https://arxiv.org/abs/2612.10184) | Feiyang Li, Arijit Khan, Zhan Shi et al. |
@@ -74,26 +75,25 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-12-01 | [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](https://arxiv.org/abs/2612.02770) | Pierre-Luc Bacon, Vincent Taboga, Jean-Maxime Larouche |
 | 2026-12-01 | [Understanding the Evolution of Quantum Circuits via Agentic Systems](https://arxiv.org/abs/2612.02678) | Devroop Kar, Travis Desell |
 | 2026-12-01 | [Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams](https://arxiv.org/abs/2612.02549) | Phillip Lee, Vladimir Demidov, Manuel Meinert et al. |
-| 2026-12-01 | [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) | Wei Alexander Xin, Akshat Bhandari, Aaron Fan et al. |
 
-<sub>Last updated 2026-12-09.</sub>
+<sub>Last updated 2026-12-10.</sub>
 
 ## Latest published papers
 
-Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 541 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 545 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Venue |
 | --- | --- | --- |
+| 2026-12-08 | [Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol](https://openalex.org/W7249054282) | International Journal of Computer (IJC) |
+| 2026-12-08 | [Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP](https://openalex.org/W7249355855) | Bulletin of Computer Science Research |
 | 2026-12-02 | [mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol](https://doi.org/10.1093/bioadv/vbag365) | Bioinformatics Advances |
 | 2026-12-02 | [LLM-MCP-based ship behavior recognition method](https://doi.org/10.1117/12.3136972) | International Conference on Intelligent Traffic Systems and Smart City (ITSSC) |
+| 2026-12-01 | [“Multimodal Information Synthesis for AI-Assisted Agricultural Field Assessment Using Model Context Protocol”](https://doi.org/10.1016/j.atech.2026.102830) | Smart Agricultural Technology |
 | 2026-11-30 | [Integración de MCP y LLM para consultas conversacionales en bases de datos empresariales](https://doi.org/10.56124/encriptar.v9i18.008) | Revista Científica de Informática ENCRIPTAR |
+| 2026-11-30 | [Ensuring Reliability in AI Counseling Systems for the Elderly: Focusing on an MCP-Based Judgment-Action Separation Architecture](https://doi.org/10.7838/kjdi.2026.31.4.163) | Korean Journal of Digital Industry |
 | 2026-11-28 | [AI Cybersecurity with MCP Server-An AI-Powered Vulnerability Detection and Analysis System](https://doi.org/10.26562/ijirae.2026.v1311.15) | International Journal of Innovative Research in Advanced Engineering |
 | 2026-11-27 | [БЕЗПЕКА MCP-СЕРВЕРІВ: ПРИНЦИПИ РОЗМЕЖУВАННЯ ДОСТУПУ ТА ЗАХИСТ ВІД АТАК](https://doi.org/10.36074/grail-of-science.27.11.2026.104) | ГРААЛЬ НАУКИ |
 | 2026-11-25 | [Human–Agent Collaboration in CAD-to-Revit Reconstruction: An MCP-Based Framework and Case Study](https://doi.org/10.3390/buildings16234723) | Buildings |
-| 2026-11-24 | [Azure Functions as Scalable Agent MCP Tools: Architecture and Model-Based Evaluation of Elastic, Serverless Tool Invocation for AI Agents](https://doi.org/10.5120/ijcaf628698ff2b2) | International Journal of Computer Applications |
-| 2026-11-23 | [A Multilingual Security Benchmark for Indirect Prompt Injection in a Local Model Context Protocol File‐Summarization Workflow](https://doi.org/10.1002/spy2.70272) | Security and Privacy |
-| 2026-11-22 | [Fully automated safety monitoring via sensor-based agentic LLM with Model Context Protocol](https://doi.org/10.1016/j.autcon.2026.107392) | Automation in Construction |
-| 2026-11-21 | [Beyond Jenkins Logs: Benchmarking MCP-Enabled AI for Root-Cause Analysis and Remediation in Enterprise CI/CD](https://openalex.org/W7238546181) | International Journal of Business & Computational Science |
 
 ## Survey references
 
