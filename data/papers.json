@@ -1,5 +1,43 @@
 [
   {
+    "id": "2612.16868",
+    "title": "Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner",
+    "authors": [
+      "Kim Anh-Do Thi",
+      "Amber Bennoui",
+      "Thanh M. Truong-Le",
+      "Hoang-Ly Nguyen",
+      "Thai-Minh Truong",
+      "Thanh-Cong Nguyen",
+      "Duc-Ly Vu"
+    ],
+    "published": "2026-12-10",
+    "category": "cs.CR",
+    "summary": "Model Context Protocol (MCP) servers connect large language model applications to external tools and data, creating security-relevant surfaces across both executable code and model-visible metadata. In this paper, we present an empirical characterization of benign and malicious Python-based MCP server packages and evaluate how existing security scanners detect and interpret their signals. Across 264 labeled packages (130 benign and 134 malicious), we measure 86 observable features using 387 variables derived from source code, program relations, security rules, and metadata. Twenty-one features satisfy our broad discrimination criteria, eight remain robust across sensitivity analyses, and five rare indicators provide complementary evidence. These results further show that security-sensitive capabilities also occur in benign packages, demonstrating that statistical association or an isolated API match does not establish malicious intent. Building on this characterization, we evaluate three existing MCP security scanners across four experimental configurations of Cisco MCP Scanner, MCP Shield, and Snyk Agent Scan. Evaluation coverage ranges from 77.65\\% to 96.97\\%, while detection behavior varies substantially: the source-code Cisco configuration reaches 100\\% recall with 0\\% specificity, whereas MCP Shield reaches 3.05\\% recall and Snyk reaches 71.76\\% recall with 25.97\\% specificity. Moreover, finding-level review reveals that package-level alerts do not necessarily identify the relevant attack indicator, goal, component, or execution sink. Collectively, these findings motivate MCP security assessments that combine implementation-level and model-visible evidence, report coverage and uncertainty explicitly, and treat scanner findings as investigation signals rather than proof of maliciousness.",
+    "url": "https://arxiv.org/abs/2612.16868",
+    "added": "2026-12-11",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.16751",
+    "title": "The Knowledge-Context Protocol for Chemistry",
+    "authors": [
+      "Matthew Hart",
+      "Théo A. Neukomm",
+      "Philippe Schwaller"
+    ],
+    "published": "2026-12-10",
+    "category": "cs.AI",
+    "summary": "Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge, it often returns disconnected text and offers little guarantee that a retrieved fact was actually used. We present the Knowledge- Context Protocol (KCP), a Model Context Protocol-based format that packages an ontology as a callable cartridge paired with search, query, and reasoning tools. This framework allows for assertions to be tracked and verified at inference time. We further pair KCP with automated natural language benchmark construction from the information in the ontologies. We evaluate nine open-weight and frontier models on 440 chemistry questions on acid base conjugation and reaction clas- sification. When evaluated on QA accuracy, access to the KCP cartridge shows clear improvement over the tested baselines. Tool use analysis shows that correct answers are predominantly those reaching the required ontological entities. While the KCP is only applied to chemistry in this case, we position it as a route to grounded, locally-deployable domain expertise for large language models.",
+    "url": "https://arxiv.org/abs/2612.16751",
+    "added": "2026-12-11",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
     "id": "2612.14029",
     "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
     "authors": [

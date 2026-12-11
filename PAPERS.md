@@ -1,9 +1,11 @@
 # Preprints
 
-721 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+723 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (21)
+## December 2026 (23)
 
+- [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) · Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le et al.
+- [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) · Matthew Hart, Théo A. Neukomm, Philippe Schwaller
 - [DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029) · Yang Zhang, Chengquan Guo, Qichang Liu et al.
 - [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) · Hemanth HM
 - [A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform](https://arxiv.org/abs/2612.11377) · Elias Grünewald, Louis Agha-Mir-Salim, Anna Brabeck et al.
