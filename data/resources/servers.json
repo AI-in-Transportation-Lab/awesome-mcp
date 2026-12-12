@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "OursMeme MCP",
+      "url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+      "description": "Provides perpetual futures market data and builds unsigned transaction calldata on BNB Chain testnet over Streamable HTTP.",
+      "tags": [
+        "finance",
+        "web3",
+        "remote"
+      ]
     }
   ]
 }
