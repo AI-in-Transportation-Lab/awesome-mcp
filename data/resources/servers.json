@@ -200,7 +200,7 @@
     {
       "name": "OursMeme MCP",
       "url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
-      "description": "Remote Streamable HTTP MCP server and CLI bridge for BNB Chain perpetual futures market data across 11 Pyth feeds (including 24/7 Gold XAU and Silver XAG), 0.02% OI-balancing / 0.035% standard fees, unsigned EVM calldata builders, and contract-capped SubaccountRouter sessions on BNB Chain testnet",
+      "description": "Provides perpetual futures market data and builds unsigned transaction calldata on BNB Chain testnet over Streamable HTTP.",
       "tags": [
         "finance",
         "web3",

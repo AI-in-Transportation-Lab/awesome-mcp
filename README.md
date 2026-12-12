@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**721** preprints · **545** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
+**723** preprints · **545** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,12 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 721 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 723 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-10 | [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) | Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le et al. |
+| 2026-12-10 | [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) | Matthew Hart, Théo A. Neukomm, Philippe Schwaller |
 | 2026-12-08 | [DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029) | Yang Zhang, Chengquan Guo, Qichang Liu et al. |
 | 2026-12-08 | [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) | Hemanth HM |
 | 2026-12-07 | [A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform](https://arxiv.org/abs/2612.11377) | Elias Grünewald, Louis Agha-Mir-Salim, Anna Brabeck et al. |
@@ -73,10 +75,8 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-12-02 | [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) | Ridwan Amure, Precious Sanni |
 | 2026-12-02 | [Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries](https://arxiv.org/abs/2612.03557) | Jeremy Canale, Fabien Soulis |
 | 2026-12-01 | [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](https://arxiv.org/abs/2612.02770) | Pierre-Luc Bacon, Vincent Taboga, Jean-Maxime Larouche |
-| 2026-12-01 | [Understanding the Evolution of Quantum Circuits via Agentic Systems](https://arxiv.org/abs/2612.02678) | Devroop Kar, Travis Desell |
-| 2026-12-01 | [Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams](https://arxiv.org/abs/2612.02549) | Phillip Lee, Vladimir Demidov, Manuel Meinert et al. |
 
-<sub>Last updated 2026-12-10.</sub>
+<sub>Last updated 2026-12-11.</sub>
 
 ## Latest published papers
 
@@ -147,7 +147,7 @@ MCP servers that expose tools, resources and prompts for real systems
 | [Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) | Search locally captured screen text and audio history from an MCP client; needs a running Screenpipe instance and is source-available | `recall` `local` |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Lets a coding agent edit footage, add narration and captions, and render a checked MP4, as a CLI and MCP server | `video` |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local-first payment runtime for agents with a stdio MCP server, owner-set limits and approval, and x402 payments; macOS on Apple Silicon only | `payments` |
-| [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) | Remote Streamable HTTP MCP server and CLI bridge for BNB Chain perpetual futures market data across 11 Pyth feeds (including 24/7 Gold XAU and Silver XAG), 0.02% OI-balancing / 0.035% standard fees, unsigned EVM calldata builders, and contract-capped SubaccountRouter sessions on BNB Chain testnet | `finance` `web3` `remote` |
+| [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) | Provides perpetual futures market data and builds unsigned transaction calldata on BNB Chain testnet over Streamable HTTP. | `finance` `web3` `remote` |
 
 ## Clients
 
