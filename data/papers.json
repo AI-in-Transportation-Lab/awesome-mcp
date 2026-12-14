@@ -1,5 +1,21 @@
 [
   {
+    "id": "2612.18401",
+    "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+    "authors": [
+      "Haifeng Sun",
+      "Guojun Li"
+    ],
+    "published": "2026-12-11",
+    "category": "cs.AI",
+    "summary": "Tasks for large language model agents now range from single tool calls to workflows that combine local tools with remote services. A command-line interface (CLI) lets an agent work with local files, run shell commands, and use Git. The Model Context Protocol (MCP) can connect the same agent to email, calendars, and cloud storage. These interfaces rely on different access checks. The operating system controls local file access. A remote MCP server using HTTP authorization checks the client's access token. Both checks can succeed even when sending a file twice exceeds the user's grant. We ask what an agent must remember when control passes between these tools and returns. Our monitor applies each executor's permissions during its call. It carries forward the quota already spent and the labels on private or untrusted inputs. For policies with independent recipient quotas, we derive the minimum number of states a handoff must distinguish when neither executor can consult earlier records. In a four-recipient example, the minimum rises from 5 states with no steps after return to 41 with one step and 626 with four. Independent checks confirm the predicted partitions in 728 uniform-quota and 7,680 restricted-return configurations. We also replay two models' recorded tool calls for 97 AgentDojo tasks. Under one fixed tool placement, permanently retaining each executor's restrictions blocks both schedules on 28 tasks. Limiting those restrictions to each call preserves both schedules on all 28.",
+    "url": "https://arxiv.org/abs/2612.18401",
+    "added": "2026-12-14",
+    "topics": [
+      "security"
+    ]
+  },
+  {
     "id": "2612.16868",
     "title": "Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner",
     "authors": [
@@ -1494,6 +1510,22 @@
       "benchmark",
       "agents"
     ]
+  },
+  {
+    "id": "2612.17474",
+    "title": "Selective Tool-Context Calibration for MCP Agents",
+    "authors": [
+      "Toshiaki Sota",
+      "Mitsuhiro Nakayama",
+      "Takehiko Yamaguchi",
+      "Michiaki Tatsubori"
+    ],
+    "published": "2026-10-28",
+    "category": "cs.CL",
+    "summary": "Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fold (query-level lower confidence bound, nested leave-one-case-out). On extended MCPToolBench++ (685 tools; pools 32-256; eight local small LLMs), the verdict is asymmetric: the retriever configuration (dense, lexical, hybrid fusion, local-LLM query expansion), selectable by gold-tool recall without target-LLM generations, passes, while generation-based context-assembly calibration (retrieval depth K, description variant v) fails at every granularity, also post hoc under a uniformly re-authored corpus.",
+    "url": "https://arxiv.org/abs/2612.17474",
+    "added": "2026-12-14",
+    "topics": []
   },
   {
     "id": "2610.38924",
