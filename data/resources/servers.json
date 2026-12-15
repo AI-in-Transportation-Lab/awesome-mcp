@@ -196,6 +196,18 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Health Vietnam MCP",
+      "url": "https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp",
+      "description": "Zero-auth Streamable HTTP remote MCP server (https://healthvietnam.com/mcp) providing 8-language medical search, a 2-level medical knowledge graph, and 37 stateless clinical calculators",
+      "tags": [
+        "healthcare",
+        "medical",
+        "search",
+        "remote"
+      ],
+      "official": true
     }
   ]
 }
