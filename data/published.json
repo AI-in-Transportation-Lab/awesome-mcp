@@ -1,5 +1,22 @@
 [
   {
+    "id": "W7250711719",
+    "title": "An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs",
+    "authors": [
+      "Diego Cancho",
+      "José Arenas-Conde",
+      "Lenis Wong"
+    ],
+    "published": "2026-12-11",
+    "venue": "Engineering Technology & Applied Science Research",
+    "type": "article",
+    "url": "https://doi.org/10.48084/etasr.21077",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-14",
+    "topics": []
+  },
+  {
     "id": "W7249054282",
     "title": "Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol",
     "authors": [
@@ -73,7 +90,7 @@
   },
   {
     "id": "W7249436110",
-    "title": "“Multimodal Information Synthesis for AI-Assisted Agricultural Field Assessment Using Model Context Protocol”",
+    "title": "“Multimodal information synthesis for AI-assisted agricultural field assessment using model context protocol”",
     "authors": [
       "Stefan Stiller",
       "Tomoaki Yamaguchi",
@@ -615,7 +632,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 38,
+    "citedBy": 39,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -732,7 +749,7 @@
       "Maria Carlos Pereira"
     ],
     "published": "2026-10-13",
-    "venue": "Next research.",
+    "venue": "Next Research",
     "type": "article",
     "url": "https://doi.org/10.1016/j.nexres.2026.102565",
     "openAccess": true,
@@ -821,7 +838,7 @@
       "Álvaro Michelena",
       "Daniel Rodríguez Olmo",
       "Esteban Jove",
-      "Jose Luis Calvo  Rolle"
+      "Jose Luis Calvo Rolle"
     ],
     "published": "2026-10-08",
     "venue": "Simposios del Comité Español de Automática (CEA)",
@@ -998,6 +1015,25 @@
     "topics": []
   },
   {
+    "id": "W7214188702",
+    "title": "Spatial and Semantic Reasoning for LLM-Driven Robot Navigation via MCP",
+    "authors": [
+      "Jungsoo Lee",
+      "Jaegyun Park",
+      "Wansoo Kim"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Control, Automation and Systems (ICCAS)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.23919/iccas71419.2026.11813616",
+    "openAccess": true,
+    "citedBy": 1,
+    "added": "2026-12-14",
+    "topics": [
+      "robotics"
+    ]
+  },
+  {
     "id": "W7224431648",
     "title": "FATB and LinTS: reinforcement learning-based multi-agent coordination within the model context protocol",
     "authors": [
@@ -1009,7 +1045,7 @@
       "Jish Joy"
     ],
     "published": "2026-10-01",
-    "venue": "IET conference proceedings.",
+    "venue": "IET Conference Proceedings",
     "type": "conference-paper",
     "url": "https://doi.org/10.1049/icp.2026.3773",
     "openAccess": false,
@@ -1200,6 +1236,60 @@
     "openAccess": false,
     "citedBy": 0,
     "added": "2026-12-02",
+    "topics": []
+  },
+  {
+    "id": "W7250274499",
+    "title": "Poster Paper: Not Just a Transport Flag: The Trust-Model Transition of Cloud-Deployed MCP Servers",
+    "authors": [
+      "Robert Delfs",
+      "Dalal N. Alharthi"
+    ],
+    "published": "2026-10-01",
+    "venue": "IEEE International Conference on Cloud Engineering",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/ic2e69790.2026.00036",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-14",
+    "topics": []
+  },
+  {
+    "id": "W7250329533",
+    "title": "SecureMCP-Agent: Policy-Governed Multi-Agent Shielding for Model Context Protocol Workflows",
+    "authors": [
+      "Shijie Li",
+      "Gan Yang",
+      "Yuanhao Jin",
+      "Jiawen Song",
+      "Fengjiao Sheng"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Artificial Intelligence and Automation Control (AIAC)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/aiac72260.2026.11815363",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-14",
+    "topics": [
+      "security",
+      "agents"
+    ]
+  },
+  {
+    "id": "W7250377583",
+    "title": "A Model Context Protocol-Based Agent Plugin for Learning Assessment: Design and Implementation",
+    "authors": [
+      "Xiaolin Liu",
+      "Xibin Sun"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Artificial Intelligence and Automation Control (AIAC)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/aiac72260.2026.11815249",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-14",
     "topics": []
   },
   {
@@ -1448,7 +1538,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1123,
+    "citedBy": 1121,
     "added": "2026-11-25",
     "topics": [
       "security"

@@ -1,9 +1,10 @@
 # Preprints
 
-723 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+725 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (23)
+## December 2026 (24)
 
+- [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](https://arxiv.org/abs/2612.18401) · Haifeng Sun, Guojun Li
 - [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) · Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le et al.
 - [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) · Matthew Hart, Théo A. Neukomm, Philippe Schwaller
 - [DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029) · Yang Zhang, Chengquan Guo, Qichang Liu et al.
@@ -85,12 +86,13 @@
 - [When Neither Side Confirms: Destructive Tool Approval Across MCP Servers and Hosts](https://arxiv.org/abs/2611.02527) · Junwei Yao, Zike Yang, Zhijun Wang et al.
 - [Toward Agentic AI-Ready Workflows in Built Environment Organizations: Knowledge Structures and Interoperability Challenges](https://arxiv.org/abs/2611.02286) · Ahmet Bahaddin Ersoz, Justin McHenry, Yevgeniya Kovalchuk et al.
 
-## October 2026 (53)
+## October 2026 (54)
 
 - [How Much Can Tool Calls Reveal About You? Privacy Leakage from Tool-Call Traces](https://arxiv.org/abs/2610.41885) · Donghang Duan, Qingyu Liu, Yifei Liu et al.
 - [EvoMCP: Co-evolving MCP agents and training data](https://arxiv.org/abs/2610.41479) · Xuanang Gao, Kepeng Lin, Xinyan Shi et al.
 - [Cross-Interface Authorization for AI Computer-Use Agents](https://arxiv.org/abs/2610.41397) · Genliang Zhu, Chu Wang
 - [PCM: A Proof-Carrying Message Protocol for Verifiable Multi-Agent Communication](https://arxiv.org/abs/2610.39109) · Bravish Ghosh
+- [Selective Tool-Context Calibration for MCP Agents](https://arxiv.org/abs/2612.17474) · Toshiaki Sota, Mitsuhiro Nakayama, Takehiko Yamaguchi et al.
 - [TreasuryQA Bench: Can AI Agents Work an Archive of Scanned Financial Records?](https://arxiv.org/abs/2610.38924) · Ritiz Tambi, Sahar Shayegan, Joshua Meyer et al.
 - [How Deterministic SAST and AI Security Agents Divide the Work: Coverage, Harness Policy and Cost in Snyk VulnBench 2.0](https://arxiv.org/abs/2610.38617) · Liran Tal, Chris Liu, Charlotte Fereday et al.
 - [Measuring Users' Security and Privacy Concerns About Third-Party Community Bots on Discord](https://arxiv.org/abs/2610.36626) · Kofi Ampomah, Tu Le

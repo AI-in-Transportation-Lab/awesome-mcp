@@ -200,7 +200,7 @@
     {
       "name": "OursMeme MCP",
       "url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
-      "description": "Provides perpetual futures market data and builds unsigned transaction calldata on BNB Chain testnet over Streamable HTTP.",
+      "description": "Exposes BNB Chain testnet demo market data over Streamable HTTP for comparing perpetual futures markets.",
       "tags": [
         "finance",
         "web3",
