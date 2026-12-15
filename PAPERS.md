@@ -1,9 +1,15 @@
 # Preprints
 
-725 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+731 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (24)
+## December 2026 (30)
 
+- [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756) · Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar et al.
+- [Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs](https://arxiv.org/abs/2612.22224) · Franz Christopher Kunze, Felix Leonhard Janzen, Manjinder Singh et al.
+- [Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution](https://arxiv.org/abs/2612.21382) · Abhijeet Apsunde, Prasad Wali, Paul Son et al.
+- [Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497) · Lei Zhang
+- [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) · Fritz Lekschas, Emily Reif
+- [PaperPush: A Toolkit and AI Companion for Scientific Publishing](https://arxiv.org/abs/2612.19299) · Joseph Rich, Lior Pachter
 - [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](https://arxiv.org/abs/2612.18401) · Haifeng Sun, Guojun Li
 - [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) · Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le et al.
 - [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) · Matthew Hart, Théo A. Neukomm, Philippe Schwaller

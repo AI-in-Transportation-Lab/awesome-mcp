@@ -529,7 +529,7 @@
     "venue": "Engineering Research Express",
     "type": "article",
     "url": "https://doi.org/10.1088/2631-8695/aebaee",
-    "openAccess": true,
+    "openAccess": false,
     "citedBy": 0,
     "added": "2026-11-25",
     "topics": []
@@ -632,7 +632,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 39,
+    "citedBy": 40,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1538,7 +1538,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1121,
+    "citedBy": 1124,
     "added": "2026-11-25",
     "topics": [
       "security"
