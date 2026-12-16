@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**725** preprints · **550** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
+**731** preprints · **550** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,16 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 725 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 731 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-14 | [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756) | Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar et al. |
+| 2026-12-14 | [Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs](https://arxiv.org/abs/2612.22224) | Franz Christopher Kunze, Felix Leonhard Janzen, Manjinder Singh et al. |
+| 2026-12-14 | [Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution](https://arxiv.org/abs/2612.21382) | Abhijeet Apsunde, Prasad Wali, Paul Son et al. |
+| 2026-12-13 | [Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497) | Lei Zhang |
+| 2026-12-12 | [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) | Fritz Lekschas, Emily Reif |
+| 2026-12-11 | [PaperPush: A Toolkit and AI Companion for Scientific Publishing](https://arxiv.org/abs/2612.19299) | Joseph Rich, Lior Pachter |
 | 2026-12-11 | [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](https://arxiv.org/abs/2612.18401) | Haifeng Sun, Guojun Li |
 | 2026-12-10 | [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) | Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le et al. |
 | 2026-12-10 | [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) | Matthew Hart, Théo A. Neukomm, Philippe Schwaller |
@@ -69,14 +75,8 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-12-03 | [Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery](https://arxiv.org/abs/2612.06553) | Olympia Saha, Suraj Arulmozhi, Srinivasan Manoharan |
 | 2026-12-03 | [RECOON - Research Environment for Cyber Offensive Operations on Networks](https://arxiv.org/abs/2612.05992) | Rui Fernandes, Nuno Lopes, Joaquim Gonçalves et al. |
 | 2026-12-03 | [Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI](https://arxiv.org/abs/2612.05877) | Fathima Nuzla Ismail, Shanika Amarasoma, Abira Sengupta |
-| 2026-12-03 | [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) | Boyang Ma, Jinku Li, Ming Li et al. |
-| 2026-12-03 | [From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries](https://arxiv.org/abs/2612.05213) | David Schmidt, Patrick Felbauer, Gabriel Gegenhuber et al. |
-| 2026-12-03 | [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) | Nguyen Tran Thanh Lam |
-| 2026-12-02 | [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/abs/2612.03735) | Riccardo D'Ercole, Kaushik Pillalamarri, Eva Gmelich Meijling et al. |
-| 2026-12-02 | [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) | Ridwan Amure, Precious Sanni |
-| 2026-12-02 | [Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries](https://arxiv.org/abs/2612.03557) | Jeremy Canale, Fabien Soulis |
 
-<sub>Last updated 2026-12-14.</sub>
+<sub>Last updated 2026-12-15.</sub>
 
 ## Latest published papers
 
