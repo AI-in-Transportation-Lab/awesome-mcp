@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "OursMeme MCP",
+      "url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+      "description": "Exposes BNB Chain testnet demo market data over Streamable HTTP for comparing perpetual futures markets.",
+      "tags": [
+        "finance",
+        "web3",
+        "remote"
+      ]
     }
   ]
 }
