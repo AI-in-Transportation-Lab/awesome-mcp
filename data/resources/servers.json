@@ -196,6 +196,15 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Magic Hour MCP",
+      "url": "https://github.com/magichourhq/magic-hour-mcp",
+      "description": "Official MCP server for AI video, image, and audio creation and editing (text-to-video, image-to-video, lip sync, AI image editor, voice generation) via hosted Streamable HTTP (https://mcp.magichour.ai/) or stdio.",
+      "tags": [
+        "video",
+        "design"
+      ]
     }
   ]
 }
