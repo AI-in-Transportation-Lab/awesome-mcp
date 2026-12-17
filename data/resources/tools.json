@@ -61,6 +61,14 @@
       "tags": [
         "testing"
       ]
+    },
+    {
+      "name": "agentest",
+      "url": "https://github.com/srpadmanabhuni/agentest",
+      "description": "Local stdio MCP server that judges a recorded agent's tool-call trace with offline, deterministic checks, such as wrong tool arguments, skipped approvals or false success claims",
+      "tags": [
+        "testing"
+      ]
     }
   ]
 }
