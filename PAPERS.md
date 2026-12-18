@@ -1,9 +1,15 @@
 # Preprints
 
-731 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+738 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (30)
+## December 2026 (36)
 
+- [CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents](https://arxiv.org/abs/2612.28569) · Xu Zheng, FeiYu Wu, YiMing Dai et al.
+- [AXN: an agent interconnection and exchange network architecture](https://arxiv.org/abs/2612.28070) · Zihao Shao, Zhengjie Sun, Juanjuan Chen et al.
+- [AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](https://arxiv.org/abs/2612.25601) · Saloni Garg, Amit Sagtani
+- [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](https://arxiv.org/abs/2612.25397) · Xuechun Luo, Ray Zhang, Haoyu Zhou et al.
+- [From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM](https://arxiv.org/abs/2612.24427) · Carlota de la Vega-Soriano, Irene Gosálvez-White, Roberto Magán-Carrión et al.
+- [LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design](https://arxiv.org/abs/2612.23474) · Amir Behbahanian, Kyungjin Moon
 - [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756) · Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar et al.
 - [Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs](https://arxiv.org/abs/2612.22224) · Franz Christopher Kunze, Felix Leonhard Janzen, Manjinder Singh et al.
 - [Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution](https://arxiv.org/abs/2612.21382) · Abhijeet Apsunde, Prasad Wali, Paul Son et al.
@@ -35,7 +41,7 @@
 - [Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams](https://arxiv.org/abs/2612.02549) · Phillip Lee, Vladimir Demidov, Manuel Meinert et al.
 - [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) · Wei Alexander Xin, Akshat Bhandari, Aaron Fan et al.
 
-## November 2026 (54)
+## November 2026 (55)
 
 - [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](https://arxiv.org/abs/2612.02513) · Cesar R. Beltrán-Hernández
 - [Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions](https://arxiv.org/abs/2611.41880) · Ziyuan Wang, Genliang Zhu, Xiaobo Chen et al.
@@ -70,6 +76,7 @@
 - [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) · Pranay Gupta, Deepanshu Rohilla
 - [ProdPilot: A Layered Model Context Protocol System for Automated Production Readiness and Deployment of Vibe-Coded Projects](https://arxiv.org/abs/2611.17381) · Muhammad Sudais Khalid, Muhammad Junaid Asif, Rehan Naveed Abbasi et al.
 - [SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol](https://arxiv.org/abs/2611.15680) · Ameen Izhac, Nobuko Yoshida, Ronald Clark
+- [Scraping with Jev: hybrid web extraction with structured decisions](https://arxiv.org/abs/2612.23053) · Harshee Jignesh Shah, Vaibhav Mishra, Jiya Jignesh Shah
 - [OverServe: Resource Amplification Attacks on SaaS Agents via Tool--Prompt Co-Design](https://arxiv.org/abs/2611.14808) · Ruiheng Yu, Oteo Mamo, Siyu Gan et al.
 - [Agent-Guided Discovery of Exchange-Correlation Functionals with Physics-based Validation](https://arxiv.org/abs/2611.13329) · Achuth Chandrasekhar, Amir Barati Farimani
 - [ShadowBench-MCP: Measuring Shadow Invocations in MCP-Style Tool Routing](https://arxiv.org/abs/2611.11720) · Eyhab Al-Masri, Wenjun Yang

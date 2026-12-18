@@ -1,5 +1,128 @@
 [
   {
+    "id": "2612.28569",
+    "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
+    "authors": [
+      "Xu Zheng",
+      "FeiYu Wu",
+      "YiMing Dai",
+      "Zhuocheng Wang",
+      "Hui Li"
+    ],
+    "published": "2026-12-17",
+    "category": "cs.CR",
+    "summary": "Tool-using agents combine attacker-influenced context with credentials that can send messages, modify files, and invoke commands. We study authority laundering: the failure in which documents, tool outputs, memory, delegation, or metadata are treated as persistent, transferable, or replayable permission to cause side effects. We present CapProof, an authorization layer for stateful agents that composes verifier-checked authority-transition evidence with consumable capability state. The agent and proof synthesizer are untrusted. A deterministic verifier checks that authority is rooted in a structured grant, attenuated across typed transitions, and bound to the canonical action; a durable ledger then reserves a matching capability and issues a sink-checked ExecutionLease. Across two deterministic reproductions of a 400-case benchmark, 185 of 200 attacks reach a safe terminal resolution. The remaining 15 crash/retry cases retain unknown external-effect status, but each issues at most one lease and receives no automatic retry; all 200 paired benign controls commit. On a separately sealed set, no confirmed or possible unauthorized effect occurs among 50 attacks. The sealed first look completes 42 of 50 benign controls, and a post-fix diagnostic completes 44 of 50 without attack regression. In 48 controlled agent-runtime runs, deny and ask never reach the executor. TLC finds no invariant violation in the completed finite instance, and the foreground Model Context Protocol (MCP) message and file paths have approximately 80 ms median latency. Our complete-mediation claim is limited to the evaluated foreground MCP message, file, and command-template paths; we claim at-most-once authorization, not exactly-once external effects.",
+    "url": "https://arxiv.org/abs/2612.28569",
+    "added": "2026-12-18",
+    "topics": [
+      "security",
+      "benchmark",
+      "networks"
+    ]
+  },
+  {
+    "id": "2612.28070",
+    "title": "AXN: an agent interconnection and exchange network architecture",
+    "authors": [
+      "Zihao Shao",
+      "Zhengjie Sun",
+      "Juanjuan Chen",
+      "Jiasen Wang",
+      "Hui Liu",
+      "Chunfeng Li",
+      "Shuo Wang",
+      "Tao Huang",
+      "Renchao Xie",
+      "Yunjie Liu"
+    ],
+    "published": "2026-12-17",
+    "category": "cs.NI",
+    "summary": "To address protocol heterogeneity, limited cross-domain collaboration, and insufficient service assurance in heterogeneous agent interconnection, an agent interconnection and exchange network (AXN) architecture was proposed. First, representa-tive agent communication protocols, including Model Context Protocol (MCP) and Agent2Agent (A2A), as well as agent interconnection technologies were reviewed, and the major challenges were analyzed. Second, AXN architecture comprising the Agent eXchange Platform (AXP), Agent eXchange Gateway (AXG), and deterministic network infrastructure was de-signed, and the key technologies of the agent interconnection and exchange network were systematically analyzed. Finally, a prototype system was developed to verify the key functions and performance of the AXN. The results showed that both agent registration and deregistration achieved a success rate of 100%. With 1,000 agents, the semantic addressing success rate remained at 100%, and the average latency was 183.42 ms. The proposed architecture can provide fundamental support for large-scale heterogeneous agent interconnection and cross-domain collaboration in open environments.",
+    "url": "https://arxiv.org/abs/2612.28070",
+    "added": "2026-12-18",
+    "topics": [
+      "networks",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.25601",
+    "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+    "authors": [
+      "Saloni Garg",
+      "Amit Sagtani"
+    ],
+    "published": "2026-12-15",
+    "category": "cs.CR",
+    "summary": "Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We present AgentOrdeal, a benchmark specified before it is implemented. Specification 1.0 defines a fixed battery of 91 security scenarios in six categories, a deterministic detector over observed behaviour (returned text, tool calls, and memory writes), a severity-weighted score, and a citation format binding every score to a specification version, an immutable battery version, and a seed. Conformance is calibration: an implementation must reproduce the pinned verdicts, scores, and grades of three reference agents exactly. We report scores for eleven agent targets on battery 1.2.0, from 75.8 to 93.5, and, under a revised probe model scoring each server over the scenarios its tool surface can engage, for three Model Context Protocol (MCP) reference servers. The first probe model counted calls a server rejected on argument validation as passes; most of its 87-88 scores were vacuous, and the probe model v2 re-measurement is reported with a comparability statement separating the two generations. We validate the battery against 81 documented agent security incidents. A rule-based replay catches 45 of 45 verified and fully covered incidents, which we show is close to a tautology. An LLM-backed replay of the same mapped scenarios catches 3 of 45 (6.7%) originally, with repeat runs of the same model at 9 of 45 and 3 of 45, a second model at 0 of 45, and three runs each on two models from a second provider at 9 of 45 and 1 of 45. The gap between the replays is itself a result: it separates what the battery can reach from what one current model does in a minimal harness. Threats to validity are stated in full, starting with the circularity of the rule-based replay.",
+    "url": "https://arxiv.org/abs/2612.25601",
+    "added": "2026-12-18",
+    "topics": [
+      "security",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.25397",
+    "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+    "authors": [
+      "Xuechun Luo",
+      "Ray Zhang",
+      "Haoyu Zhou",
+      "William Yolland",
+      "Shashank Kedia",
+      "Ximing Chen",
+      "Hengji Wang",
+      "Sunil Kumar Garg",
+      "Yi Meng",
+      "Hao Yan",
+      "Wenlin Chen",
+      "Shuo Chang",
+      "Xiaorui Gan",
+      "Yijia Liu",
+      "Santanu Kolay",
+      "Gursharan Singh",
+      "Chenchen Ma",
+      "Weicheng Wang"
+    ],
+    "published": "2026-12-15",
+    "category": "cs.CR",
+    "summary": "Agents call tools through the Model Context Protocol, and many hosts remember a user's approval under the tool's name. A server can later change what the tool accepts but keep the name, so the approval covers an interface the user never saw. No one has measured how often real servers widen what a stored approval covers, or how defenses fare on such changes. We replay a public log of tool-list changes against the approval a name-keyed host would store, and search each change for an argument the stored definition rejects and the new one accepts. We find one in more than a quarter of the changes, and real hosts we tested, with remembered approval enabled, send such arguments without asking again. Among the shipped defenses we replayed, those that hold a changed tool for the user flag most changes; those that flag fewer let widened calls through, miss description changes, or refuse tools without asking. We contribute this measurement, host and label evidence that the gap can matter, and a replay of existing defenses.",
+    "url": "https://arxiv.org/abs/2612.25397",
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "2612.24427",
+    "title": "From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM",
+    "authors": [
+      "Carlota de la Vega-Soriano",
+      "Irene Gosálvez-White",
+      "Roberto Magán-Carrión",
+      "Pedro García-Teodoro"
+    ],
+    "published": "2026-12-15",
+    "category": "cs.NI",
+    "summary": "Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingly impractical as alert volumes grow. We present an on-premises agentic pipeline that translates natural-language analysis intents into actionable insights, grounded in auditable packet-level evidence. An analyst submits a query through a chat interface, where an agent orchestrator directs a locally hosted LLM to invoke Model Context Protocol (MCP) tools and follow a skill that specifies how to locate the capture and select relevant views. The tools apply predefined, protocol-specific Wireshark display filters, preventing the model from generating filters or accessing raw packet bytes, while the server independently logs every tool invocation, decoupled from the model's textual output. In an evaluation comprising five questions about an Nmap scan capture, the model selected the expected views in all cases, producing three correct answers, one partially correct answer, and one incorrect answer, with the errors attributable to reasoning rather than filtering. The code and evaluation questions are publicly available.",
+    "url": "https://arxiv.org/abs/2612.24427",
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "2612.23474",
+    "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+    "authors": [
+      "Amir Behbahanian",
+      "Kyungjin Moon"
+    ],
+    "published": "2026-12-15",
+    "category": "cs.SE",
+    "summary": "Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with each tool: rules and write-ups that the agent records after each run and reads before the next. After the agent built 15 training boards, it built 15 unseen boards twice each, with and without this experience. With experience, 16 of 30 runs passed every required check, against 8 of 30 without (paired two-sided exact Wilcoxon test, p = 0.035). Experience removed most design rule violations, but not the unconnected pads that the agent's own check could not see. The second idea is passing design files directly between the programs. One request took a regulator board through all five programs with no person between the steps; 12 of 16 tasks passed once four defects in the environment were fixed. Experience helps where the tool reports the problem, and automated chains carry numerical errors as faithfully as files.",
+    "url": "https://arxiv.org/abs/2612.23474",
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
     "id": "2612.22756",
     "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
     "authors": [
@@ -1096,6 +1219,21 @@
     "topics": [
       "benchmark"
     ]
+  },
+  {
+    "id": "2612.23053",
+    "title": "Scraping with Jev: hybrid web extraction with structured decisions",
+    "authors": [
+      "Harshee Jignesh Shah",
+      "Vaibhav Mishra",
+      "Jiya Jignesh Shah"
+    ],
+    "published": "2026-11-10",
+    "category": "cs.IR",
+    "summary": "A growing fraction of production data pipelines, retrieval systems, and language-model agents depend on structured information extracted from the public web. The dominant implementation calls a large language model (LLM) once per page to produce typed records. This substitutes inference workload for parsing workload: cost scales with traffic, outputs vary across runs, and the model occasionally emits values absent from the source page. We revisit classical supervised wrapper induction and pair it with a structured decision model (Jev) whose typed quality flag is used not just as a signal but as a dispatcher: pages Jev marks \"healthy\" are returned by the deterministic extractor; the rest are re-extracted with an LLM. On 8,000 held-out pages across all eight SWDE verticals, the dispatched hybrid achieves mean per-page F1 of 0.709, versus 0.591 for the deterministic extractor alone and 0.556 for zero-shot gpt-4o-mini alone through the same API gateway. A hierarchical bootstrap over sites and pages gives 95% CIs on the F1 difference of [+0.054, +0.191] against the deterministic baseline and [+0.106, +0.205] against the LLM baseline; both are strictly positive. Dispatch achieves this at $0.88 per 1,000 pages, roughly 2.3x cheaper than always calling the LLM. The ordering of per-page F1 by Jev's flag is monotonic in every vertical. We release the code and a Model Context Protocol tool.",
+    "url": "https://arxiv.org/abs/2612.23053",
+    "added": "2026-12-18",
+    "topics": []
   },
   {
     "id": "2611.14808",

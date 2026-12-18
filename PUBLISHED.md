@@ -1,15 +1,20 @@
 # Published papers
 
-550 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+555 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (6)
+## December 2026 (11)
 
+- [STLF-MCP: a model context protocol server for short-term electrical load forecasting](https://doi.org/10.1016/j.softx.2026.103353) · SoftwareX
+- [Análisis empírico de la adopción del Model Context Protocol (MCP) en el ecosistema de desarrollo de software: Un estudio basado en repositorios públicos de GitHub](https://doi.org/10.22305/ict-unpa.v18.n3.1355) · Informes Científicos - Técnicos UNPA
+- [Análisis estático comparativo de servidores Model Context Protocol orientados a bases de datos e implementados en Java](https://doi.org/10.22305/ict-unpa.v18.n3.1362) · Informes Científicos - Técnicos UNPA
 - [An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs](https://doi.org/10.48084/etasr.21077) · Engineering Technology & Applied Science Research
+- [A Security Middleware as a Modular Tool and MCP Server for Detecting Image-Scaling Attacks in Agentic Multimodal AI](https://doi.org/10.3390/engproc2026169021) · Summer School on Artificial Intelligence in Cybersecurity
 - [Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol](https://openalex.org/W7249054282) · International Journal of Computer (IJC)
 - [Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP](https://openalex.org/W7249355855) · Bulletin of Computer Science Research
 - [mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol](https://doi.org/10.1093/bioadv/vbag365) · Bioinformatics Advances
 - [LLM-MCP-based ship behavior recognition method](https://doi.org/10.1117/12.3136972) · International Conference on Intelligent Traffic Systems and Smart City (ITSSC)
 - [“Multimodal information synthesis for AI-assisted agricultural field assessment using model context protocol”](https://doi.org/10.1016/j.atech.2026.102830) · Smart Agricultural Technology
+- [MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers](https://doi.org/10.1016/j.cose.2026.105283) · Computers & Security
 
 ## November 2026 (25)
 
@@ -95,7 +100,7 @@
 - [IMPROVING ACCESSIBILITY OF OPERATIONAL AVALANCHE BULLETINS THROUGH A MODEL CONTEXT PROTOCOL (MCP) SERVER](https://doi.org/10.15788/1790098830) · International Snow Science Workshop (ISSW)
 - [Trust inversion and its exploitation: A threat model of the Model Context Protocol for agentic AI](https://doi.org/10.46481/jnsps.2026.3748) · Journal of the Nigerian Society of Physical Sciences
 - [Bridging Generative AI and Reservoir Engineering — A Physics-Grounded Model Context Protocol (MCP) for Accurate Reservoir Enginnering Analyses](https://doi.org/10.48072/2525-7579.roge.2026.7023) · Technical Papers ... Rio Oil & Gas
-- [Artificial Intelligence - Model Context Protocol - Review of Real-World Security Threats](https://doi.org/10.61643/c38836) · The Pinnacle A Journal by Scholar-Practitioners
+- [Artificial Intelligence - Model Context Protocol - Review of Real-World Security Threats](https://doi.org/10.61643/c38836) · The Pinnacle: A Journal by Scholar-Practitioners
 - [Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions](https://doi.org/10.1145/3796519) · ACM Transactions on Software Engineering and Methodology
 - [Understanding Bugs in Model Context Protocol Development Frameworks: An Empirical Study](https://doi.org/10.1145/3847119) · ACM Transactions on Software Engineering and Methodology
 - [Designing Model Context Protocol Servers for SAP: Patterns for Secure, Governed Artificial Intelligence Access to SAP Data](https://doi.org/10.5281/zenodo.22756437) · South African Computer Journal

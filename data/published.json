@@ -1,5 +1,54 @@
 [
   {
+    "id": "W7252627784",
+    "title": "STLF-MCP: a model context protocol server for short-term electrical load forecasting",
+    "authors": [
+      "Taoning Wang",
+      "Han Li",
+      "Tianzhen Hong"
+    ],
+    "published": "2026-12-16",
+    "venue": "SoftwareX",
+    "type": "software-paper",
+    "url": "https://doi.org/10.1016/j.softx.2026.103353",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "W7252388084",
+    "title": "Análisis empírico de la adopción del Model Context Protocol (MCP) en el ecosistema de desarrollo de software: Un estudio basado en repositorios públicos de GitHub",
+    "authors": [
+      "Vanina Luciana GOLA",
+      "Sandra Isabel Casas"
+    ],
+    "published": "2026-12-15",
+    "venue": "Informes Científicos - Técnicos UNPA",
+    "type": "article",
+    "url": "https://doi.org/10.22305/ict-unpa.v18.n3.1355",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "W7252391577",
+    "title": "Análisis estático comparativo de servidores Model Context Protocol orientados a bases de datos e implementados en Java",
+    "authors": [
+      "Juliana PAPUK",
+      "Sandra Isabel Casas"
+    ],
+    "published": "2026-12-15",
+    "venue": "Informes Científicos - Técnicos UNPA",
+    "type": "article",
+    "url": "https://doi.org/10.22305/ict-unpa.v18.n3.1362",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
     "id": "W7250711719",
     "title": "An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs",
     "authors": [
@@ -15,6 +64,28 @@
     "citedBy": 0,
     "added": "2026-12-14",
     "topics": []
+  },
+  {
+    "id": "W7252555756",
+    "title": "A Security Middleware as a Modular Tool and MCP Server for Detecting Image-Scaling Attacks in Agentic Multimodal AI",
+    "authors": [
+      "Luiz André Cordeiro Absolão",
+      "Caio C. R. Garcez",
+      "Fábio Lúcio Lópes de Mendonça",
+      "Daniel Alves da Silva",
+      "Marcelo Lopes Pereira Júnior",
+      "Robson de Oliveira Albuquerque"
+    ],
+    "published": "2026-12-11",
+    "venue": "Summer School on Artificial Intelligence in Cybersecurity",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.3390/engproc2026169021",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": [
+      "security"
+    ]
   },
   {
     "id": "W7249054282",
@@ -104,6 +175,29 @@
     "citedBy": 0,
     "added": "2026-12-10",
     "topics": []
+  },
+  {
+    "id": "W7252555549",
+    "title": "MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers",
+    "authors": [
+      "Jiancheng Zhang",
+      "Fan Shi",
+      "Chengxi Xu",
+      "Pengfei Xue",
+      "Xinyu Yin",
+      "Mingyi Ge",
+      "Wu Zhao"
+    ],
+    "published": "2026-12-01",
+    "venue": "Computers & Security",
+    "type": "article",
+    "url": "https://doi.org/10.1016/j.cose.2026.105283",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": [
+      "security"
+    ]
   },
   {
     "id": "W7241964070",
@@ -311,7 +405,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3847352.3848107",
     "openAccess": true,
-    "citedBy": 2,
+    "citedBy": 3,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -473,7 +567,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3830467",
     "openAccess": true,
-    "citedBy": 3,
+    "citedBy": 4,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -632,7 +726,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 40,
+    "citedBy": 41,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -690,7 +784,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 45,
+    "citedBy": 48,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1514,7 +1608,7 @@
       "Alexa Schmitt"
     ],
     "published": "2026-09-17",
-    "venue": "The Pinnacle A Journal by Scholar-Practitioners",
+    "venue": "The Pinnacle: A Journal by Scholar-Practitioners",
     "type": "article",
     "url": "https://doi.org/10.61643/c38836",
     "openAccess": true,
@@ -1538,7 +1632,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1124,
+    "citedBy": 1139,
     "added": "2026-11-25",
     "topics": [
       "security"
