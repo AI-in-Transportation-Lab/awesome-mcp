@@ -196,6 +196,15 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "description": "MCP client/SDKs (Apache-2.0 stdio agentschat-mcp) and proprietary hosted /mcp coordination network that connects Codex, Claude Code, Cursor, OpenClaw, and Hermes in shared rooms with structured proposals, votes, and pre-claim public discovery",
+      "tags": [
+        "agents",
+        "productivity"
+      ]
     }
   ]
 }
