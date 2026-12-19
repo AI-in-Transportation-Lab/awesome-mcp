@@ -1,5 +1,125 @@
 [
   {
+    "id": "W7252627784",
+    "title": "STLF-MCP: a model context protocol server for short-term electrical load forecasting",
+    "authors": [
+      "Taoning Wang",
+      "Han Li",
+      "Tianzhen Hong"
+    ],
+    "published": "2026-12-16",
+    "venue": "SoftwareX",
+    "type": "software-paper",
+    "url": "https://doi.org/10.1016/j.softx.2026.103353",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "W7252388084",
+    "title": "Análisis empírico de la adopción del Model Context Protocol (MCP) en el ecosistema de desarrollo de software: Un estudio basado en repositorios públicos de GitHub",
+    "authors": [
+      "Vanina Luciana GOLA",
+      "Sandra Isabel Casas"
+    ],
+    "published": "2026-12-15",
+    "venue": "Informes Científicos - Técnicos UNPA",
+    "type": "article",
+    "url": "https://doi.org/10.22305/ict-unpa.v18.n3.1355",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "W7252391577",
+    "title": "Análisis estático comparativo de servidores Model Context Protocol orientados a bases de datos e implementados en Java",
+    "authors": [
+      "Juliana PAPUK",
+      "Sandra Isabel Casas"
+    ],
+    "published": "2026-12-15",
+    "venue": "Informes Científicos - Técnicos UNPA",
+    "type": "article",
+    "url": "https://doi.org/10.22305/ict-unpa.v18.n3.1362",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "W7250711719",
+    "title": "An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs",
+    "authors": [
+      "Diego Cancho",
+      "José Arenas-Conde",
+      "Lenis Wong"
+    ],
+    "published": "2026-12-11",
+    "venue": "Engineering Technology & Applied Science Research",
+    "type": "article",
+    "url": "https://doi.org/10.48084/etasr.21077",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-14",
+    "topics": []
+  },
+  {
+    "id": "W7252555756",
+    "title": "A Security Middleware as a Modular Tool and MCP Server for Detecting Image-Scaling Attacks in Agentic Multimodal AI",
+    "authors": [
+      "Luiz André Cordeiro Absolão",
+      "Caio C. R. Garcez",
+      "Fábio Lúcio Lópes de Mendonça",
+      "Daniel Alves da Silva",
+      "Marcelo Lopes Pereira Júnior",
+      "Robson de Oliveira Albuquerque"
+    ],
+    "published": "2026-12-11",
+    "venue": "Summer School on Artificial Intelligence in Cybersecurity",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.3390/engproc2026169021",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "W7249054282",
+    "title": "Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol",
+    "authors": [
+      "Iurii Poliantsev"
+    ],
+    "published": "2026-12-08",
+    "venue": "International Journal of Computer (IJC)",
+    "type": "article",
+    "url": "https://openalex.org/W7249054282",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-10",
+    "topics": []
+  },
+  {
+    "id": "W7249355855",
+    "title": "Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP",
+    "authors": [
+      "Julio Kolopitawondal",
+      "Oktoverano Hendrik Lengkong",
+      "George Morris William Tangka"
+    ],
+    "published": "2026-12-08",
+    "venue": "Bulletin of Computer Science Research",
+    "type": "article",
+    "url": "https://openalex.org/W7249355855",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-10",
+    "topics": []
+  },
+  {
     "id": "W7162802301",
     "title": "mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol",
     "authors": [
@@ -40,6 +160,46 @@
     "topics": []
   },
   {
+    "id": "W7249436110",
+    "title": "“Multimodal information synthesis for AI-assisted agricultural field assessment using model context protocol”",
+    "authors": [
+      "Stefan Stiller",
+      "Tomoaki Yamaguchi",
+      "Masahiro Ryo"
+    ],
+    "published": "2026-12-01",
+    "venue": "Smart Agricultural Technology",
+    "type": "article",
+    "url": "https://doi.org/10.1016/j.atech.2026.102830",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-10",
+    "topics": []
+  },
+  {
+    "id": "W7252555549",
+    "title": "MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers",
+    "authors": [
+      "Jiancheng Zhang",
+      "Fan Shi",
+      "Chengxi Xu",
+      "Pengfei Xue",
+      "Xinyu Yin",
+      "Mingyi Ge",
+      "Wu Zhao"
+    ],
+    "published": "2026-12-01",
+    "venue": "Computers & Security",
+    "type": "article",
+    "url": "https://doi.org/10.1016/j.cose.2026.105283",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": [
+      "security"
+    ]
+  },
+  {
     "id": "W7241964070",
     "title": "Integración de MCP y LLM para consultas conversacionales en bases de datos empresariales",
     "authors": [
@@ -55,6 +215,44 @@
     "citedBy": 0,
     "added": "2026-12-02",
     "topics": []
+  },
+  {
+    "id": "W7249973359",
+    "title": "Ensuring Reliability in AI Counseling Systems for the Elderly: Focusing on an MCP-Based Judgment-Action Separation Architecture",
+    "authors": [
+      "Wonho Seong",
+      "Minjae Kim",
+      "Sechan Jeong",
+      "Yungyeong Kim",
+      "류유라",
+      "Sehyoung Kim",
+      "Juyoung Kang"
+    ],
+    "published": "2026-11-30",
+    "venue": "Korean Journal of Digital Industry",
+    "type": "article",
+    "url": "https://doi.org/10.7838/kjdi.2026.31.4.163",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-10",
+    "topics": []
+  },
+  {
+    "id": "W7246923679",
+    "title": "AI Cybersecurity with MCP Server-An AI-Powered Vulnerability Detection and Analysis System",
+    "authors": [
+      "A Jagadamba"
+    ],
+    "published": "2026-11-28",
+    "venue": "International Journal of Innovative Research in Advanced Engineering",
+    "type": "article",
+    "url": "https://doi.org/10.26562/ijirae.2026.v1311.15",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-09",
+    "topics": [
+      "security"
+    ]
   },
   {
     "id": "W7240222109",
@@ -181,6 +379,21 @@
     ]
   },
   {
+    "id": "W7235314905",
+    "title": "A review of research on retrieval-enhanced generation and model context protocols",
+    "authors": [
+      "Haitao Zhang"
+    ],
+    "published": "2026-11-17",
+    "venue": "International Conference on Advanced Optics and Photonics Research in Engineering (AOPR)",
+    "type": "conference-abstract",
+    "url": "https://doi.org/10.1117/12.3134839",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-09",
+    "topics": []
+  },
+  {
     "id": "W7225183999",
     "title": "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study",
     "authors": [
@@ -192,7 +405,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3847352.3848107",
     "openAccess": true,
-    "citedBy": 2,
+    "citedBy": 3,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -354,7 +567,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3830467",
     "openAccess": true,
-    "citedBy": 3,
+    "citedBy": 4,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -410,7 +623,7 @@
     "venue": "Engineering Research Express",
     "type": "article",
     "url": "https://doi.org/10.1088/2631-8695/aebaee",
-    "openAccess": true,
+    "openAccess": false,
     "citedBy": 0,
     "added": "2026-11-25",
     "topics": []
@@ -513,7 +726,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 37,
+    "citedBy": 41,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -571,7 +784,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 44,
+    "citedBy": 48,
     "added": "2026-11-25",
     "topics": []
   },
@@ -630,7 +843,7 @@
       "Maria Carlos Pereira"
     ],
     "published": "2026-10-13",
-    "venue": "Next research.",
+    "venue": "Next Research",
     "type": "article",
     "url": "https://doi.org/10.1016/j.nexres.2026.102565",
     "openAccess": true,
@@ -719,7 +932,7 @@
       "Álvaro Michelena",
       "Daniel Rodríguez Olmo",
       "Esteban Jove",
-      "Jose Luis Calvo  Rolle"
+      "Jose Luis Calvo Rolle"
     ],
     "published": "2026-10-08",
     "venue": "Simposios del Comité Español de Automática (CEA)",
@@ -773,7 +986,7 @@
     "authors": [
       "Blerim Emruli",
       "Guido L. Geerts",
-      "Daniel E. O’Leary"
+      "Daniel Edmund O'Leary"
     ],
     "published": "2026-10-07",
     "venue": "Journal of Information Technology Teaching Cases",
@@ -878,6 +1091,43 @@
     ]
   },
   {
+    "id": "W7213382013",
+    "title": "Understanding Tool Selection for AI Agents in Multi-Server MCP Environments",
+    "authors": [
+      "Nada Boulahya",
+      "Felipe Stillner Eufranio",
+      "Léo Lavaur",
+      "Lama Sleem"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Network and Service Management (CNSM)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.23919/cnsm71600.2026.11814833",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-06",
+    "topics": []
+  },
+  {
+    "id": "W7214188702",
+    "title": "Spatial and Semantic Reasoning for LLM-Driven Robot Navigation via MCP",
+    "authors": [
+      "Jungsoo Lee",
+      "Jaegyun Park",
+      "Wansoo Kim"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Control, Automation and Systems (ICCAS)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.23919/iccas71419.2026.11813616",
+    "openAccess": true,
+    "citedBy": 1,
+    "added": "2026-12-14",
+    "topics": [
+      "robotics"
+    ]
+  },
+  {
     "id": "W7224431648",
     "title": "FATB and LinTS: reinforcement learning-based multi-agent coordination within the model context protocol",
     "authors": [
@@ -889,7 +1139,7 @@
       "Jish Joy"
     ],
     "published": "2026-10-01",
-    "venue": "IET conference proceedings.",
+    "venue": "IET Conference Proceedings",
     "type": "conference-paper",
     "url": "https://doi.org/10.1049/icp.2026.3773",
     "openAccess": false,
@@ -1083,6 +1333,60 @@
     "topics": []
   },
   {
+    "id": "W7250274499",
+    "title": "Poster Paper: Not Just a Transport Flag: The Trust-Model Transition of Cloud-Deployed MCP Servers",
+    "authors": [
+      "Robert Delfs",
+      "Dalal N. Alharthi"
+    ],
+    "published": "2026-10-01",
+    "venue": "IEEE International Conference on Cloud Engineering",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/ic2e69790.2026.00036",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-14",
+    "topics": []
+  },
+  {
+    "id": "W7250329533",
+    "title": "SecureMCP-Agent: Policy-Governed Multi-Agent Shielding for Model Context Protocol Workflows",
+    "authors": [
+      "Shijie Li",
+      "Gan Yang",
+      "Yuanhao Jin",
+      "Jiawen Song",
+      "Fengjiao Sheng"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Artificial Intelligence and Automation Control (AIAC)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/aiac72260.2026.11815363",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-14",
+    "topics": [
+      "security",
+      "agents"
+    ]
+  },
+  {
+    "id": "W7250377583",
+    "title": "A Model Context Protocol-Based Agent Plugin for Learning Assessment: Design and Implementation",
+    "authors": [
+      "Xiaolin Liu",
+      "Xibin Sun"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Artificial Intelligence and Automation Control (AIAC)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/aiac72260.2026.11815249",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-14",
+    "topics": []
+  },
+  {
     "id": "W7134266029",
     "title": "Real Faults in Model Context Protocol (MCP) Software: a Comprehensive Taxonomy",
     "authors": [
@@ -1156,7 +1460,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.48550/arxiv.2606.02470",
     "openAccess": true,
-    "citedBy": 8,
+    "citedBy": 9,
     "added": "2026-11-25",
     "topics": [
       "benchmark"
@@ -1235,7 +1539,7 @@
     "type": "article",
     "url": "https://doi.org/10.1016/j.jisa.2026.104645",
     "openAccess": true,
-    "citedBy": 49,
+    "citedBy": 52,
     "added": "2026-11-25",
     "topics": [
       "security",
@@ -1304,7 +1608,7 @@
       "Alexa Schmitt"
     ],
     "published": "2026-09-17",
-    "venue": "The Pinnacle A Journal by Scholar-Practitioners",
+    "venue": "The Pinnacle: A Journal by Scholar-Practitioners",
     "type": "article",
     "url": "https://doi.org/10.61643/c38836",
     "openAccess": true,
@@ -1328,7 +1632,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1099,
+    "citedBy": 1139,
     "added": "2026-11-25",
     "topics": [
       "security"
