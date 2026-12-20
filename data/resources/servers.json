@@ -196,6 +196,17 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "SealedIn MCP",
+      "url": "https://github.com/sealedin/sealedin.github.io/tree/main/mcp",
+      "description": "Read-only model, pricing and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid.",
+      "tags": [
+        "ai",
+        "docs",
+        "privacy"
+      ],
+      "official": true
     }
   ]
 }
