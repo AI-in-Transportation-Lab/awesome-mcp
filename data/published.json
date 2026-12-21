@@ -1,5 +1,28 @@
 [
   {
+    "id": "W7252555549",
+    "title": "MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers",
+    "authors": [
+      "Jiancheng Zhang",
+      "Fan Shi",
+      "Chengxi Xu",
+      "Pengfei Xue",
+      "Xinyu Yin",
+      "Mingyi Ge",
+      "Wu Zhao"
+    ],
+    "published": "2026-12-16",
+    "venue": "Computers & Security",
+    "type": "article",
+    "url": "https://doi.org/10.1016/j.cose.2026.105283",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-18",
+    "topics": [
+      "security"
+    ]
+  },
+  {
     "id": "W7252627784",
     "title": "STLF-MCP: a model context protocol server for short-term electrical load forecasting",
     "authors": [
@@ -177,27 +200,20 @@
     "topics": []
   },
   {
-    "id": "W7252555549",
-    "title": "MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers",
+    "id": "W7252880250",
+    "title": "A review of Model Context Protocol (MCP) and MCP servers in building AI agents and agentic systems: Taxonomies, integration strategies and challenges",
     "authors": [
-      "Jiancheng Zhang",
-      "Fan Shi",
-      "Chengxi Xu",
-      "Pengfei Xue",
-      "Xinyu Yin",
-      "Mingyi Ge",
-      "Wu Zhao"
+      "Konstantinos I. Roumeliotis",
+      "Ranjan Sapkota"
     ],
     "published": "2026-12-01",
-    "venue": "Computers & Security",
+    "venue": "Computer Standards & Interfaces",
     "type": "article",
-    "url": "https://doi.org/10.1016/j.cose.2026.105283",
-    "openAccess": false,
+    "url": "https://doi.org/10.1016/j.csi.2026.104227",
+    "openAccess": true,
     "citedBy": 0,
-    "added": "2026-12-18",
-    "topics": [
-      "security"
-    ]
+    "added": "2026-12-21",
+    "topics": []
   },
   {
     "id": "W7241964070",
@@ -382,11 +398,14 @@
     "id": "W7235314905",
     "title": "A review of research on retrieval-enhanced generation and model context protocols",
     "authors": [
-      "Haitao Zhang"
+      "Haitao Zhang",
+      "Jiayi Zhang",
+      "Xiaoyu Li",
+      "Xiaoyi Nie"
     ],
     "published": "2026-11-17",
     "venue": "International Conference on Advanced Optics and Photonics Research in Engineering (AOPR)",
-    "type": "conference-abstract",
+    "type": "conference-paper",
     "url": "https://doi.org/10.1117/12.3134839",
     "openAccess": false,
     "citedBy": 0,
@@ -405,8 +424,29 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3847352.3848107",
     "openAccess": true,
-    "citedBy": 3,
+    "citedBy": 7,
     "added": "2026-11-25",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "W7225879025",
+    "title": "ContractGuard: Auditing Semantic Contracts of MCP Tools for Security Violations",
+    "authors": [
+      "Hengkai Ye",
+      "Zhechang Zhang",
+      "Ruibo Lu",
+      "Jinyuan Jia",
+      "Hong Ping Hu"
+    ],
+    "published": "2026-11-14",
+    "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1145/3830454.3846789",
+    "openAccess": true,
+    "citedBy": 1,
+    "added": "2026-12-21",
     "topics": [
       "security"
     ]
@@ -586,7 +626,7 @@
     "type": "article",
     "url": "https://doi.org/10.3390/fi18110606",
     "openAccess": true,
-    "citedBy": 0,
+    "citedBy": 2,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -726,7 +766,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 41,
+    "citedBy": 56,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -765,7 +805,7 @@
     "type": "article",
     "url": "https://doi.org/10.47191/etj/v11i10.10",
     "openAccess": true,
-    "citedBy": 0,
+    "citedBy": 1,
     "added": "2026-11-25",
     "topics": []
   },
@@ -784,7 +824,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 48,
+    "citedBy": 54,
     "added": "2026-11-25",
     "topics": []
   },
@@ -834,7 +874,7 @@
     "id": "W7221602564",
     "title": "Clinical summarization from FHIR bundles using model context protocol–orchestrated large language models: A scenario-based physician validation study",
     "authors": [
-      "João C. Ferreira",
+      "João Carlos Ferreira",
       "Luís Maia",
       "Ricardo Correia",
       "Alberto Vilas",
@@ -1003,7 +1043,7 @@
     "authors": [
       "Suhani Mohanty",
       "Rayner Dcunha",
-      "Marek Reformat",
+      "Marek Z. Reformat",
       "Petr Musílek"
     ],
     "published": "2026-10-06",
@@ -1387,6 +1427,45 @@
     "topics": []
   },
   {
+    "id": "W7252723855",
+    "title": "Automated FPGA Vulnerability Discovery with Reinforcement Learning and Model Context Protocol",
+    "authors": [
+      "Calvin Yang",
+      "Mohamed Mohamed Abdirahman",
+      "Sena G. Hounsinou"
+    ],
+    "published": "2026-10-01",
+    "venue": "Cyber Awareness and Research Symposium (CARS)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/cars70730.2026.11826959",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-21",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "W7252747775",
+    "title": "AER-MCP: Permission-Aware Semantic Retrieval for Secure Enterprise Agentic AI",
+    "authors": [
+      "Mounish Sunkara",
+      "Rupesh Lankipalli",
+      "Jatan Parikh",
+      "Vishnu Gatla"
+    ],
+    "published": "2026-10-01",
+    "venue": "Cyber Awareness and Research Symposium (CARS)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/cars70730.2026.11826751",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-21",
+    "topics": [
+      "security"
+    ]
+  },
+  {
     "id": "W7134266029",
     "title": "Real Faults in Model Context Protocol (MCP) Software: a Comprehensive Taxonomy",
     "authors": [
@@ -1399,7 +1478,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3850159",
     "openAccess": true,
-    "citedBy": 13,
+    "citedBy": 16,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1523,6 +1602,22 @@
     ]
   },
   {
+    "id": "W7252780101",
+    "title": "Position: Trustworthy Model Context Protocol Enables Responsible Agentic AI!",
+    "authors": [
+      "Arjhun Swaminathan",
+      "Anika Hannemann"
+    ],
+    "published": "2026-09-29",
+    "venue": "International Conference on Machine Learning",
+    "type": "conference-paper",
+    "url": "https://openalex.org/W7252780101",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-21",
+    "topics": []
+  },
+  {
     "id": "W7128805264",
     "title": "Security threat modeling for emerging AI-agent protocols: A comparative analysis of MCP, A2A, agora, and ANP",
     "authors": [
@@ -1539,7 +1634,7 @@
     "type": "article",
     "url": "https://doi.org/10.1016/j.jisa.2026.104645",
     "openAccess": true,
-    "citedBy": 52,
+    "citedBy": 65,
     "added": "2026-11-25",
     "topics": [
       "security",
@@ -1632,7 +1727,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1139,
+    "citedBy": 1215,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1646,7 +1741,7 @@
       "Chang Li",
       "Jiaming Liu",
       "Jin Liu",
-      "Jacky Keung",
+      "Jacky Wai Keung",
       "Xiaoxue Ma"
     ],
     "published": "2026-09-15",
@@ -1759,7 +1854,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3800935.3830851",
     "openAccess": true,
-    "citedBy": 0,
+    "citedBy": 1,
     "added": "2026-11-25",
     "topics": []
   },

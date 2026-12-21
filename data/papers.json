@@ -1,5 +1,57 @@
 [
   {
+    "id": "2612.31030",
+    "title": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+    "authors": [
+      "Patrik P. Süli",
+      "Gergő Szabó",
+      "György Eigner",
+      "Nándor Fodor",
+      "Roland Hollós"
+    ],
+    "published": "2026-12-18",
+    "category": "cs.AI",
+    "summary": "Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs this search, but it needs expert configuration, a low error alone can favour an equation that fits for the wrong reason, and a formula is not interpretable on its own. Syxplain is an open-source web application that finds candidate equations and selects among them using the scientific context. A large language model (LLM) agent configures and steers PySR and sparse identification of nonlinear dynamics (SINDy) searches without access to known equations, and these searches only propose candidates. Numerical code fits each candidate, excludes those that conflict with the context or with the literature (retrieved by an LLM web search or supplied by the user), and ranks the rest by cross-validated error. The recommended equation is scored on a holdout, checked against a noise ceiling and known equations, and explained by an LLM with reference to the literature. The searches run locally or as jobs on a Slurm high-performance computing cluster, and users work through a web interface or a REST API. Through the Model Context Protocol (MCP) endpoint, any MCP-capable assistant or agent system can call Syxplain as a tool. Three use cases, started through this endpoint, on synthetic coating-line data, soil chemistry data and a river-temperature time series, show the Syxplain workflow.",
+    "url": "https://arxiv.org/abs/2612.31030",
+    "added": "2026-12-21",
+    "topics": []
+  },
+  {
+    "id": "2612.30927",
+    "title": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
+    "authors": [
+      "Dani Termaat",
+      "Marios Avgeris",
+      "Chrysa Papagianni"
+    ],
+    "published": "2026-12-18",
+    "category": "cs.AI",
+    "summary": "Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological and administrative domains. Intent translation alone, however, does not address how the resulting objectives are grounded, coordinated, and fulfilled. In response, this work presents AION, an agentic intent-driven orchestration framework for AI-native 6G. AION translates heterogeneous stakeholder intents into measurable objectives grounded in 3GPP intent models, KPI definitions, and service requirements. A management and orchestration fabric of specialized, pluggable agents coordinates the fulfillment of these objectives, separating generative reasoning from execution and relying on established platforms accessed through the Model Context Protocol (MCP). Agents communicate via an Agent-to-Agent (A2A) binding over event streaming that supports dynamic agent discovery and durable, auditable interactions. Using the 6G-Bench reasoning benchmark, we show that AION achieves 84.1% accuracy with a 14B-parameter model, matching that of a 400B-parameter model. An AR-guided maintenance use case further illustrates how AION identifies gaps between standardized QoS characteristics and stakeholder requirements and negotiates feasible targets with stakeholders.",
+    "url": "https://arxiv.org/abs/2612.30927",
+    "added": "2026-12-21",
+    "topics": [
+      "benchmark",
+      "networks",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.29724",
+    "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+    "authors": [
+      "Madhulatha Mandarapu",
+      "Sandeep Kunkunuru"
+    ],
+    "published": "2026-12-17",
+    "category": "cs.CL",
+    "summary": "Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory supersession chains and sever Supreme Court precedent retrieval across the 2024 Indian Penal Code to Bharatiya Nyaya Sanhita transition; and uniform cosine thresholds fail under script-anisotropic floors. We present an embedded Rust property-graph framework (JanSetu-Graph on Samyama-Graph) unifying a Five-Mode Schema-Compiled NLQ and MCP Spectrum: direct clients, bi-encoder HNSW programs (Mode 1), fixed-head and dynamic decision models (Modes 2A--2C), generative MCP or Cypher models (Modes 3--4), and hybrid $G_{\\mathrm{esc}}$ cascades (Mode 5). From one embedding, Mode 1 probes parallel HNSW indexes over tool exemplars and entity slots, resolves $1{:}N$ splits, $M{:}1$ merges, and $1{:}0$ omissions via two-way disambiguation $\\mathcal{D}(\\mathbf{z}, s_0)$ with reverse precedent chaining, and bounds false dispatch via locally-studentized conformal calibration. Proving a Linear-Readout Expressivity Dichotomy, we show how Cypher-AST decision models close overlapping-tool and asymmetric role gaps without token decoding. Across 24 languages, 589 Supreme Court judgments, 31 biomedical tools, and 821 live-database queries on 11 graphs (2.85M nodes, 5.80M edges), we achieve 96.43--100.0% 24-language dispatch in 1.489 ms, 100.0% BNS and precedent recall, 97.5% biomedical Mode 2 accuracy, and 67.76% live-DB accuracy in 23.29 ms (70.36% vs. 21.50% for 7.6B Cypher), sustaining 68.33% under 4-graph merging where fixed heads drop to 0.0%.",
+    "url": "https://arxiv.org/abs/2612.29724",
+    "added": "2026-12-21",
+    "topics": [
+      "networks"
+    ]
+  },
+  {
     "id": "2612.28569",
     "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
     "authors": [
@@ -397,6 +449,22 @@
     "url": "https://arxiv.org/abs/2612.07439",
     "added": "2026-12-07",
     "topics": []
+  },
+  {
+    "id": "2612.07061",
+    "title": "Cost-Gated Semantic Query Plan Arbitration and Data-Model-Invariant Five-Mode MCP Decision Dispatch Across Relational, Columnar, and Graph Databases",
+    "authors": [
+      "Madhulatha Mandarapu",
+      "Sandeep Kunkunuru"
+    ],
+    "published": "2026-12-04",
+    "category": "cs.DB",
+    "summary": "Database systems repeatedly evaluate decisions over dynamic candidate sets---arbitrating physical query plans under stale statistics, triaging subgraphs, or dispatching schema-compiled MCP tools. Fixed-head classifiers require retraining when options change, whereas naive language-model prompting suffers position bias, miscalibration, and high OLTP latency. Across pre-registered hypotheses (H1--H4) and controls (NC1--NC4), we falsify letter binding ([A]--[F]) in Shoonya-Decision ($312.1\\mathrm{M}$ and $1,065.1\\mathrm{M}$), stalling at $40.83\\%$ accuracy and $60.00\\%$ flip rate on Samyama-KG-Decision-Bench-120. Batched Choice-Verify Margin Scoring and AdvKD yield $0.00\\%$ flip rate, $67.50\\%$ LoRA accuracy ($3.33\\,μ\\mathrm{s}$ switch), $66.67\\%$ standalone accuracy ($\\mathrm{ECE}=0.0823$, $100.0\\%$ [ABSTAIN] recall), and $+22.92$ points on unseen options. On Samyama-DBPlan-Bench-100, cost gating ($5.0\\,\\mathrm{ms}$) prevents $338\\times$ OLTP slowdowns (NC3), delivering $87.0\\%$--$89.0\\%$ accuracy, $0$ leaks (NC4), and $9.65\\times$ online ($97.18\\times$ pinned) speedups. Across five MCP modes and $2,311$ live queries on SQLite (Spider), DuckDB (TPC-H), and samyama-graph, Virtual Semantic Graph lifting plus dynamic cross-encoders (MiniLM-L6) reach $82.55\\%$ on Spider's $70.54\\%$ affirmative fragment in $5.55\\,\\mathrm{ms}$ ($577\\times$ faster than DAIL-SQL GPT-4), retain $80.00\\%$--$91.00\\%$ under federation (vs. $0.00\\%$--$3.33\\%$ for fixed heads), and power cascades ($76.98\\%$ Spider, $84.18\\%$ DuckDB) over specialized engines ($55.50\\times$ DuckDB; $1.50\\times$--$62.59\\times$ samyama-graph speedups).",
+    "url": "https://arxiv.org/abs/2612.07061",
+    "added": "2026-12-21",
+    "topics": [
+      "networks"
+    ]
   },
   {
     "id": "2612.06948",
@@ -1674,6 +1742,23 @@
     "topics": [
       "adaptive"
     ]
+  },
+  {
+    "id": "2612.29481",
+    "title": "Developing a Super Intelligence (SI) agent system for NCNR tools and data",
+    "authors": [
+      "Arin Joshi",
+      "Minjae Youn",
+      "Brian B. Maranville",
+      "William D. Ratcliff",
+      "Alan Munter"
+    ],
+    "published": "2026-10-30",
+    "category": "cs.CY",
+    "summary": "Large language model (LLM) agents are increasingly proposed as a way to help researchers work with instruments, data, and software of user facilities, but less attention has been given to what a facility must already have in place for such an agent to be useful. This question is examined by CHRNS-SI, an agent built on NIST's on-premises RChat LLM service for the NIST's Center for Neutron Research (NCNR), which hosts hundreds of guest researchers each year across 28 instruments. CHRNS-SI gives the model access to 20 tools through the Model Context Protocol, covering instrument schedules, raw data catalogs, experiment logsheets, the personnel directory, live helium inventory, retrieval over facility documentation, and the reductus reflectometry reduction service. Most of these tools are thin wrappers over application programming interfaces (APIs) that the facility developed in the past, and reductus was integrated with no changes to its code. This experience suggests that a facility's SI-readiness depends on mature, programmatically accessible data, metadata, and reduction infrastructure. Building on that infrastructure, the agent changes what users can do with it. Users can discover tools and options they did not know existed, and a single request can combine information from several services that previously had to be used one at a time. The same tools also form the basis for agentic workflows, which CHRNS-SI does not yet implement.",
+    "url": "https://arxiv.org/abs/2612.29481",
+    "added": "2026-12-21",
+    "topics": []
   },
   {
     "id": "2610.41885",
