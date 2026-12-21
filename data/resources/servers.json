@@ -190,6 +190,15 @@
       ]
     },
     {
+      "name": "Maestro MCP",
+      "url": "https://github.com/AceDataCloud/MaestroMCP",
+      "description": "Produces narrated video drafts from a brief and reference media, then lets agents retrieve or request revisions by task ID via the metered Maestro API",
+      "tags": [
+        "video"
+      ],
+      "official": true
+    },
+    {
       "name": "Agent Payment Node",
       "url": "https://github.com/nuanu-ai/agent-payment-node",
       "description": "Local-first payment runtime for agents with a stdio MCP server, owner-set limits and approval, and x402 payments; macOS on Apple Silicon only",
