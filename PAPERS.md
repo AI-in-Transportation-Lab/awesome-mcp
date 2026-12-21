@@ -1,9 +1,12 @@
 # Preprints
 
-738 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+743 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (36)
+## December 2026 (40)
 
+- [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) · Patrik P. Süli, Gergő Szabó, György Eigner et al.
+- [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927) · Dani Termaat, Marios Avgeris, Chrysa Papagianni
+- [Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy](https://arxiv.org/abs/2612.29724) · Madhulatha Mandarapu, Sandeep Kunkunuru
 - [CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents](https://arxiv.org/abs/2612.28569) · Xu Zheng, FeiYu Wu, YiMing Dai et al.
 - [AXN: an agent interconnection and exchange network architecture](https://arxiv.org/abs/2612.28070) · Zihao Shao, Zhengjie Sun, Juanjuan Chen et al.
 - [AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](https://arxiv.org/abs/2612.25601) · Saloni Garg, Amit Sagtani
@@ -26,6 +29,7 @@
 - [Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents](https://arxiv.org/abs/2612.09322) · Tomisin Fagbola, Olaoluwa Akerele
 - [Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826) · Tim Frey, Christian Schmitt
 - [urgap - unified resource governance and data provenance](https://arxiv.org/abs/2612.07439) · Christian Fufezan, Tristan Ranff, Valentin Petzold et al.
+- [Cost-Gated Semantic Query Plan Arbitration and Data-Model-Invariant Five-Mode MCP Decision Dispatch Across Relational, Columnar, and Graph Databases](https://arxiv.org/abs/2612.07061) · Madhulatha Mandarapu, Sandeep Kunkunuru
 - [SoK: Security Benchmarking for Autonomous AI Agents](https://arxiv.org/abs/2612.06948) · Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera et al.
 - [Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery](https://arxiv.org/abs/2612.06553) · Olympia Saha, Suraj Arulmozhi, Srinivasan Manoharan
 - [RECOON - Research Environment for Cyber Offensive Operations on Networks](https://arxiv.org/abs/2612.05992) · Rui Fernandes, Nuno Lopes, Joaquim Gonçalves et al.
@@ -99,8 +103,9 @@
 - [When Neither Side Confirms: Destructive Tool Approval Across MCP Servers and Hosts](https://arxiv.org/abs/2611.02527) · Junwei Yao, Zike Yang, Zhijun Wang et al.
 - [Toward Agentic AI-Ready Workflows in Built Environment Organizations: Knowledge Structures and Interoperability Challenges](https://arxiv.org/abs/2611.02286) · Ahmet Bahaddin Ersoz, Justin McHenry, Yevgeniya Kovalchuk et al.
 
-## October 2026 (54)
+## October 2026 (55)
 
+- [Developing a Super Intelligence (SI) agent system for NCNR tools and data](https://arxiv.org/abs/2612.29481) · Arin Joshi, Minjae Youn, Brian B. Maranville et al.
 - [How Much Can Tool Calls Reveal About You? Privacy Leakage from Tool-Call Traces](https://arxiv.org/abs/2610.41885) · Donghang Duan, Qingyu Liu, Yifei Liu et al.
 - [EvoMCP: Co-evolving MCP agents and training data](https://arxiv.org/abs/2610.41479) · Xuanang Gao, Kepeng Lin, Xinyan Shi et al.
 - [Cross-Interface Authorization for AI Computer-Use Agents](https://arxiv.org/abs/2610.41397) · Genliang Zhu, Chu Wang

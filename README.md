@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**738** preprints · **555** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**743** preprints · **560** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,13 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 738 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 743 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-18 | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) | Patrik P. Süli, Gergő Szabó, György Eigner et al. |
+| 2026-12-18 | [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927) | Dani Termaat, Marios Avgeris, Chrysa Papagianni |
+| 2026-12-17 | [Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy](https://arxiv.org/abs/2612.29724) | Madhulatha Mandarapu, Sandeep Kunkunuru |
 | 2026-12-17 | [CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents](https://arxiv.org/abs/2612.28569) | Xu Zheng, FeiYu Wu, YiMing Dai et al. |
 | 2026-12-17 | [AXN: an agent interconnection and exchange network architecture](https://arxiv.org/abs/2612.28070) | Zihao Shao, Zhengjie Sun, Juanjuan Chen et al. |
 | 2026-12-15 | [AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](https://arxiv.org/abs/2612.25601) | Saloni Garg, Amit Sagtani |
@@ -72,18 +75,16 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-12-10 | [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) | Matthew Hart, Théo A. Neukomm, Philippe Schwaller |
 | 2026-12-08 | [DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029) | Yang Zhang, Chengquan Guo, Qichang Liu et al. |
 | 2026-12-08 | [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) | Hemanth HM |
-| 2026-12-07 | [A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform](https://arxiv.org/abs/2612.11377) | Elias Grünewald, Louis Agha-Mir-Salim, Anna Brabeck et al. |
-| 2026-12-07 | [GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning](https://arxiv.org/abs/2612.10184) | Feiyang Li, Arijit Khan, Zhan Shi et al. |
-| 2026-12-06 | [Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents](https://arxiv.org/abs/2612.09322) | Tomisin Fagbola, Olaoluwa Akerele |
 
-<sub>Last updated 2026-12-18.</sub>
+<sub>Last updated 2026-12-21.</sub>
 
 ## Latest published papers
 
-Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 555 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 560 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Venue |
 | --- | --- | --- |
+| 2026-12-16 | [MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers](https://doi.org/10.1016/j.cose.2026.105283) | Computers & Security |
 | 2026-12-16 | [STLF-MCP: a model context protocol server for short-term electrical load forecasting](https://doi.org/10.1016/j.softx.2026.103353) | SoftwareX |
 | 2026-12-15 | [Análisis empírico de la adopción del Model Context Protocol (MCP) en el ecosistema de desarrollo de software: Un estudio basado en repositorios públicos de GitHub](https://doi.org/10.22305/ict-unpa.v18.n3.1355) | Informes Científicos - Técnicos UNPA |
 | 2026-12-15 | [Análisis estático comparativo de servidores Model Context Protocol orientados a bases de datos e implementados en Java](https://doi.org/10.22305/ict-unpa.v18.n3.1362) | Informes Científicos - Técnicos UNPA |
@@ -93,7 +94,6 @@ Journal and conference papers found through [OpenAlex](https://openalex.org), ne
 | 2026-12-08 | [Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP](https://openalex.org/W7249355855) | Bulletin of Computer Science Research |
 | 2026-12-02 | [mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol](https://doi.org/10.1093/bioadv/vbag365) | Bioinformatics Advances |
 | 2026-12-02 | [LLM-MCP-based ship behavior recognition method](https://doi.org/10.1117/12.3136972) | International Conference on Intelligent Traffic Systems and Smart City (ITSSC) |
-| 2026-12-01 | [“Multimodal information synthesis for AI-assisted agricultural field assessment using model context protocol”](https://doi.org/10.1016/j.atech.2026.102830) | Smart Agricultural Technology |
 
 ## Survey references
 
