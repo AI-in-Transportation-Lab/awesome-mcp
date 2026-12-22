@@ -196,6 +196,17 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "AU Compliance MCP",
+      "url": "https://theaiconsultancy.com.au/mcp-server/",
+      "description": "Gives agents access to Australian public datasets, ABN checksum validation and GST invoice checks.",
+      "tags": [
+        "data",
+        "australia",
+        "compliance"
+      ],
+      "official": false
     }
   ]
 }
