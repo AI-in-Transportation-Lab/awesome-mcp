@@ -1,6 +1,6 @@
 # Published papers
 
-560 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+561 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
 ## December 2026 (12)
 
@@ -8,7 +8,7 @@
 - [STLF-MCP: a model context protocol server for short-term electrical load forecasting](https://doi.org/10.1016/j.softx.2026.103353) · SoftwareX
 - [Análisis empírico de la adopción del Model Context Protocol (MCP) en el ecosistema de desarrollo de software: Un estudio basado en repositorios públicos de GitHub](https://doi.org/10.22305/ict-unpa.v18.n3.1355) · Informes Científicos - Técnicos UNPA
 - [Análisis estático comparativo de servidores Model Context Protocol orientados a bases de datos e implementados en Java](https://doi.org/10.22305/ict-unpa.v18.n3.1362) · Informes Científicos - Técnicos UNPA
-- [An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs](https://doi.org/10.48084/etasr.21077) · Engineering Technology & Applied Science Research
+- [An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs](https://doi.org/10.48084/etasr.21077) · Engineering, Technology & Applied Science Research
 - [A Security Middleware as a Modular Tool and MCP Server for Detecting Image-Scaling Attacks in Agentic Multimodal AI](https://doi.org/10.3390/engproc2026169021) · Summer School on Artificial Intelligence in Cybersecurity
 - [Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol](https://openalex.org/W7249054282) · International Journal of Computer (IJC)
 - [Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP](https://openalex.org/W7249355855) · Bulletin of Computer Science Research
@@ -46,11 +46,12 @@
 - [An MCP-style modular multi-view RAG-fusion method for question answering over HAZOP reports](https://doi.org/10.1088/2631-8695/aebaee) · Engineering Research Express
 - [Industrial Model Context Protocol (I-MCP): LLM-enabled conversational robotics for next-generation manufacturing systems](https://doi.org/10.1016/j.jii.2026.101236) · Journal of Industrial Information Integration
 
-## October 2026 (42)
+## October 2026 (43)
 
 - [Evaluating Security and Reliability of Stateless Model Context Protocol Gateways](https://openalex.org/W7225034338) · Journal of Computer Science and Technology Studies
 - [Development of MCP-Based Natural-Language Simulation System for Mine-Truck Dispatch Analysis](https://doi.org/10.32390/ksmer.2026.63.5.586) · Journal of the Korean Society of Mineral and Energy Resources Engineers
 - [An Intelligent Workflow for Two-Dimensional Magnetotelluric Inversion Using the Model Context Protocol](https://doi.org/10.32390/ksmer.2026.63.5.526) · Journal of the Korean Society of Mineral and Energy Resources Engineers
+- [MCP SDK의 일관성과 적합성 분석](https://doi.org/10.13089/jkiisc.2026.36.5.1763) · 정보보호학회논문지
 - [Prospects for transforming user experience in web interfaces with ai assistants based on the Model Context Protocol](https://doi.org/10.32743/unitech.2026.151.10.23574) · Universum Technical sciences
 - [Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents](https://doi.org/10.70777/si.v3i4.18910) · SuperIntelligence - Robotics - Safety & Alignment
 - [Exploiting the Model-Context Protocol for Earth Observation Data Access and Workflow Orchestration](https://doi.org/10.22323/1.523.0003) · International Symposium on Grids and Clouds (ISGC)
