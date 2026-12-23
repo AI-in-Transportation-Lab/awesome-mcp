@@ -1,9 +1,11 @@
 # Preprints
 
-743 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+745 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (40)
+## December 2026 (42)
 
+- [Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study](https://arxiv.org/abs/2612.33110) · Farid Feyzi, Elaheh Moharamkhani, Hirad Azarnoush
+- [Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance](https://arxiv.org/abs/2612.31188) · Sabiyur Rahman Abdul Sathar
 - [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) · Patrik P. Süli, Gergő Szabó, György Eigner et al.
 - [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927) · Dani Termaat, Marios Avgeris, Chrysa Papagianni
 - [Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy](https://arxiv.org/abs/2612.29724) · Madhulatha Mandarapu, Sandeep Kunkunuru

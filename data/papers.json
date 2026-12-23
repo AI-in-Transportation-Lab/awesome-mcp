@@ -1,5 +1,37 @@
 [
   {
+    "id": "2612.33110",
+    "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
+    "authors": [
+      "Farid Feyzi",
+      "Elaheh Moharamkhani",
+      "Hirad Azarnoush"
+    ],
+    "published": "2026-12-20",
+    "category": "cs.CR",
+    "summary": "Static security analyzers are the first automated line of defense for Model Context Protocol (MCP) servers, yet their value has not been measured against controlled ground truth. We present muMCP, a mutation-based framework in which a 30-operator catalog injects single-site security-property violations into MCP servers, a five-gate runtime Security Oracle proves each violation on an independent evidence channel, and a strict attribution protocol scores each analyzer on the same corpus. On a synthetic development corpus, a seven-analyzer battery detects 20.4% of 49 primary mutants; on a held-out corpus of 52 oracle-validated mutants on 11 real servers from 7 independent projects, the same battery detects none (exact CI [0.0, 6.8]), and the zero survives every attribution policy, rescan, and control. We then add the two missing capabilities: a 12-rule MCP-aware Semgrep pack and a 13-query CodeQL pack with interfile taint and dead-guard queries. On the same mutants the union detects 14 (26.9%, exact McNemar p=1.22e-4); the delta is carried by the syntactic arm alone and may be optimistic, since the instruments and the mutants share authors. Yet all 14 detections carry one syntactic residue, the capability-verified taint queries contribute zero strict detections, and residue-free violations cross every measured instrument; a controlled representation-change experiment reproduces the split causally. The boundary is representational, not merely evidential: on this corpus, the evaluated analyzers recognize code-level residues of broken controls rather than the violated security properties themselves. Complementary studies (LLM-based mutant generation, no novel weakness class; a schema-pinning defense on a 45-event drift corpus) and an OWASP MCP Top 10 mapping bound the framework's reach. All operators, mutants, oracle evidence, instruments, and raw outputs are publicly released.",
+    "url": "https://arxiv.org/abs/2612.33110",
+    "added": "2026-12-23",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.31188",
+    "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
+    "authors": [
+      "Sabiyur Rahman Abdul Sathar"
+    ],
+    "published": "2026-12-18",
+    "category": "cs.CR",
+    "summary": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider's side (a bank, aggregator or fintech): a Model Context Protocol (MCP) server that shares only data relevant to the question, at the level of detail (privacy level) set by the user's consent. A higher level removes more detail: L1 - Full detail (a few original records), L3 - Categorized rows (month, category and amount; no merchant names or dates), L5 - Totals only (aggregated figures, no rows). The gateway enforces this level whatever the agent does, and computes common results inside a trusted boundary. I compared it with Raw API, where the agent receives the bank's API responses unchanged, using two LLM agents (DeepSeek V4.1 Flash, 3,360 runs; Kimi K3, 840 runs), 20 synthetic customers and 12 tasks. Even at L1, the gateway did better than Raw API: the agent completed more tasks (97.6% vs. 94.2%), received no identity or contact details and about half as many merchant names. The gateway's tools reduced exposure, but only the level stopped merchant names and exact dates: at L3, none reached the agent, which still completed 64.2% of tasks; L5 released no transaction rows. Task success depended more on the policy than the model. The agents also found two indirect routes to withheld values.",
+    "url": "https://arxiv.org/abs/2612.31188",
+    "added": "2026-12-23",
+    "topics": [
+      "security"
+    ]
+  },
+  {
     "id": "2612.31030",
     "title": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
     "authors": [

@@ -80,7 +80,7 @@
       "Lenis Wong"
     ],
     "published": "2026-12-11",
-    "venue": "Engineering Technology & Applied Science Research",
+    "venue": "Engineering, Technology & Applied Science Research",
     "type": "article",
     "url": "https://doi.org/10.48084/etasr.21077",
     "openAccess": true,
@@ -740,6 +740,22 @@
     "topics": []
   },
   {
+    "id": "W7253783325",
+    "title": "MCP SDK의 일관성과 적합성 분석",
+    "authors": [
+      "Ein Kim",
+      "Seungsoo Lee"
+    ],
+    "published": "2026-10-31",
+    "venue": "정보보호학회논문지",
+    "type": "article",
+    "url": "https://doi.org/10.13089/jkiisc.2026.36.5.1763",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-23",
+    "topics": []
+  },
+  {
     "id": "W7225572114",
     "title": "Prospects for transforming user experience in web interfaces with ai assistants based on the Model Context Protocol",
     "authors": [
@@ -824,7 +840,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 54,
+    "citedBy": 55,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1727,7 +1743,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1215,
+    "citedBy": 1216,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1821,7 +1837,7 @@
     "type": "software-paper",
     "url": "https://doi.org/10.1016/j.softx.2026.103020",
     "openAccess": true,
-    "citedBy": 0,
+    "citedBy": 1,
     "added": "2026-11-25",
     "topics": []
   },
