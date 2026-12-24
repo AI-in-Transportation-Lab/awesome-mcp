@@ -190,6 +190,16 @@
       ]
     },
     {
+      "name": "MartLLM",
+      "url": "https://github.com/AL-Global-Org/martllm",
+      "description": "Open market over hosted text, image, video and audio models, with a price quote and a spend cap before each call",
+      "tags": [
+        "media",
+        "gateway"
+      ],
+      "official": true
+    },
+    {
       "name": "Agent Payment Node",
       "url": "https://github.com/nuanu-ai/agent-payment-node",
       "description": "Local-first payment runtime for agents with a stdio MCP server, owner-set limits and approval, and x402 payments; macOS on Apple Silicon only",
