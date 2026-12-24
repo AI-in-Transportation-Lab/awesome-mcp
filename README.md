@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**745** preprints · **561** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
+**748** preprints · **561** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,12 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 745 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 748 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-23 | [Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development](https://arxiv.org/abs/2612.38522) | Yujian Liu, Guancheng Lu, Jacky Wai Keung et al. |
+| 2026-12-22 | [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](https://arxiv.org/abs/2612.38059) | Leo de Castro, Yue Guo, Harish Karthikeyan et al. |
 | 2026-12-20 | [Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study](https://arxiv.org/abs/2612.33110) | Farid Feyzi, Elaheh Moharamkhani, Hirad Azarnoush |
 | 2026-12-18 | [Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance](https://arxiv.org/abs/2612.31188) | Sabiyur Rahman Abdul Sathar |
 | 2026-12-18 | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) | Patrik P. Süli, Gergő Szabó, György Eigner et al. |
@@ -73,10 +75,8 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-12-12 | [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) | Fritz Lekschas, Emily Reif |
 | 2026-12-11 | [PaperPush: A Toolkit and AI Companion for Scientific Publishing](https://arxiv.org/abs/2612.19299) | Joseph Rich, Lior Pachter |
 | 2026-12-11 | [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](https://arxiv.org/abs/2612.18401) | Haifeng Sun, Guojun Li |
-| 2026-12-10 | [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) | Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le et al. |
-| 2026-12-10 | [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) | Matthew Hart, Théo A. Neukomm, Philippe Schwaller |
 
-<sub>Last updated 2026-12-23.</sub>
+<sub>Last updated 2026-12-24.</sub>
 
 ## Latest published papers
 
@@ -84,6 +84,7 @@ Journal and conference papers found through [OpenAlex](https://openalex.org), ne
 
 | Date | Title | Venue |
 | --- | --- | --- |
+| 2026-12-18 | [A review of Model Context Protocol (MCP) and MCP servers in building AI Agents and Agentic systems: Taxonomies, integration strategies and challenges](https://doi.org/10.1016/j.csi.2026.104227) | Computer Standards & Interfaces |
 | 2026-12-16 | [MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers](https://doi.org/10.1016/j.cose.2026.105283) | Computers & Security |
 | 2026-12-16 | [STLF-MCP: a model context protocol server for short-term electrical load forecasting](https://doi.org/10.1016/j.softx.2026.103353) | SoftwareX |
 | 2026-12-15 | [Análisis empírico de la adopción del Model Context Protocol (MCP) en el ecosistema de desarrollo de software: Un estudio basado en repositorios públicos de GitHub](https://doi.org/10.22305/ict-unpa.v18.n3.1355) | Informes Científicos - Técnicos UNPA |
@@ -93,7 +94,6 @@ Journal and conference papers found through [OpenAlex](https://openalex.org), ne
 | 2026-12-08 | [Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol](https://openalex.org/W7249054282) | International Journal of Computer (IJC) |
 | 2026-12-08 | [Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP](https://openalex.org/W7249355855) | Bulletin of Computer Science Research |
 | 2026-12-02 | [mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol](https://doi.org/10.1093/bioadv/vbag365) | Bioinformatics Advances |
-| 2026-12-02 | [LLM-MCP-based ship behavior recognition method](https://doi.org/10.1117/12.3136972) | International Conference on Intelligent Traffic Systems and Smart City (ITSSC) |
 
 ## Survey references
 

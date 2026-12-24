@@ -1,9 +1,11 @@
 # Preprints
 
-745 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+748 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (42)
+## December 2026 (44)
 
+- [Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development](https://arxiv.org/abs/2612.38522) · Yujian Liu, Guancheng Lu, Jacky Wai Keung et al.
+- [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](https://arxiv.org/abs/2612.38059) · Leo de Castro, Yue Guo, Harish Karthikeyan et al.
 - [Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study](https://arxiv.org/abs/2612.33110) · Farid Feyzi, Elaheh Moharamkhani, Hirad Azarnoush
 - [Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance](https://arxiv.org/abs/2612.31188) · Sabiyur Rahman Abdul Sathar
 - [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) · Patrik P. Süli, Gergő Szabó, György Eigner et al.
@@ -47,7 +49,7 @@
 - [Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams](https://arxiv.org/abs/2612.02549) · Phillip Lee, Vladimir Demidov, Manuel Meinert et al.
 - [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) · Wei Alexander Xin, Akshat Bhandari, Aaron Fan et al.
 
-## November 2026 (55)
+## November 2026 (56)
 
 - [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](https://arxiv.org/abs/2612.02513) · Cesar R. Beltrán-Hernández
 - [Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions](https://arxiv.org/abs/2611.41880) · Ziyuan Wang, Genliang Zhu, Xiaobo Chen et al.
@@ -73,6 +75,7 @@
 - [InfantConnect: integrating developmental brain atlases and electrophysiological network analysis](https://arxiv.org/abs/2611.26911) · Alessandro Crimi, Paweł Gryboś
 - [Law at the Speed of AI: Critical Legal Infrastructure for the Machine Age: Autonomy Under Law Architecture (AULA)](https://arxiv.org/abs/2611.25985) · Natasha E Blycha, James Myint, Chen Feng et al.
 - [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) · Meenakshi Rajpurohit, Anna Phan, Ravikumar Komandur Narayanan et al.
+- [Measuring LLM Agent Defenses by Layer: Layer-Resolved Measurement and Envelope-LLM-Agent Tri-Layer Framework](https://arxiv.org/abs/2611.23844) · Yuelin Han
 - [Foundation Model-Driven Agentic AI for 6G](https://arxiv.org/abs/2611.23494) · Mohammad Ghassemi, Han Zhang, Akram Bin Sediq et al.
 - [When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents](https://arxiv.org/abs/2611.21577) · Zeynab Anbiaee, Sajjad Dadkhah, Ali A. Ghorbani
 - [Experience Rot: Experienced Agents Fail Where Novices Succeed](https://arxiv.org/abs/2611.20922) · Zhen Xu, Hang Yin, Zitao Zhang et al.

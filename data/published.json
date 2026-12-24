@@ -1,5 +1,21 @@
 [
   {
+    "id": "W7252880250",
+    "title": "A review of Model Context Protocol (MCP) and MCP servers in building AI Agents and Agentic systems: Taxonomies, integration strategies and challenges",
+    "authors": [
+      "Konstantinos I. Roumeliotis",
+      "Ranjan Sapkota"
+    ],
+    "published": "2026-12-18",
+    "venue": "Computer Standards & Interfaces",
+    "type": "article",
+    "url": "https://doi.org/10.1016/j.csi.2026.104227",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-21",
+    "topics": []
+  },
+  {
     "id": "W7252555549",
     "title": "MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers",
     "authors": [
@@ -197,22 +213,6 @@
     "openAccess": true,
     "citedBy": 0,
     "added": "2026-12-10",
-    "topics": []
-  },
-  {
-    "id": "W7252880250",
-    "title": "A review of Model Context Protocol (MCP) and MCP servers in building AI agents and agentic systems: Taxonomies, integration strategies and challenges",
-    "authors": [
-      "Konstantinos I. Roumeliotis",
-      "Ranjan Sapkota"
-    ],
-    "published": "2026-12-01",
-    "venue": "Computer Standards & Interfaces",
-    "type": "article",
-    "url": "https://doi.org/10.1016/j.csi.2026.104227",
-    "openAccess": true,
-    "citedBy": 0,
-    "added": "2026-12-21",
     "topics": []
   },
   {
@@ -510,7 +510,7 @@
       "Rutuja Sonawane"
     ],
     "published": "2026-11-07",
-    "venue": "International Journal of Advanced Research in Science Communication and Technology",
+    "venue": "International Journal of Advanced Research in Science, Communication and Technology",
     "type": "article",
     "url": "https://doi.org/10.48175/ijarsct-40710",
     "openAccess": true,
@@ -796,7 +796,7 @@
       "Mohanad Albughdadi",
       "Marica Antonacci",
       "Vasileios Baousis",
-      "F. Fornari",
+      "Federico Fornari",
       "Tolga Kaprol"
     ],
     "published": "2026-10-21",
@@ -1650,7 +1650,7 @@
     "type": "article",
     "url": "https://doi.org/10.1016/j.jisa.2026.104645",
     "openAccess": true,
-    "citedBy": 65,
+    "citedBy": 66,
     "added": "2026-11-25",
     "topics": [
       "security",
@@ -1743,7 +1743,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1216,
+    "citedBy": 1219,
     "added": "2026-11-25",
     "topics": [
       "security"

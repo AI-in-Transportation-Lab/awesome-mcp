@@ -1,5 +1,43 @@
 [
   {
+    "id": "2612.38522",
+    "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+    "authors": [
+      "Yujian Liu",
+      "Guancheng Lu",
+      "Jacky Wai Keung",
+      "Xiao Yu",
+      "Xing Hu",
+      "Xin Xia"
+    ],
+    "published": "2026-12-23",
+    "category": "cs.SE",
+    "summary": "The Model Context Protocol (MCP) provides a standardized interface for integrating Large Language Model (LLM) applications with external tools and data sources. However, developers using MCP SDKs and development frameworks still encounter challenges related to framework usage, environment configuration, dependency compatibility, and component interactions. To systematically understand these challenges, we analyze 485 developer-reported GitHub issues from four MCP SDK and framework repositories. We construct taxonomies comprising seven symptom categories and ten root cause categories, and investigate their distributions, associations, temporal evolution, discussion activity, and closure characteristics. Our findings show that Functional Failure, Connection Failure, and Build Failure are the most common symptoms, collectively accounting for 87% of the issues, while Framework Usage Deviation, Configuration Error, and Server Implementation Error are the leading root causes, accounting for 57%. Symptoms and root causes exhibit many-to-many relationships, and the proportions of several issue categories change over time. Furthermore, issues often involve multiple rounds of community discussion, and some remain open for extended periods, highlighting the potential value of providing timely fix recommendations. To this end, we propose MCPFix, a documentation-guided strategy that independently analyzes multiple potential root causes and synthesizes fix recommendations using official framework documentation. Experimental results show that MCPFix improves the fix recommendation accuracy of three LLMs by 52.38% - 67.74% relative to directly generating solutions from issue reports. Finally, we derive practical implications for developers, framework maintainers, and researchers based on our empirical findings.",
+    "url": "https://arxiv.org/abs/2612.38522",
+    "added": "2026-12-24",
+    "topics": []
+  },
+  {
+    "id": "2612.38059",
+    "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+    "authors": [
+      "Leo de Castro",
+      "Yue Guo",
+      "Harish Karthikeyan",
+      "Antigoni Polychroniadou",
+      "Sumitra Ganesh"
+    ],
+    "published": "2026-12-22",
+    "category": "cs.CR",
+    "summary": "Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its environment. Recent reporting on coordinated AI-agent activity involving Hugging Face highlights the need to consider risks arising not only from individual agents, but also from interactions among agents. This paper presents AgentBridged Sandbox, an implemented and evaluated multi-agent architecture designed to limit sensitive-data disclosure across workflows involving external services. The design separates work between a private agent, which can access confidential data but has no external connectivity, and a public agent, which can communicate externally but cannot access that data. External services include the internet, proprietary AI models, Model Context Protocol (MCP) servers, other agents, and external clients. Information passes between agents only through screened, structured templates and controlled communication paths. AgentBridged Sandbox applies kernel-enforced isolation to constrain agent access. It shares the single-agent confinement objective of NVIDIA OpenShell, a concurrent and independently developed system, but addresses a different scope: OpenShell confines individual agents and does not provide AgentBridged Sandbox's multi-agent isolation and controlled inter-agent information flows. AgentBridged Sandbox separates confidential data processing from externally connected tasks and controls information flows among agents and to external services. We describe the architecture and its security boundaries, and report test evaluations of the implementation.",
+    "url": "https://arxiv.org/abs/2612.38059",
+    "added": "2026-12-24",
+    "topics": [
+      "security",
+      "agents"
+    ]
+  },
+  {
     "id": "2612.33110",
     "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
     "authors": [
@@ -1163,6 +1201,23 @@
     "category": "cs.CL",
     "summary": "Large language models (LLMs) write fluent financial analyses but miscompute ratios, recall stale prices, and route questions to the wrong tool with high confidence. We ask which component should do each job in a financial question-answering assistant, and study it with FinVeriQA, an open-source multi-agent research prototype over SEC filings and live market data: a compact typed-decision model (Laya) routes each question and screens out advice requests, Python computes every number, retrieval and tools fetch evidence, Mistral-7B writes a cited answer, a code validator checks that cited IDs exist and that numbers match computed notes, and a Model Context Protocol (MCP) server exposes the pipeline. In live experiments, Laya routed better than Mistral-7B (0.85 vs. 0.52; overall 0.86 vs. 0.68, McNemar p = 0.0003); a 12B Mistral decided no better, and DeepSeek-R1-8B decided better (0.79 vs. 0.68, p = 0.0192) but about 9.9 times more slowly. Mistral-7B computed 29% of 100 financial calculations correctly against 100% for Python, a live quote cut price error from 210% to 0.00%, and hybrid retrieval reached 76% Hit@5 on 50 filing questions. Yet in a live case study, both agent answers passed validation while describing AMD sample data under NVIDIA's and Alphabet's names. A controlled upper-bound study on the FinRank benchmark explains why: when one figure in the shared evidence is corrupted, self-consistency stays confident (agreement 0.55 to 0.59 while accuracy falls from 0.50 to 0.00), and a shared-evidence check (the kind our validator performs) catches 35% of the errors, whereas a check against the original passage catches 77% ($p = 5.96 \\times 10^{-8}$); for DeepSeek-R1-8B, 68% vs. 90%. Verification must be independent of the evidence the writer saw.",
     "topics": [
+      "benchmark",
+      "agents"
+    ]
+  },
+  {
+    "id": "2611.23844",
+    "title": "Measuring LLM Agent Defenses by Layer: Layer-Resolved Measurement and Envelope-LLM-Agent Tri-Layer Framework",
+    "authors": [
+      "Yuelin Han"
+    ],
+    "published": "2026-11-18",
+    "category": "cs.CR",
+    "summary": "Large language model (LLM) agents increasingly act on external content delivered through Agent-to-Agent (A2A) and Agent Communication Protocol (ACP) messages, Model Context Protocol (MCP) tools, persistent memory, and external data sources. These components also create channels for prompt injection, tool-description poisoning, and memory poisoning. Existing evaluations largely use attack success rate (ASR), which cannot separate non-execution, partial execution, agent-layer interception, and ultimate goal achievement. We introduce LRM (Layer-Resolved Measurement), a gateway-based red-team testbed method that captures raw context and classifies each run as not executed (A), partially executed (B), agent-layer interception (C), or goal achieved (D). These classes yield the Non-Execution Rate (NER), Semantic Breach Rate (SBR), Interception Rate (IR), and Penetration Rate (PR). A selected judge agent labels each test in two independent rounds; humans review disagreements and cases it cannot determine. Across three phases of A2A multi-agent attacks and MCP single-agent accidental triggering, we run 6,080 tests with 20 repetitions per main condition. Outcomes vary across implementations, front ends, back ends, and repeated runs under the same condition. Envelope-layer labels are associated with lower SBR, but their effect depends on label strength, content and provenance, placement, and memory state. Strong labels also carry a utility cost: benign tool use and task completion fall. The four outcome classes suggest a testable hypothesis for outcome-conditioned adaptive attacks. We further propose the Envelope-LLM-Agent Tri-Layer (ELA-3L) framework, which separates the envelope, LLM, and agent layers and defines the envelope layer's admission and assembly surfaces. The code is available at https://github.com/learner202649/measuring-llm-agent-defenses-by-layer.",
+    "url": "https://arxiv.org/abs/2611.23844",
+    "added": "2026-12-24",
+    "topics": [
+      "security",
       "benchmark",
       "agents"
     ]
