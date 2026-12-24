@@ -4,6 +4,7 @@
 
 ## December 2026 (12)
 
+- [A review of Model Context Protocol (MCP) and MCP servers in building AI Agents and Agentic systems: Taxonomies, integration strategies and challenges](https://doi.org/10.1016/j.csi.2026.104227) · Computer Standards & Interfaces
 - [MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers](https://doi.org/10.1016/j.cose.2026.105283) · Computers & Security
 - [STLF-MCP: a model context protocol server for short-term electrical load forecasting](https://doi.org/10.1016/j.softx.2026.103353) · SoftwareX
 - [Análisis empírico de la adopción del Model Context Protocol (MCP) en el ecosistema de desarrollo de software: Un estudio basado en repositorios públicos de GitHub](https://doi.org/10.22305/ict-unpa.v18.n3.1355) · Informes Científicos - Técnicos UNPA
@@ -15,7 +16,6 @@
 - [mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol](https://doi.org/10.1093/bioadv/vbag365) · Bioinformatics Advances
 - [LLM-MCP-based ship behavior recognition method](https://doi.org/10.1117/12.3136972) · International Conference on Intelligent Traffic Systems and Smart City (ITSSC)
 - [“Multimodal information synthesis for AI-assisted agricultural field assessment using model context protocol”](https://doi.org/10.1016/j.atech.2026.102830) · Smart Agricultural Technology
-- [A review of Model Context Protocol (MCP) and MCP servers in building AI agents and agentic systems: Taxonomies, integration strategies and challenges](https://doi.org/10.1016/j.csi.2026.104227) · Computer Standards & Interfaces
 
 ## November 2026 (26)
 
@@ -35,7 +35,7 @@
 - [POSTER: From Signals to Risk: Taxonomy-Guided Mapping of Security-Relevant Signals in Open-Source MCP Servers](https://doi.org/10.1145/3830454.3846460) · ACM SIGSAC Conference on Computer and Communications Security (CCS)
 - [Tool-augmented LLMs for chemical engineering: A model-source-driven MCP framework for membrane process simulation](https://doi.org/10.1016/j.cherd.2026.11.026) · Chemical Engineering Research and Design
 - [Directional Contract Transition Revalidation for Model Context Protocol Tools: An Approval Continuity Framework for Evolving Agent Capabilities](https://doi.org/10.3390/fi18110615) · Future Internet
-- [Finlet AI: An Evidence-Driven Multi-Agent Financial Intelligence Platform Using Model Context Protocol and Deterministic Risk Governance](https://doi.org/10.48175/ijarsct-40710) · International Journal of Advanced Research in Science Communication and Technology
+- [Finlet AI: An Evidence-Driven Multi-Agent Financial Intelligence Platform Using Model Context Protocol and Deterministic Risk Governance](https://doi.org/10.48175/ijarsct-40710) · International Journal of Advanced Research in Science, Communication and Technology
 - [MULTI-AGENT COORDINATION AND DISCOVERY USING MODEL CONTEXT PROTOCOL](https://doi.org/10.62441/actainnovations.vi.3587) · Acta Innovations
 - [Toward Research Knowledge Graphs for AI Agents: Automatic Metadata Extraction from Research Notes Using Japanese Open LLMs and the Model Context Protocol — A Proof of Concept on GakuNin RDM](https://openalex.org/W7239683516) · CEUR Workshop Proceedings
 - [MediFlow: MCP-Based Healthcare Workflow Orchestration System](https://doi.org/10.55248/gengpi.07.1126.36041) · International Journal of Research Publication and Reviews
