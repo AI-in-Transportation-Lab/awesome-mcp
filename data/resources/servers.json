@@ -196,6 +196,15 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Kunavo MCP",
+      "url": "https://github.com/cooldk/kunavo-mcp",
+      "description": "Local stdio server for image, video and music tasks, task-status polling, and balance/usage queries; generation requires a paid Kunavo API account",
+      "tags": [
+        "media"
+      ],
+      "official": false
     }
   ]
 }
