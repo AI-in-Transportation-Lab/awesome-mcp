@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "YouTube Transcript and Search MCP",
+      "url": "https://github.com/tubeagentkit/youtube-mcp",
+      "description": "Remote server that returns YouTube video transcripts and searches videos, channels and playlists",
+      "tags": [
+        "video",
+        "research"
+      ],
+      "official": false
     }
   ]
 }
