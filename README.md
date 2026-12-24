@@ -147,6 +147,8 @@ MCP servers that expose tools, resources and prompts for real systems
 | [Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) | Search locally captured screen text and audio history from an MCP client; needs a running Screenpipe instance and is source-available | `recall` `local` |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Lets a coding agent edit footage, add narration and captions, and render a checked MP4, as a CLI and MCP server | `video` |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local-first payment runtime for agents with a stdio MCP server, owner-set limits and approval, and x402 payments; macOS on Apple Silicon only | `payments` |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Local-first desktop video editor with a built-in MCP server, so a coding agent can cut, caption and add effects on the same timeline you edit by hand | `video` |
+
 
 ## Clients
 
