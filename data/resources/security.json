@@ -36,6 +36,18 @@
       "tags": [
         "benchmark"
       ]
+    },
+    {
+      "name": "Sophon MCP",
+      "url": "https://github.com/Sophon-LLC/sophon-mcp",
+      "description": "Zero-dependency MIT local MCP server, Agent Skill, CLI, GitHub Action, and pre-commit hook that audit PDFs offline for unstripped black-box redaction text, residual metadata, and incremental saves before documents enter an agent context.",
+      "tags": [
+        "security",
+        "privacy",
+        "pdf",
+        "local",
+        "mit"
+      ]
     }
   ]
 }
