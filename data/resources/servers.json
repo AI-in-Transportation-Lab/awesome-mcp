@@ -196,6 +196,14 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "ZeroLog Infrastructure Reference",
+      "url": "https://infrastructure-reference.zerolog.ch/",
+      "description": "Read-only Streamable HTTP MCP server (no auth) for SNMP OID/MIB and verified hardware/OS error-code lookup; proprietary hosted service",
+      "tags": [
+        "devops"
+      ]
     }
   ]
 }
