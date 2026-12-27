@@ -147,6 +147,7 @@ MCP servers that expose tools, resources and prompts for real systems
 | [Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) | Search locally captured screen text and audio history from an MCP client; needs a running Screenpipe instance and is source-available | `recall` `local` |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Lets a coding agent edit footage, add narration and captions, and render a checked MP4, as a CLI and MCP server | `video` |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local-first payment runtime for agents with a stdio MCP server, owner-set limits and approval, and x402 payments; macOS on Apple Silicon only | `payments` |
+| [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) | Free hosted Streamable HTTP MCP server (`https://iptorch.com/mcp/open`, no API key) for mechanical prior-art search, full-text inspection, and patent family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) patents | `search` `patents` `remote` |
 
 ## Clients
 
