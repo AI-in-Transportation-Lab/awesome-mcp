@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Zipline MCP Server",
+      "url": "https://zipline.fast/docs/mcp",
+      "description": "Lets agents list GitHub Actions runs on Zipline runners, read job logs, rerun or cancel jobs and check what they cost",
+      "tags": [
+        "devops",
+        "devtools"
+      ],
+      "official": true
     }
   ]
 }
