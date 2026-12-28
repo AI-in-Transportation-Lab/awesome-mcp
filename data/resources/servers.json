@@ -196,6 +196,17 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "AI K-Stock Data",
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "description": "Remote MCP server for KOSPI, KOSDAQ and KONEX closing prices, DART filing receipt times, post-filing price paths and earnings, with no API key",
+      "tags": [
+        "finance",
+        "stocks",
+        "korea"
+      ],
+      "official": true
     }
   ]
 }
