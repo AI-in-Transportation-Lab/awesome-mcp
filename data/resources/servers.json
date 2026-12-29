@@ -196,6 +196,17 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Baywick Property Market",
+      "url": "https://www.baywick.co.uk/developers/mcp/",
+      "description": "Hosted read-only server for comparing recorded house sales across England and Wales and explaining home estimates; free, no account or API key",
+      "tags": [
+        "data",
+        "real-estate",
+        "remote"
+      ],
+      "official": true
     }
   ]
 }
