@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**748** preprints · **561** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
+**752** preprints · **565** published papers · **251** survey references · **23** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,14 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 748 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 752 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-26 | [Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks](https://arxiv.org/abs/2612.43034) | Aditya Akella |
+| 2026-12-26 | [From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em](https://arxiv.org/abs/2612.42608) | Alex Lin, Andrew Cooper |
+| 2026-12-25 | [PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent](https://arxiv.org/abs/2612.41971) | Ziyang WU |
+| 2026-12-24 | [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368) | Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al. |
 | 2026-12-23 | [Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development](https://arxiv.org/abs/2612.38522) | Yujian Liu, Guancheng Lu, Jacky Wai Keung et al. |
 | 2026-12-22 | [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](https://arxiv.org/abs/2612.38059) | Leo de Castro, Yue Guo, Harish Karthikeyan et al. |
 | 2026-12-20 | [Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study](https://arxiv.org/abs/2612.33110) | Farid Feyzi, Elaheh Moharamkhani, Hirad Azarnoush |
@@ -71,19 +75,17 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-12-14 | [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756) | Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar et al. |
 | 2026-12-14 | [Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs](https://arxiv.org/abs/2612.22224) | Franz Christopher Kunze, Felix Leonhard Janzen, Manjinder Singh et al. |
 | 2026-12-14 | [Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution](https://arxiv.org/abs/2612.21382) | Abhijeet Apsunde, Prasad Wali, Paul Son et al. |
-| 2026-12-13 | [Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497) | Lei Zhang |
-| 2026-12-12 | [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) | Fritz Lekschas, Emily Reif |
-| 2026-12-11 | [PaperPush: A Toolkit and AI Companion for Scientific Publishing](https://arxiv.org/abs/2612.19299) | Joseph Rich, Lior Pachter |
-| 2026-12-11 | [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](https://arxiv.org/abs/2612.18401) | Haifeng Sun, Guojun Li |
 
-<sub>Last updated 2026-12-24.</sub>
+<sub>Last updated 2026-12-29.</sub>
 
 ## Latest published papers
 
-Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 561 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 565 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Venue |
 | --- | --- | --- |
+| 2026-12-27 | [АВТОМАТИЗОВАНИЙ МЕТОД ОЦІНЮВАННЯ ВІДПОВІДНОСТІ АРХІТЕКТУРИ MCP-СЕРВЕРІВ ПАТЕРНАМ І ПРАКТИКАМ ПРОЄКТУВАННЯ](https://doi.org/10.52058/2695-1592-2026-12(67)-581-591) | Věda a perspektivy |
+| 2026-12-23 | [AGORA: A ‘Wise Radio’ Framework for Agentic AI Governance and Orchestration of Radio Access, Enabling Spectral Democracy via LLM, MCP, and SDR Convergence](https://doi.org/10.3390/s0004750511) | Sensors |
 | 2026-12-18 | [A review of Model Context Protocol (MCP) and MCP servers in building AI Agents and Agentic systems: Taxonomies, integration strategies and challenges](https://doi.org/10.1016/j.csi.2026.104227) | Computer Standards & Interfaces |
 | 2026-12-16 | [MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers](https://doi.org/10.1016/j.cose.2026.105283) | Computers & Security |
 | 2026-12-16 | [STLF-MCP: a model context protocol server for short-term electrical load forecasting](https://doi.org/10.1016/j.softx.2026.103353) | SoftwareX |
@@ -92,8 +94,6 @@ Journal and conference papers found through [OpenAlex](https://openalex.org), ne
 | 2026-12-11 | [An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs](https://doi.org/10.48084/etasr.21077) | Engineering, Technology & Applied Science Research |
 | 2026-12-11 | [A Security Middleware as a Modular Tool and MCP Server for Detecting Image-Scaling Attacks in Agentic Multimodal AI](https://doi.org/10.3390/engproc2026169021) | Summer School on Artificial Intelligence in Cybersecurity |
 | 2026-12-08 | [Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol](https://openalex.org/W7249054282) | International Journal of Computer (IJC) |
-| 2026-12-08 | [Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP](https://openalex.org/W7249355855) | Bulletin of Computer Science Research |
-| 2026-12-02 | [mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol](https://doi.org/10.1093/bioadv/vbag365) | Bioinformatics Advances |
 
 ## Survey references
 
@@ -146,8 +146,8 @@ MCP servers that expose tools, resources and prompts for real systems
 | [operant-mcp](https://github.com/operantlabs/operant-mcp) | Security testing server with tools for penetration testing and forensics | `security` |
 | [Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) | Search locally captured screen text and audio history from an MCP client; needs a running Screenpipe instance and is source-available | `recall` `local` |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Lets a coding agent edit footage, add narration and captions, and render a checked MP4, as a CLI and MCP server | `video` |
-| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local-first payment runtime for agents with a stdio MCP server, owner-set limits and approval, and x402 payments; macOS on Apple Silicon only | `payments` |
 | [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) | Local stdio server for image, video and music tasks, task-status polling, and balance/usage queries; generation requires a paid Kunavo API account | `media` |
+| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local-first payment runtime for agents with a stdio MCP server, owner-set limits and approval, and x402 payments; macOS on Apple Silicon only | `payments` |
 
 ## Clients
 

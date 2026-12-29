@@ -1,9 +1,13 @@
 # Preprints
 
-748 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+752 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (44)
+## December 2026 (48)
 
+- [Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks](https://arxiv.org/abs/2612.43034) · Aditya Akella
+- [From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em](https://arxiv.org/abs/2612.42608) · Alex Lin, Andrew Cooper
+- [PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent](https://arxiv.org/abs/2612.41971) · Ziyang WU
+- [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368) · Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.
 - [Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development](https://arxiv.org/abs/2612.38522) · Yujian Liu, Guancheng Lu, Jacky Wai Keung et al.
 - [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](https://arxiv.org/abs/2612.38059) · Leo de Castro, Yue Guo, Harish Karthikeyan et al.
 - [Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study](https://arxiv.org/abs/2612.33110) · Farid Feyzi, Elaheh Moharamkhani, Hirad Azarnoush
