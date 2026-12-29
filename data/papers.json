@@ -1,5 +1,74 @@
 [
   {
+    "id": "2612.43034",
+    "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
+    "authors": [
+      "Aditya Akella"
+    ],
+    "published": "2026-12-26",
+    "category": "cs.CR",
+    "summary": "The Model Context Protocol (MCP) connects LLM agents to external tools, and its rapid adoption has brought a growing stream of CVE disclosures involving command injection, path traversal, and argument injection. The usual response is a code-level patch, judged successful when the original proof-of-concept (PoC) exploit no longer works. That check shows the original bug is fixed, but it is easily mistaken for evidence that the patched server is safe to connect an agent to. These are different questions: agents read tool descriptions and treat them as guidance, so an adversary who controls tool metadata can inject instructions through a channel that a patch for the original bug does not touch. We measure this gap on three real CVEs from distinct vulnerability classes: OS command injection in mcp-remote (CVE-2025-6514), a filesystem sandbox escape (CVE-2025-53110), and git argument injection (CVE-2025-68144). For each, we reproduce the exploit and apply and verify a patch (AI-generated for one, official upstream for two). For the mcp-remote proxy, which relays server metadata to the agent, we measure directly that a tool-description poisoning payload still reaches the client unmodified through the patched proxy. For the filesystem and git servers, which do not relay other servers' metadata, we inspect the patched releases and find that the fixes leave tool metadata unchanged. All three patches block their original exploit, and none addresses the metadata channel. We examine delivery and fix scope as our main results; a small preliminary check of whether an agent obeys the poisoned instruction found that it did not in 7 runs with one model across two prompt framings, which we report but do not treat as general. PoC replay is therefore necessary but not sufficient for judging MCP patches, and we outline mitigations that treat tool metadata as untrusted input.",
+    "url": "https://arxiv.org/abs/2612.43034",
+    "added": "2026-12-29",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.42608",
+    "title": "From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em",
+    "authors": [
+      "Alex Lin",
+      "Andrew Cooper"
+    ],
+    "published": "2026-12-26",
+    "category": "cs.AI",
+    "summary": "How reliable is the poker advice that large language models give? We evaluated Claude Fable 5.2 on postflop decisions in six-handed no-limit hold'em with starting stacks of 100 big blinds (bb). We tested Fable with and without access to GTO Fisher through the Model Context Protocol (MCP) as it answered strategy questions and reviewed real hands. Without a solver, Fable's qualitative understanding of poker was insufficient for reliable quantitative analysis. In 500 simulated postflop scenarios against a solver opponent, Fable's cumulative decision loss, measured in solver-estimated expected value, was 30.0 bb per 100 hands (95% bootstrap interval 21.7 to 40.4). A script that always chose the solver's most frequent action lost approximately zero. Fable folded too rarely to small bets and almost never raised. Actions the solver took less than 0.5% of the time with the same hand accounted for 11% of Fable's decisions and 77% of its loss. GPT-6.3 Astra lost 21.2 bb per 100 hands (16.0 to 27.2) on the same benchmark. Fable's frequency estimates were off by 10.8 percentage points on average. It identified the most common bet size half the time. In three hand reviews, it identified both costly decisions but overstated their cost by factors of two to five. With the solver, the same model's numbers are the solver's, and it does work it could not do at all without it. It answers all 40 questions exactly, reports the solver's own figures in hand reviews, and plans and runs a study of 20,204 solved decision trees. The findings appear in a supplementary report. Solver access made Fable's poker analysis numerically reliable and enabled strategy research on a scale impractical by hand. Errors remained in formulating queries, transcribing hands and aggregating results.",
+    "url": "https://arxiv.org/abs/2612.42608",
+    "added": "2026-12-29",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.41971",
+    "title": "PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent",
+    "authors": [
+      "Ziyang WU"
+    ],
+    "published": "2026-12-25",
+    "category": "cs.SD",
+    "summary": "Can a general-purpose large language model (LLM) agent, without music-specific fine-tuning or rendered-audio feedback, turn a short text brief into a mixed instrumental track and an editable music project? We present the Programmatic Music Agent (PMA), which couples an off-the-shelf LLM with 24 music-production tools exposed through the Model Context Protocol, an editable symbolic project representation, and a deterministic renderer. The agent composes, arranges, selects and designs sounds, applies effects, configures routing and automation, and mixes. To our knowledge, PMA is the first general-purpose LLM agent to autonomously complete the full instrumental production chain and deliver both a mixed stereo track and a fully editable project. We compare PMA with three text-to-music systems and one text-to-MIDI baseline on 20 briefs spanning five styles. PMA ranks second by mean score on its four core metrics: SongEval Musicality, AudioBox Content Enjoyment, AudioBox Production Quality, and CLAP similarity. It significantly outperforms ACE-Step 1.5 XL with a 4B language model on Musicality (3.00 vs. 2.71) and Production Quality (8.00 vs. 7.79). Against the strongest baseline, ACE Music V1, we detect no significant difference in Production Quality or CLAP similarity, but PMA scores lower on Musicality and Content Enjoyment. PMA also passes the most heuristic structural checks (14 of 23). These results suggest that tool-augmented general-purpose agents are a viable, inspectable route to instrumental music production.",
+    "url": "https://arxiv.org/abs/2612.41971",
+    "added": "2026-12-29",
+    "topics": []
+  },
+  {
+    "id": "2612.41368",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "authors": [
+      "Yingxin Li",
+      "Mingqiao Liu",
+      "Kaiyu Jiang",
+      "Yiyang Fan",
+      "Muxi Diao",
+      "Lele Yang",
+      "Chunyang Li",
+      "Xikai Liu",
+      "Xiaohui Chen",
+      "Bin Wen",
+      "Tingting Gao"
+    ],
+    "published": "2026-12-24",
+    "category": "cs.AI",
+    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+    "url": "https://arxiv.org/abs/2612.41368",
+    "added": "2026-12-29",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
     "id": "2612.38522",
     "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
     "authors": [
