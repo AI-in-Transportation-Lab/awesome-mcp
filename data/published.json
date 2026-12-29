@@ -1,5 +1,36 @@
 [
   {
+    "id": "W7254773538",
+    "title": "АВТОМАТИЗОВАНИЙ МЕТОД ОЦІНЮВАННЯ ВІДПОВІДНОСТІ АРХІТЕКТУРИ MCP-СЕРВЕРІВ ПАТЕРНАМ І ПРАКТИКАМ ПРОЄКТУВАННЯ",
+    "authors": [
+      "Ада Кравченко"
+    ],
+    "published": "2026-12-27",
+    "venue": "Věda a perspektivy",
+    "type": "article",
+    "url": "https://doi.org/10.52058/2695-1592-2026-12(67)-581-591",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-29",
+    "topics": []
+  },
+  {
+    "id": "W7254254593",
+    "title": "AGORA: A ‘Wise Radio’ Framework for Agentic AI Governance and Orchestration of Radio Access, Enabling Spectral Democracy via LLM, MCP, and SDR Convergence",
+    "authors": [
+      "Florin Dumitru Popescu",
+      "Denis Stănescu"
+    ],
+    "published": "2026-12-23",
+    "venue": "Sensors",
+    "type": "article",
+    "url": "https://doi.org/10.3390/s0004750511",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-29",
+    "topics": []
+  },
+  {
     "id": "W7252880250",
     "title": "A review of Model Context Protocol (MCP) and MCP servers in building AI Agents and Agentic systems: Taxonomies, integration strategies and challenges",
     "authors": [
@@ -424,7 +455,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3847352.3848107",
     "openAccess": true,
-    "citedBy": 7,
+    "citedBy": 9,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -607,7 +638,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3830467",
     "openAccess": true,
-    "citedBy": 4,
+    "citedBy": 6,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -649,6 +680,31 @@
     "added": "2026-11-25",
     "topics": [
       "robotics"
+    ]
+  },
+  {
+    "id": "W7222970861",
+    "title": "Structured Authority Injection: Persistent Human Control for LLM Agents via Typed MCP Overrides",
+    "authors": [
+      "Ryan Tran",
+      "YueMing Zhang",
+      "Lingfeng Tao",
+      "Nan Yang",
+      "Shengjie Xu",
+      "Yu Yin",
+      "Shuai Xu",
+      "Wenlu Zhang",
+      "Hailu Xu"
+    ],
+    "published": "2026-11-01",
+    "venue": "IEEE International Conference on Parallel and Distributed Systems (ICPADS)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/icpads70961.2026.00174",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-29",
+    "topics": [
+      "security"
     ]
   },
   {
@@ -782,7 +838,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 56,
+    "citedBy": 57,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -840,7 +896,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 55,
+    "citedBy": 57,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1482,6 +1538,22 @@
     ]
   },
   {
+    "id": "W7254716112",
+    "title": "Learning Quantum Through Agents: A Model Context Protocol Server for Agent-Mediated Access to Real Quantum Hardware",
+    "authors": [
+      "Wilfrido Solano",
+      "Ivan Kotuliak"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Emerging eLearning Technologies and Applications (ICETA)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/iceta72242.2026.11839238",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-29",
+    "topics": []
+  },
+  {
     "id": "W7134266029",
     "title": "Real Faults in Model Context Protocol (MCP) Software: a Comprehensive Taxonomy",
     "authors": [
@@ -1494,7 +1566,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3850159",
     "openAccess": true,
-    "citedBy": 16,
+    "citedBy": 17,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1743,7 +1815,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1219,
+    "citedBy": 1243,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -1765,7 +1837,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3847119",
     "openAccess": true,
-    "citedBy": 1,
+    "citedBy": 2,
     "added": "2026-11-25",
     "topics": []
   },
