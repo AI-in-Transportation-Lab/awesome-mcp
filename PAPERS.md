@@ -1,9 +1,61 @@
 # Preprints
 
-699 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+752 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## November 2026 (53)
+## December 2026 (48)
 
+- [Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks](https://arxiv.org/abs/2612.43034) · Aditya Akella
+- [From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em](https://arxiv.org/abs/2612.42608) · Alex Lin, Andrew Cooper
+- [PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent](https://arxiv.org/abs/2612.41971) · Ziyang WU
+- [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368) · Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.
+- [Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development](https://arxiv.org/abs/2612.38522) · Yujian Liu, Guancheng Lu, Jacky Wai Keung et al.
+- [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](https://arxiv.org/abs/2612.38059) · Leo de Castro, Yue Guo, Harish Karthikeyan et al.
+- [Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study](https://arxiv.org/abs/2612.33110) · Farid Feyzi, Elaheh Moharamkhani, Hirad Azarnoush
+- [Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance](https://arxiv.org/abs/2612.31188) · Sabiyur Rahman Abdul Sathar
+- [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) · Patrik P. Süli, Gergő Szabó, György Eigner et al.
+- [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927) · Dani Termaat, Marios Avgeris, Chrysa Papagianni
+- [Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy](https://arxiv.org/abs/2612.29724) · Madhulatha Mandarapu, Sandeep Kunkunuru
+- [CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents](https://arxiv.org/abs/2612.28569) · Xu Zheng, FeiYu Wu, YiMing Dai et al.
+- [AXN: an agent interconnection and exchange network architecture](https://arxiv.org/abs/2612.28070) · Zihao Shao, Zhengjie Sun, Juanjuan Chen et al.
+- [AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](https://arxiv.org/abs/2612.25601) · Saloni Garg, Amit Sagtani
+- [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](https://arxiv.org/abs/2612.25397) · Xuechun Luo, Ray Zhang, Haoyu Zhou et al.
+- [From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM](https://arxiv.org/abs/2612.24427) · Carlota de la Vega-Soriano, Irene Gosálvez-White, Roberto Magán-Carrión et al.
+- [LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design](https://arxiv.org/abs/2612.23474) · Amir Behbahanian, Kyungjin Moon
+- [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756) · Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar et al.
+- [Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs](https://arxiv.org/abs/2612.22224) · Franz Christopher Kunze, Felix Leonhard Janzen, Manjinder Singh et al.
+- [Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution](https://arxiv.org/abs/2612.21382) · Abhijeet Apsunde, Prasad Wali, Paul Son et al.
+- [Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497) · Lei Zhang
+- [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) · Fritz Lekschas, Emily Reif
+- [PaperPush: A Toolkit and AI Companion for Scientific Publishing](https://arxiv.org/abs/2612.19299) · Joseph Rich, Lior Pachter
+- [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](https://arxiv.org/abs/2612.18401) · Haifeng Sun, Guojun Li
+- [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) · Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le et al.
+- [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) · Matthew Hart, Théo A. Neukomm, Philippe Schwaller
+- [DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029) · Yang Zhang, Chengquan Guo, Qichang Liu et al.
+- [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) · Hemanth HM
+- [A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform](https://arxiv.org/abs/2612.11377) · Elias Grünewald, Louis Agha-Mir-Salim, Anna Brabeck et al.
+- [GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning](https://arxiv.org/abs/2612.10184) · Feiyang Li, Arijit Khan, Zhan Shi et al.
+- [Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents](https://arxiv.org/abs/2612.09322) · Tomisin Fagbola, Olaoluwa Akerele
+- [Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826) · Tim Frey, Christian Schmitt
+- [urgap - unified resource governance and data provenance](https://arxiv.org/abs/2612.07439) · Christian Fufezan, Tristan Ranff, Valentin Petzold et al.
+- [Cost-Gated Semantic Query Plan Arbitration and Data-Model-Invariant Five-Mode MCP Decision Dispatch Across Relational, Columnar, and Graph Databases](https://arxiv.org/abs/2612.07061) · Madhulatha Mandarapu, Sandeep Kunkunuru
+- [SoK: Security Benchmarking for Autonomous AI Agents](https://arxiv.org/abs/2612.06948) · Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera et al.
+- [Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery](https://arxiv.org/abs/2612.06553) · Olympia Saha, Suraj Arulmozhi, Srinivasan Manoharan
+- [RECOON - Research Environment for Cyber Offensive Operations on Networks](https://arxiv.org/abs/2612.05992) · Rui Fernandes, Nuno Lopes, Joaquim Gonçalves et al.
+- [Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI](https://arxiv.org/abs/2612.05877) · Fathima Nuzla Ismail, Shanika Amarasoma, Abira Sengupta
+- [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) · Boyang Ma, Jinku Li, Ming Li et al.
+- [From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries](https://arxiv.org/abs/2612.05213) · David Schmidt, Patrick Felbauer, Gabriel Gegenhuber et al.
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) · Nguyen Tran Thanh Lam
+- [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/abs/2612.03735) · Riccardo D'Ercole, Kaushik Pillalamarri, Eva Gmelich Meijling et al.
+- [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) · Ridwan Amure, Precious Sanni
+- [Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries](https://arxiv.org/abs/2612.03557) · Jeremy Canale, Fabien Soulis
+- [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](https://arxiv.org/abs/2612.02770) · Pierre-Luc Bacon, Vincent Taboga, Jean-Maxime Larouche
+- [Understanding the Evolution of Quantum Circuits via Agentic Systems](https://arxiv.org/abs/2612.02678) · Devroop Kar, Travis Desell
+- [Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams](https://arxiv.org/abs/2612.02549) · Phillip Lee, Vladimir Demidov, Manuel Meinert et al.
+- [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) · Wei Alexander Xin, Akshat Bhandari, Aaron Fan et al.
+
+## November 2026 (56)
+
+- [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](https://arxiv.org/abs/2612.02513) · Cesar R. Beltrán-Hernández
 - [Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions](https://arxiv.org/abs/2611.41880) · Ziyuan Wang, Genliang Zhu, Xiaobo Chen et al.
 - [One Policy, Four Interception Points: Differential Testing of Agent Governance](https://arxiv.org/abs/2611.40820) · Animesh Shaw
 - [A Data-Isolated Agent Harness for Analytical Workflows](https://arxiv.org/abs/2611.39978) · Fredrik A. Dahl
@@ -27,6 +79,7 @@
 - [InfantConnect: integrating developmental brain atlases and electrophysiological network analysis](https://arxiv.org/abs/2611.26911) · Alessandro Crimi, Paweł Gryboś
 - [Law at the Speed of AI: Critical Legal Infrastructure for the Machine Age: Autonomy Under Law Architecture (AULA)](https://arxiv.org/abs/2611.25985) · Natasha E Blycha, James Myint, Chen Feng et al.
 - [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) · Meenakshi Rajpurohit, Anna Phan, Ravikumar Komandur Narayanan et al.
+- [Measuring LLM Agent Defenses by Layer: Layer-Resolved Measurement and Envelope-LLM-Agent Tri-Layer Framework](https://arxiv.org/abs/2611.23844) · Yuelin Han
 - [Foundation Model-Driven Agentic AI for 6G](https://arxiv.org/abs/2611.23494) · Mohammad Ghassemi, Han Zhang, Akram Bin Sediq et al.
 - [When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents](https://arxiv.org/abs/2611.21577) · Zeynab Anbiaee, Sajjad Dadkhah, Ali A. Ghorbani
 - [Experience Rot: Experienced Agents Fail Where Novices Succeed](https://arxiv.org/abs/2611.20922) · Zhen Xu, Hang Yin, Zitao Zhang et al.
@@ -36,6 +89,7 @@
 - [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) · Pranay Gupta, Deepanshu Rohilla
 - [ProdPilot: A Layered Model Context Protocol System for Automated Production Readiness and Deployment of Vibe-Coded Projects](https://arxiv.org/abs/2611.17381) · Muhammad Sudais Khalid, Muhammad Junaid Asif, Rehan Naveed Abbasi et al.
 - [SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol](https://arxiv.org/abs/2611.15680) · Ameen Izhac, Nobuko Yoshida, Ronald Clark
+- [Scraping with Jev: hybrid web extraction with structured decisions](https://arxiv.org/abs/2612.23053) · Harshee Jignesh Shah, Vaibhav Mishra, Jiya Jignesh Shah
 - [OverServe: Resource Amplification Attacks on SaaS Agents via Tool--Prompt Co-Design](https://arxiv.org/abs/2611.14808) · Ruiheng Yu, Oteo Mamo, Siyu Gan et al.
 - [Agent-Guided Discovery of Exchange-Correlation Functionals with Physics-based Validation](https://arxiv.org/abs/2611.13329) · Achuth Chandrasekhar, Amir Barati Farimani
 - [ShadowBench-MCP: Measuring Shadow Invocations in MCP-Style Tool Routing](https://arxiv.org/abs/2611.11720) · Eyhab Al-Masri, Wenjun Yang
@@ -58,12 +112,14 @@
 - [When Neither Side Confirms: Destructive Tool Approval Across MCP Servers and Hosts](https://arxiv.org/abs/2611.02527) · Junwei Yao, Zike Yang, Zhijun Wang et al.
 - [Toward Agentic AI-Ready Workflows in Built Environment Organizations: Knowledge Structures and Interoperability Challenges](https://arxiv.org/abs/2611.02286) · Ahmet Bahaddin Ersoz, Justin McHenry, Yevgeniya Kovalchuk et al.
 
-## October 2026 (53)
+## October 2026 (55)
 
+- [Developing a Super Intelligence (SI) agent system for NCNR tools and data](https://arxiv.org/abs/2612.29481) · Arin Joshi, Minjae Youn, Brian B. Maranville et al.
 - [How Much Can Tool Calls Reveal About You? Privacy Leakage from Tool-Call Traces](https://arxiv.org/abs/2610.41885) · Donghang Duan, Qingyu Liu, Yifei Liu et al.
 - [EvoMCP: Co-evolving MCP agents and training data](https://arxiv.org/abs/2610.41479) · Xuanang Gao, Kepeng Lin, Xinyan Shi et al.
 - [Cross-Interface Authorization for AI Computer-Use Agents](https://arxiv.org/abs/2610.41397) · Genliang Zhu, Chu Wang
 - [PCM: A Proof-Carrying Message Protocol for Verifiable Multi-Agent Communication](https://arxiv.org/abs/2610.39109) · Bravish Ghosh
+- [Selective Tool-Context Calibration for MCP Agents](https://arxiv.org/abs/2612.17474) · Toshiaki Sota, Mitsuhiro Nakayama, Takehiko Yamaguchi et al.
 - [TreasuryQA Bench: Can AI Agents Work an Archive of Scanned Financial Records?](https://arxiv.org/abs/2610.38924) · Ritiz Tambi, Sahar Shayegan, Joshua Meyer et al.
 - [How Deterministic SAST and AI Security Agents Divide the Work: Coverage, Harness Policy and Cost in Snyk VulnBench 2.0](https://arxiv.org/abs/2610.38617) · Liran Tal, Chris Liu, Charlotte Fereday et al.
 - [Measuring Users' Security and Privacy Concerns About Third-Party Community Bots on Discord](https://arxiv.org/abs/2610.36626) · Kofi Ampomah, Tu Le

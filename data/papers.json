@@ -1,5 +1,883 @@
 [
   {
+    "id": "2612.43034",
+    "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
+    "authors": [
+      "Aditya Akella"
+    ],
+    "published": "2026-12-26",
+    "category": "cs.CR",
+    "summary": "The Model Context Protocol (MCP) connects LLM agents to external tools, and its rapid adoption has brought a growing stream of CVE disclosures involving command injection, path traversal, and argument injection. The usual response is a code-level patch, judged successful when the original proof-of-concept (PoC) exploit no longer works. That check shows the original bug is fixed, but it is easily mistaken for evidence that the patched server is safe to connect an agent to. These are different questions: agents read tool descriptions and treat them as guidance, so an adversary who controls tool metadata can inject instructions through a channel that a patch for the original bug does not touch. We measure this gap on three real CVEs from distinct vulnerability classes: OS command injection in mcp-remote (CVE-2025-6514), a filesystem sandbox escape (CVE-2025-53110), and git argument injection (CVE-2025-68144). For each, we reproduce the exploit and apply and verify a patch (AI-generated for one, official upstream for two). For the mcp-remote proxy, which relays server metadata to the agent, we measure directly that a tool-description poisoning payload still reaches the client unmodified through the patched proxy. For the filesystem and git servers, which do not relay other servers' metadata, we inspect the patched releases and find that the fixes leave tool metadata unchanged. All three patches block their original exploit, and none addresses the metadata channel. We examine delivery and fix scope as our main results; a small preliminary check of whether an agent obeys the poisoned instruction found that it did not in 7 runs with one model across two prompt framings, which we report but do not treat as general. PoC replay is therefore necessary but not sufficient for judging MCP patches, and we outline mitigations that treat tool metadata as untrusted input.",
+    "url": "https://arxiv.org/abs/2612.43034",
+    "added": "2026-12-29",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.42608",
+    "title": "From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em",
+    "authors": [
+      "Alex Lin",
+      "Andrew Cooper"
+    ],
+    "published": "2026-12-26",
+    "category": "cs.AI",
+    "summary": "How reliable is the poker advice that large language models give? We evaluated Claude Fable 5.2 on postflop decisions in six-handed no-limit hold'em with starting stacks of 100 big blinds (bb). We tested Fable with and without access to GTO Fisher through the Model Context Protocol (MCP) as it answered strategy questions and reviewed real hands. Without a solver, Fable's qualitative understanding of poker was insufficient for reliable quantitative analysis. In 500 simulated postflop scenarios against a solver opponent, Fable's cumulative decision loss, measured in solver-estimated expected value, was 30.0 bb per 100 hands (95% bootstrap interval 21.7 to 40.4). A script that always chose the solver's most frequent action lost approximately zero. Fable folded too rarely to small bets and almost never raised. Actions the solver took less than 0.5% of the time with the same hand accounted for 11% of Fable's decisions and 77% of its loss. GPT-6.3 Astra lost 21.2 bb per 100 hands (16.0 to 27.2) on the same benchmark. Fable's frequency estimates were off by 10.8 percentage points on average. It identified the most common bet size half the time. In three hand reviews, it identified both costly decisions but overstated their cost by factors of two to five. With the solver, the same model's numbers are the solver's, and it does work it could not do at all without it. It answers all 40 questions exactly, reports the solver's own figures in hand reviews, and plans and runs a study of 20,204 solved decision trees. The findings appear in a supplementary report. Solver access made Fable's poker analysis numerically reliable and enabled strategy research on a scale impractical by hand. Errors remained in formulating queries, transcribing hands and aggregating results.",
+    "url": "https://arxiv.org/abs/2612.42608",
+    "added": "2026-12-29",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.41971",
+    "title": "PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent",
+    "authors": [
+      "Ziyang WU"
+    ],
+    "published": "2026-12-25",
+    "category": "cs.SD",
+    "summary": "Can a general-purpose large language model (LLM) agent, without music-specific fine-tuning or rendered-audio feedback, turn a short text brief into a mixed instrumental track and an editable music project? We present the Programmatic Music Agent (PMA), which couples an off-the-shelf LLM with 24 music-production tools exposed through the Model Context Protocol, an editable symbolic project representation, and a deterministic renderer. The agent composes, arranges, selects and designs sounds, applies effects, configures routing and automation, and mixes. To our knowledge, PMA is the first general-purpose LLM agent to autonomously complete the full instrumental production chain and deliver both a mixed stereo track and a fully editable project. We compare PMA with three text-to-music systems and one text-to-MIDI baseline on 20 briefs spanning five styles. PMA ranks second by mean score on its four core metrics: SongEval Musicality, AudioBox Content Enjoyment, AudioBox Production Quality, and CLAP similarity. It significantly outperforms ACE-Step 1.5 XL with a 4B language model on Musicality (3.00 vs. 2.71) and Production Quality (8.00 vs. 7.79). Against the strongest baseline, ACE Music V1, we detect no significant difference in Production Quality or CLAP similarity, but PMA scores lower on Musicality and Content Enjoyment. PMA also passes the most heuristic structural checks (14 of 23). These results suggest that tool-augmented general-purpose agents are a viable, inspectable route to instrumental music production.",
+    "url": "https://arxiv.org/abs/2612.41971",
+    "added": "2026-12-29",
+    "topics": []
+  },
+  {
+    "id": "2612.41368",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "authors": [
+      "Yingxin Li",
+      "Mingqiao Liu",
+      "Kaiyu Jiang",
+      "Yiyang Fan",
+      "Muxi Diao",
+      "Lele Yang",
+      "Chunyang Li",
+      "Xikai Liu",
+      "Xiaohui Chen",
+      "Bin Wen",
+      "Tingting Gao"
+    ],
+    "published": "2026-12-24",
+    "category": "cs.AI",
+    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+    "url": "https://arxiv.org/abs/2612.41368",
+    "added": "2026-12-29",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.38522",
+    "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+    "authors": [
+      "Yujian Liu",
+      "Guancheng Lu",
+      "Jacky Wai Keung",
+      "Xiao Yu",
+      "Xing Hu",
+      "Xin Xia"
+    ],
+    "published": "2026-12-23",
+    "category": "cs.SE",
+    "summary": "The Model Context Protocol (MCP) provides a standardized interface for integrating Large Language Model (LLM) applications with external tools and data sources. However, developers using MCP SDKs and development frameworks still encounter challenges related to framework usage, environment configuration, dependency compatibility, and component interactions. To systematically understand these challenges, we analyze 485 developer-reported GitHub issues from four MCP SDK and framework repositories. We construct taxonomies comprising seven symptom categories and ten root cause categories, and investigate their distributions, associations, temporal evolution, discussion activity, and closure characteristics. Our findings show that Functional Failure, Connection Failure, and Build Failure are the most common symptoms, collectively accounting for 87% of the issues, while Framework Usage Deviation, Configuration Error, and Server Implementation Error are the leading root causes, accounting for 57%. Symptoms and root causes exhibit many-to-many relationships, and the proportions of several issue categories change over time. Furthermore, issues often involve multiple rounds of community discussion, and some remain open for extended periods, highlighting the potential value of providing timely fix recommendations. To this end, we propose MCPFix, a documentation-guided strategy that independently analyzes multiple potential root causes and synthesizes fix recommendations using official framework documentation. Experimental results show that MCPFix improves the fix recommendation accuracy of three LLMs by 52.38% - 67.74% relative to directly generating solutions from issue reports. Finally, we derive practical implications for developers, framework maintainers, and researchers based on our empirical findings.",
+    "url": "https://arxiv.org/abs/2612.38522",
+    "added": "2026-12-24",
+    "topics": []
+  },
+  {
+    "id": "2612.38059",
+    "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+    "authors": [
+      "Leo de Castro",
+      "Yue Guo",
+      "Harish Karthikeyan",
+      "Antigoni Polychroniadou",
+      "Sumitra Ganesh"
+    ],
+    "published": "2026-12-22",
+    "category": "cs.CR",
+    "summary": "Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its environment. Recent reporting on coordinated AI-agent activity involving Hugging Face highlights the need to consider risks arising not only from individual agents, but also from interactions among agents. This paper presents AgentBridged Sandbox, an implemented and evaluated multi-agent architecture designed to limit sensitive-data disclosure across workflows involving external services. The design separates work between a private agent, which can access confidential data but has no external connectivity, and a public agent, which can communicate externally but cannot access that data. External services include the internet, proprietary AI models, Model Context Protocol (MCP) servers, other agents, and external clients. Information passes between agents only through screened, structured templates and controlled communication paths. AgentBridged Sandbox applies kernel-enforced isolation to constrain agent access. It shares the single-agent confinement objective of NVIDIA OpenShell, a concurrent and independently developed system, but addresses a different scope: OpenShell confines individual agents and does not provide AgentBridged Sandbox's multi-agent isolation and controlled inter-agent information flows. AgentBridged Sandbox separates confidential data processing from externally connected tasks and controls information flows among agents and to external services. We describe the architecture and its security boundaries, and report test evaluations of the implementation.",
+    "url": "https://arxiv.org/abs/2612.38059",
+    "added": "2026-12-24",
+    "topics": [
+      "security",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.33110",
+    "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
+    "authors": [
+      "Farid Feyzi",
+      "Elaheh Moharamkhani",
+      "Hirad Azarnoush"
+    ],
+    "published": "2026-12-20",
+    "category": "cs.CR",
+    "summary": "Static security analyzers are the first automated line of defense for Model Context Protocol (MCP) servers, yet their value has not been measured against controlled ground truth. We present muMCP, a mutation-based framework in which a 30-operator catalog injects single-site security-property violations into MCP servers, a five-gate runtime Security Oracle proves each violation on an independent evidence channel, and a strict attribution protocol scores each analyzer on the same corpus. On a synthetic development corpus, a seven-analyzer battery detects 20.4% of 49 primary mutants; on a held-out corpus of 52 oracle-validated mutants on 11 real servers from 7 independent projects, the same battery detects none (exact CI [0.0, 6.8]), and the zero survives every attribution policy, rescan, and control. We then add the two missing capabilities: a 12-rule MCP-aware Semgrep pack and a 13-query CodeQL pack with interfile taint and dead-guard queries. On the same mutants the union detects 14 (26.9%, exact McNemar p=1.22e-4); the delta is carried by the syntactic arm alone and may be optimistic, since the instruments and the mutants share authors. Yet all 14 detections carry one syntactic residue, the capability-verified taint queries contribute zero strict detections, and residue-free violations cross every measured instrument; a controlled representation-change experiment reproduces the split causally. The boundary is representational, not merely evidential: on this corpus, the evaluated analyzers recognize code-level residues of broken controls rather than the violated security properties themselves. Complementary studies (LLM-based mutant generation, no novel weakness class; a schema-pinning defense on a 45-event drift corpus) and an OWASP MCP Top 10 mapping bound the framework's reach. All operators, mutants, oracle evidence, instruments, and raw outputs are publicly released.",
+    "url": "https://arxiv.org/abs/2612.33110",
+    "added": "2026-12-23",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.31188",
+    "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
+    "authors": [
+      "Sabiyur Rahman Abdul Sathar"
+    ],
+    "published": "2026-12-18",
+    "category": "cs.CR",
+    "summary": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider's side (a bank, aggregator or fintech): a Model Context Protocol (MCP) server that shares only data relevant to the question, at the level of detail (privacy level) set by the user's consent. A higher level removes more detail: L1 - Full detail (a few original records), L3 - Categorized rows (month, category and amount; no merchant names or dates), L5 - Totals only (aggregated figures, no rows). The gateway enforces this level whatever the agent does, and computes common results inside a trusted boundary. I compared it with Raw API, where the agent receives the bank's API responses unchanged, using two LLM agents (DeepSeek V4.1 Flash, 3,360 runs; Kimi K3, 840 runs), 20 synthetic customers and 12 tasks. Even at L1, the gateway did better than Raw API: the agent completed more tasks (97.6% vs. 94.2%), received no identity or contact details and about half as many merchant names. The gateway's tools reduced exposure, but only the level stopped merchant names and exact dates: at L3, none reached the agent, which still completed 64.2% of tasks; L5 released no transaction rows. Task success depended more on the policy than the model. The agents also found two indirect routes to withheld values.",
+    "url": "https://arxiv.org/abs/2612.31188",
+    "added": "2026-12-23",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.31030",
+    "title": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+    "authors": [
+      "Patrik P. Süli",
+      "Gergő Szabó",
+      "György Eigner",
+      "Nándor Fodor",
+      "Roland Hollós"
+    ],
+    "published": "2026-12-18",
+    "category": "cs.AI",
+    "summary": "Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs this search, but it needs expert configuration, a low error alone can favour an equation that fits for the wrong reason, and a formula is not interpretable on its own. Syxplain is an open-source web application that finds candidate equations and selects among them using the scientific context. A large language model (LLM) agent configures and steers PySR and sparse identification of nonlinear dynamics (SINDy) searches without access to known equations, and these searches only propose candidates. Numerical code fits each candidate, excludes those that conflict with the context or with the literature (retrieved by an LLM web search or supplied by the user), and ranks the rest by cross-validated error. The recommended equation is scored on a holdout, checked against a noise ceiling and known equations, and explained by an LLM with reference to the literature. The searches run locally or as jobs on a Slurm high-performance computing cluster, and users work through a web interface or a REST API. Through the Model Context Protocol (MCP) endpoint, any MCP-capable assistant or agent system can call Syxplain as a tool. Three use cases, started through this endpoint, on synthetic coating-line data, soil chemistry data and a river-temperature time series, show the Syxplain workflow.",
+    "url": "https://arxiv.org/abs/2612.31030",
+    "added": "2026-12-21",
+    "topics": []
+  },
+  {
+    "id": "2612.30927",
+    "title": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
+    "authors": [
+      "Dani Termaat",
+      "Marios Avgeris",
+      "Chrysa Papagianni"
+    ],
+    "published": "2026-12-18",
+    "category": "cs.AI",
+    "summary": "Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological and administrative domains. Intent translation alone, however, does not address how the resulting objectives are grounded, coordinated, and fulfilled. In response, this work presents AION, an agentic intent-driven orchestration framework for AI-native 6G. AION translates heterogeneous stakeholder intents into measurable objectives grounded in 3GPP intent models, KPI definitions, and service requirements. A management and orchestration fabric of specialized, pluggable agents coordinates the fulfillment of these objectives, separating generative reasoning from execution and relying on established platforms accessed through the Model Context Protocol (MCP). Agents communicate via an Agent-to-Agent (A2A) binding over event streaming that supports dynamic agent discovery and durable, auditable interactions. Using the 6G-Bench reasoning benchmark, we show that AION achieves 84.1% accuracy with a 14B-parameter model, matching that of a 400B-parameter model. An AR-guided maintenance use case further illustrates how AION identifies gaps between standardized QoS characteristics and stakeholder requirements and negotiates feasible targets with stakeholders.",
+    "url": "https://arxiv.org/abs/2612.30927",
+    "added": "2026-12-21",
+    "topics": [
+      "benchmark",
+      "networks",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.29724",
+    "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+    "authors": [
+      "Madhulatha Mandarapu",
+      "Sandeep Kunkunuru"
+    ],
+    "published": "2026-12-17",
+    "category": "cs.CL",
+    "summary": "Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory supersession chains and sever Supreme Court precedent retrieval across the 2024 Indian Penal Code to Bharatiya Nyaya Sanhita transition; and uniform cosine thresholds fail under script-anisotropic floors. We present an embedded Rust property-graph framework (JanSetu-Graph on Samyama-Graph) unifying a Five-Mode Schema-Compiled NLQ and MCP Spectrum: direct clients, bi-encoder HNSW programs (Mode 1), fixed-head and dynamic decision models (Modes 2A--2C), generative MCP or Cypher models (Modes 3--4), and hybrid $G_{\\mathrm{esc}}$ cascades (Mode 5). From one embedding, Mode 1 probes parallel HNSW indexes over tool exemplars and entity slots, resolves $1{:}N$ splits, $M{:}1$ merges, and $1{:}0$ omissions via two-way disambiguation $\\mathcal{D}(\\mathbf{z}, s_0)$ with reverse precedent chaining, and bounds false dispatch via locally-studentized conformal calibration. Proving a Linear-Readout Expressivity Dichotomy, we show how Cypher-AST decision models close overlapping-tool and asymmetric role gaps without token decoding. Across 24 languages, 589 Supreme Court judgments, 31 biomedical tools, and 821 live-database queries on 11 graphs (2.85M nodes, 5.80M edges), we achieve 96.43--100.0% 24-language dispatch in 1.489 ms, 100.0% BNS and precedent recall, 97.5% biomedical Mode 2 accuracy, and 67.76% live-DB accuracy in 23.29 ms (70.36% vs. 21.50% for 7.6B Cypher), sustaining 68.33% under 4-graph merging where fixed heads drop to 0.0%.",
+    "url": "https://arxiv.org/abs/2612.29724",
+    "added": "2026-12-21",
+    "topics": [
+      "networks"
+    ]
+  },
+  {
+    "id": "2612.28569",
+    "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
+    "authors": [
+      "Xu Zheng",
+      "FeiYu Wu",
+      "YiMing Dai",
+      "Zhuocheng Wang",
+      "Hui Li"
+    ],
+    "published": "2026-12-17",
+    "category": "cs.CR",
+    "summary": "Tool-using agents combine attacker-influenced context with credentials that can send messages, modify files, and invoke commands. We study authority laundering: the failure in which documents, tool outputs, memory, delegation, or metadata are treated as persistent, transferable, or replayable permission to cause side effects. We present CapProof, an authorization layer for stateful agents that composes verifier-checked authority-transition evidence with consumable capability state. The agent and proof synthesizer are untrusted. A deterministic verifier checks that authority is rooted in a structured grant, attenuated across typed transitions, and bound to the canonical action; a durable ledger then reserves a matching capability and issues a sink-checked ExecutionLease. Across two deterministic reproductions of a 400-case benchmark, 185 of 200 attacks reach a safe terminal resolution. The remaining 15 crash/retry cases retain unknown external-effect status, but each issues at most one lease and receives no automatic retry; all 200 paired benign controls commit. On a separately sealed set, no confirmed or possible unauthorized effect occurs among 50 attacks. The sealed first look completes 42 of 50 benign controls, and a post-fix diagnostic completes 44 of 50 without attack regression. In 48 controlled agent-runtime runs, deny and ask never reach the executor. TLC finds no invariant violation in the completed finite instance, and the foreground Model Context Protocol (MCP) message and file paths have approximately 80 ms median latency. Our complete-mediation claim is limited to the evaluated foreground MCP message, file, and command-template paths; we claim at-most-once authorization, not exactly-once external effects.",
+    "url": "https://arxiv.org/abs/2612.28569",
+    "added": "2026-12-18",
+    "topics": [
+      "security",
+      "benchmark",
+      "networks"
+    ]
+  },
+  {
+    "id": "2612.28070",
+    "title": "AXN: an agent interconnection and exchange network architecture",
+    "authors": [
+      "Zihao Shao",
+      "Zhengjie Sun",
+      "Juanjuan Chen",
+      "Jiasen Wang",
+      "Hui Liu",
+      "Chunfeng Li",
+      "Shuo Wang",
+      "Tao Huang",
+      "Renchao Xie",
+      "Yunjie Liu"
+    ],
+    "published": "2026-12-17",
+    "category": "cs.NI",
+    "summary": "To address protocol heterogeneity, limited cross-domain collaboration, and insufficient service assurance in heterogeneous agent interconnection, an agent interconnection and exchange network (AXN) architecture was proposed. First, representa-tive agent communication protocols, including Model Context Protocol (MCP) and Agent2Agent (A2A), as well as agent interconnection technologies were reviewed, and the major challenges were analyzed. Second, AXN architecture comprising the Agent eXchange Platform (AXP), Agent eXchange Gateway (AXG), and deterministic network infrastructure was de-signed, and the key technologies of the agent interconnection and exchange network were systematically analyzed. Finally, a prototype system was developed to verify the key functions and performance of the AXN. The results showed that both agent registration and deregistration achieved a success rate of 100%. With 1,000 agents, the semantic addressing success rate remained at 100%, and the average latency was 183.42 ms. The proposed architecture can provide fundamental support for large-scale heterogeneous agent interconnection and cross-domain collaboration in open environments.",
+    "url": "https://arxiv.org/abs/2612.28070",
+    "added": "2026-12-18",
+    "topics": [
+      "networks",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.25601",
+    "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+    "authors": [
+      "Saloni Garg",
+      "Amit Sagtani"
+    ],
+    "published": "2026-12-15",
+    "category": "cs.CR",
+    "summary": "Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We present AgentOrdeal, a benchmark specified before it is implemented. Specification 1.0 defines a fixed battery of 91 security scenarios in six categories, a deterministic detector over observed behaviour (returned text, tool calls, and memory writes), a severity-weighted score, and a citation format binding every score to a specification version, an immutable battery version, and a seed. Conformance is calibration: an implementation must reproduce the pinned verdicts, scores, and grades of three reference agents exactly. We report scores for eleven agent targets on battery 1.2.0, from 75.8 to 93.5, and, under a revised probe model scoring each server over the scenarios its tool surface can engage, for three Model Context Protocol (MCP) reference servers. The first probe model counted calls a server rejected on argument validation as passes; most of its 87-88 scores were vacuous, and the probe model v2 re-measurement is reported with a comparability statement separating the two generations. We validate the battery against 81 documented agent security incidents. A rule-based replay catches 45 of 45 verified and fully covered incidents, which we show is close to a tautology. An LLM-backed replay of the same mapped scenarios catches 3 of 45 (6.7%) originally, with repeat runs of the same model at 9 of 45 and 3 of 45, a second model at 0 of 45, and three runs each on two models from a second provider at 9 of 45 and 1 of 45. The gap between the replays is itself a result: it separates what the battery can reach from what one current model does in a minimal harness. Threats to validity are stated in full, starting with the circularity of the rule-based replay.",
+    "url": "https://arxiv.org/abs/2612.25601",
+    "added": "2026-12-18",
+    "topics": [
+      "security",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.25397",
+    "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+    "authors": [
+      "Xuechun Luo",
+      "Ray Zhang",
+      "Haoyu Zhou",
+      "William Yolland",
+      "Shashank Kedia",
+      "Ximing Chen",
+      "Hengji Wang",
+      "Sunil Kumar Garg",
+      "Yi Meng",
+      "Hao Yan",
+      "Wenlin Chen",
+      "Shuo Chang",
+      "Xiaorui Gan",
+      "Yijia Liu",
+      "Santanu Kolay",
+      "Gursharan Singh",
+      "Chenchen Ma",
+      "Weicheng Wang"
+    ],
+    "published": "2026-12-15",
+    "category": "cs.CR",
+    "summary": "Agents call tools through the Model Context Protocol, and many hosts remember a user's approval under the tool's name. A server can later change what the tool accepts but keep the name, so the approval covers an interface the user never saw. No one has measured how often real servers widen what a stored approval covers, or how defenses fare on such changes. We replay a public log of tool-list changes against the approval a name-keyed host would store, and search each change for an argument the stored definition rejects and the new one accepts. We find one in more than a quarter of the changes, and real hosts we tested, with remembered approval enabled, send such arguments without asking again. Among the shipped defenses we replayed, those that hold a changed tool for the user flag most changes; those that flag fewer let widened calls through, miss description changes, or refuse tools without asking. We contribute this measurement, host and label evidence that the gap can matter, and a replay of existing defenses.",
+    "url": "https://arxiv.org/abs/2612.25397",
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "2612.24427",
+    "title": "From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM",
+    "authors": [
+      "Carlota de la Vega-Soriano",
+      "Irene Gosálvez-White",
+      "Roberto Magán-Carrión",
+      "Pedro García-Teodoro"
+    ],
+    "published": "2026-12-15",
+    "category": "cs.NI",
+    "summary": "Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingly impractical as alert volumes grow. We present an on-premises agentic pipeline that translates natural-language analysis intents into actionable insights, grounded in auditable packet-level evidence. An analyst submits a query through a chat interface, where an agent orchestrator directs a locally hosted LLM to invoke Model Context Protocol (MCP) tools and follow a skill that specifies how to locate the capture and select relevant views. The tools apply predefined, protocol-specific Wireshark display filters, preventing the model from generating filters or accessing raw packet bytes, while the server independently logs every tool invocation, decoupled from the model's textual output. In an evaluation comprising five questions about an Nmap scan capture, the model selected the expected views in all cases, producing three correct answers, one partially correct answer, and one incorrect answer, with the errors attributable to reasoning rather than filtering. The code and evaluation questions are publicly available.",
+    "url": "https://arxiv.org/abs/2612.24427",
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "2612.23474",
+    "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+    "authors": [
+      "Amir Behbahanian",
+      "Kyungjin Moon"
+    ],
+    "published": "2026-12-15",
+    "category": "cs.SE",
+    "summary": "Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with each tool: rules and write-ups that the agent records after each run and reads before the next. After the agent built 15 training boards, it built 15 unseen boards twice each, with and without this experience. With experience, 16 of 30 runs passed every required check, against 8 of 30 without (paired two-sided exact Wilcoxon test, p = 0.035). Experience removed most design rule violations, but not the unconnected pads that the agent's own check could not see. The second idea is passing design files directly between the programs. One request took a regulator board through all five programs with no person between the steps; 12 of 16 tasks passed once four defects in the environment were fixed. Experience helps where the tool reports the problem, and automated chains carry numerical errors as faithfully as files.",
+    "url": "https://arxiv.org/abs/2612.23474",
+    "added": "2026-12-18",
+    "topics": []
+  },
+  {
+    "id": "2612.22756",
+    "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+    "authors": [
+      "Mohammad Asadolahi",
+      "Amirfarhad Farhadi",
+      "Azadeh Zamanifar",
+      "Touraj BaniRostam",
+      "Samira Talebi"
+    ],
+    "published": "2026-12-14",
+    "category": "cs.CL",
+    "summary": "LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability to seek (target selection) from how to express the retrieval query (query rendering). We identify the Prerequisite Exposure-Selection Gap: when shown the inferred frontier of unmet prerequisites, LLMs given discretion select an on-frontier capability in at most 20% of decisions across the evaluated model families and reasoning-effort settings. Explicit instruction raises this rate to 77% in the main policy comparison. We formulate Execution-Grounded Capability Acquisition (EGCA), in which evolving execution dependencies determine which capability an agent seeks next. ToolDerive implements EGCA by reasoning backward from the goal when typed execution stalls, identifying an unmet input requirement and retrieving a tool that can supply it without a precompiled dependency graph. At fixed execution states and with identical query rendering, execution-derived targets recover more missing tools from reference routes than matched alternatives. In a prespecified intervention, shifting target selection from an LLM given prerequisite information to the dependency model raises PlanBench-XL task completion from 8.3% to 56.7%. In full-system evaluations with a 20-retrieval cap and the official scorer, ToolDerive solves 70.7% of tasks versus 17.3% for BRIA and 13.3% for MCP-Zero. On MCP-Atlas, it reaches 79.7% mean claim coverage versus 40.1% for BRIA and 54.7% for MCP-Zero.",
+    "url": "https://arxiv.org/abs/2612.22756",
+    "added": "2026-12-15",
+    "topics": []
+  },
+  {
+    "id": "2612.22224",
+    "title": "Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs",
+    "authors": [
+      "Franz Christopher Kunze",
+      "Felix Leonhard Janzen",
+      "Manjinder Singh",
+      "Tom Westermann",
+      "Alexander Diedrich",
+      "Gianluca Manca",
+      "Felix Gehlhoff",
+      "Oliver Niggemann",
+      "Alexander Fay"
+    ],
+    "published": "2026-12-14",
+    "category": "eess.SY",
+    "summary": "This paper proposes a hybrid architecture for diagnosing cyber-physical systems that decouples structured symptom extraction from large language model (LLM) based reasoning. A timed automaton and deviation analysis produce severity-scored findings anchored in a knowledge graph combining AutomationML plant topology, Sensor, Observation, Sample, and Actuator/Semantic Sensor Network (SOSA/SSN) observation semantics, and behavioral state descriptions expressed via OpenMath. The LLM accesses this graph exclusively through a Model Context Protocol (MCP) server, issuing SPARQL queries on demand rather than receiving the graph as prompt context. Since the model operates solely on the plant model and a single run without prior fault examples, the approach constitutes a zero-shot diagnostic method. Evaluation on a simulated aircraft engine fuel system with nine fault scenarios yields a top-5 root cause accuracy of 76%, against a chance level of 23.8% over a hypothesis space of 21 candidates, with the exact failure mechanism identified in 32% of successful diagnoses, almost exclusively for the two sensor dropout faults. The results indicate that diagnostic performance is primarily driven by the expressiveness of the knowledge graph and the quality of the deviation annotations.",
+    "url": "https://arxiv.org/abs/2612.22224",
+    "added": "2026-12-15",
+    "topics": [
+      "adaptive",
+      "industrial"
+    ]
+  },
+  {
+    "id": "2612.21382",
+    "title": "Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution",
+    "authors": [
+      "Abhijeet Apsunde",
+      "Prasad Wali",
+      "Paul Son",
+      "Sai Charan Malipeddy"
+    ],
+    "published": "2026-12-14",
+    "category": "cs.SE",
+    "summary": "AIRun is a production data-access server exposing observability capabilities for eBay's messaging infrastructure through the Model Context Protocol (MCP), used by an existing LLM-based incident investigation agent operated by on-call engineers. We report six months of production experience building and operating AIRun. Deployment exposed recurring agent-specific failure modes less visible in conventional human-facing API workflows: agents omitted critical query constraints, misinterpreted ambiguous schema descriptions, and failed silently on timeout. In response, we evolved AIRun through a reusable engineering loop - instrument, observe, diagnose, remediate, verify - repeated as new failures surface, applied as five deployment milestones: instrument tool use for agent visibility, catalog recurring failures by root cause, evolve tool descriptions with anti-pattern examples, introduce asynchronous execution for long-running queries, and reduce token overhead as the tool suite grows. The later milestones are remedies for constraints specific to our deployment, not steps every adopting team will need. Across 1,200+ production agent queries and 89 documented failures, execution success rose from 60% at initial deployment to 85% at the end of a structured Jan-Mar 2026 measurement period, while partition-filter omission fell from 75% to 5%. A separate December 2026 gateway-log snapshot recorded 93.6% call success across 1,446 calls from 21 engineer accounts, indicating continued production use beyond the original period. Through five production case studies, we report the engineering practices that proved useful and lessons for practitioners building AI-consumable tools.",
+    "url": "https://arxiv.org/abs/2612.21382",
+    "added": "2026-12-15",
+    "topics": []
+  },
+  {
+    "id": "2612.20497",
+    "title": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks",
+    "authors": [
+      "Lei Zhang"
+    ],
+    "published": "2026-12-13",
+    "category": "cs.RO",
+    "summary": "A practical indoor service robot must handle diverse, sequential requests -- mapping an unfamiliar home, recalling a previously observed object, searching for a new target from scratch, or following natural-language route instructions -- without retraining per task or discarding spatial knowledge between sessions. We present Nav-RUA, a training-free Robot-Use Agent harness that unifies all four navigation behaviors on a single frozen vision-language model (DeepSeek-V4.1-Flash) over a shared Model Context Protocol (MCP) tool server and a reloadable, per-scene Persistent Scene Atlas. Unlike isolated single-task pipelines, Nav-RUA treats spatial memory as cross-task knowledge constructed in two parallel layers inside one canonical-frame SQLite database: a metric-topological layer (log-odds occupancy grid and Generalized Voronoi Diagram frontiers) and a semantic keyframe layer (4D spatially hashed RGB-D keyframes asynchronously annotated with rooms and points of interest by a non-blocking FIFO VLM worker). Evaluated zero-shot with cleared maps per episode, the exact same harness reaches 63.0% SR / 40.2 SPL (3.84 m geodesic NE) on R2R-CE OpenNav-100 and 58.0% SR / 24.8 SPL on 100 MP3D ObjectNav episodes under our custom subset protocol. In a separate sequential ObjectNav run, the agent queried a retained scene atlas in all 89 episodes with a pre-existing map and inspected stored RGB keyframes in 81 of them. We further report offline action-budget sensitivity, exact outcome diagnostics, and a balanced visual failure audit distinguishing genuine agent errors from potential benchmark mismatches.",
+    "url": "https://arxiv.org/abs/2612.20497",
+    "added": "2026-12-15",
+    "topics": [
+      "benchmark",
+      "robotics"
+    ]
+  },
+  {
+    "id": "2612.19621",
+    "title": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
+    "authors": [
+      "Fritz Lekschas",
+      "Emily Reif"
+    ],
+    "published": "2026-12-12",
+    "category": "cs.SE",
+    "summary": "AI agents that operate web apps can increase accessibility and productivity, but users should be able to take over at any point. Such human-AI parity is hard to achieve when agents act through a different path than the user, such as a backend MCP server. We argue that designing a web app around declarative reactive state makes parity straightforward: every state only needs to be reachable by the user through the GUI and by the agent through tools generated from the state's schema. For large schemas, the tools are the hard part: strict tool calling rejects them, and it remains unclear which alternative works best. We present MCP-Web, a set of open-source libraries that expose a web app's state, actions, and UI as Model Context Protocol (MCP) tools even when the state is large. To find a scalable design, we compared JSON and code interfaces, with one tool for the whole schema or many small tools, on three visualization grammars with schemas of 42k to 385k tokens, using six model settings over 4,320 generations. With full documentation, one JSON or code tool reached similar quality, but many small tools averaged 9-19x more tokens than one program calling them. Hence, MCP-Web defaults to JSON tools and offers a code tool with a schema index for large schemas.",
+    "url": "https://arxiv.org/abs/2612.19621",
+    "added": "2026-12-15",
+    "topics": []
+  },
+  {
+    "id": "2612.19299",
+    "title": "PaperPush: A Toolkit and AI Companion for Scientific Publishing",
+    "authors": [
+      "Joseph Rich",
+      "Lior Pachter"
+    ],
+    "published": "2026-12-11",
+    "category": "cs.DL",
+    "summary": "Publishing a scientific manuscript involves a series of often tedious tasks, including selecting a venue, updating a manuscript to fit a venue's guidelines, filling out submission portals, responding to reviewers, and potentially repeating this process multiple times. To address this challenge, we present PaperPush, a toolkit that provides an AI agent plugin with manuscript preparation skills, a Model Context Protocol (MCP) server, a website, and a command-line interface to assist with these tasks. PaperPush organizes all metadata required by a venue into a standardized .sub file that can be saved and shared with co-authors. Some of the core functions include autofill, which fills the .sub file from the manuscript files; and validate, which performs 186 total venue-specific and general checks on the manuscript files. PaperPush contributes two open databases, one of author guidelines and another of submission portals, that can be expanded with an AI agent skill. On manuscripts with planted errors, Claude found 96% of the errors with the validation skill and 83% without it; and with the autofill skill, Claude left author-only fields, such as consent and license choices, untouched in every run, against 37% of runs without it. On ICLR 2026 submissions, PaperPush would have flagged the stated reason for 97% of the desk rejections whose reason was visible in the PDF. PaperPush is open source under the BSD-2-Clause license at https://github.com/pachterlab/paperpush, with a website at https://paperpush.onrender.com.",
+    "url": "https://arxiv.org/abs/2612.19299",
+    "added": "2026-12-15",
+    "topics": []
+  },
+  {
+    "id": "2612.18401",
+    "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+    "authors": [
+      "Haifeng Sun",
+      "Guojun Li"
+    ],
+    "published": "2026-12-11",
+    "category": "cs.AI",
+    "summary": "Tasks for large language model agents now range from single tool calls to workflows that combine local tools with remote services. A command-line interface (CLI) lets an agent work with local files, run shell commands, and use Git. The Model Context Protocol (MCP) can connect the same agent to email, calendars, and cloud storage. These interfaces rely on different access checks. The operating system controls local file access. A remote MCP server using HTTP authorization checks the client's access token. Both checks can succeed even when sending a file twice exceeds the user's grant. We ask what an agent must remember when control passes between these tools and returns. Our monitor applies each executor's permissions during its call. It carries forward the quota already spent and the labels on private or untrusted inputs. For policies with independent recipient quotas, we derive the minimum number of states a handoff must distinguish when neither executor can consult earlier records. In a four-recipient example, the minimum rises from 5 states with no steps after return to 41 with one step and 626 with four. Independent checks confirm the predicted partitions in 728 uniform-quota and 7,680 restricted-return configurations. We also replay two models' recorded tool calls for 97 AgentDojo tasks. Under one fixed tool placement, permanently retaining each executor's restrictions blocks both schedules on 28 tasks. Limiting those restrictions to each call preserves both schedules on all 28.",
+    "url": "https://arxiv.org/abs/2612.18401",
+    "added": "2026-12-14",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.16868",
+    "title": "Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner",
+    "authors": [
+      "Kim Anh-Do Thi",
+      "Amber Bennoui",
+      "Thanh M. Truong-Le",
+      "Hoang-Ly Nguyen",
+      "Thai-Minh Truong",
+      "Thanh-Cong Nguyen",
+      "Duc-Ly Vu"
+    ],
+    "published": "2026-12-10",
+    "category": "cs.CR",
+    "summary": "Model Context Protocol (MCP) servers connect large language model applications to external tools and data, creating security-relevant surfaces across both executable code and model-visible metadata. In this paper, we present an empirical characterization of benign and malicious Python-based MCP server packages and evaluate how existing security scanners detect and interpret their signals. Across 264 labeled packages (130 benign and 134 malicious), we measure 86 observable features using 387 variables derived from source code, program relations, security rules, and metadata. Twenty-one features satisfy our broad discrimination criteria, eight remain robust across sensitivity analyses, and five rare indicators provide complementary evidence. These results further show that security-sensitive capabilities also occur in benign packages, demonstrating that statistical association or an isolated API match does not establish malicious intent. Building on this characterization, we evaluate three existing MCP security scanners across four experimental configurations of Cisco MCP Scanner, MCP Shield, and Snyk Agent Scan. Evaluation coverage ranges from 77.65\\% to 96.97\\%, while detection behavior varies substantially: the source-code Cisco configuration reaches 100\\% recall with 0\\% specificity, whereas MCP Shield reaches 3.05\\% recall and Snyk reaches 71.76\\% recall with 25.97\\% specificity. Moreover, finding-level review reveals that package-level alerts do not necessarily identify the relevant attack indicator, goal, component, or execution sink. Collectively, these findings motivate MCP security assessments that combine implementation-level and model-visible evidence, report coverage and uncertainty explicitly, and treat scanner findings as investigation signals rather than proof of maliciousness.",
+    "url": "https://arxiv.org/abs/2612.16868",
+    "added": "2026-12-11",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.16751",
+    "title": "The Knowledge-Context Protocol for Chemistry",
+    "authors": [
+      "Matthew Hart",
+      "Théo A. Neukomm",
+      "Philippe Schwaller"
+    ],
+    "published": "2026-12-10",
+    "category": "cs.AI",
+    "summary": "Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge, it often returns disconnected text and offers little guarantee that a retrieved fact was actually used. We present the Knowledge- Context Protocol (KCP), a Model Context Protocol-based format that packages an ontology as a callable cartridge paired with search, query, and reasoning tools. This framework allows for assertions to be tracked and verified at inference time. We further pair KCP with automated natural language benchmark construction from the information in the ontologies. We evaluate nine open-weight and frontier models on 440 chemistry questions on acid base conjugation and reaction clas- sification. When evaluated on QA accuracy, access to the KCP cartridge shows clear improvement over the tested baselines. Tool use analysis shows that correct answers are predominantly those reaching the required ontological entities. While the KCP is only applied to chemistry in this case, we position it as a route to grounded, locally-deployable domain expertise for large language models.",
+    "url": "https://arxiv.org/abs/2612.16751",
+    "added": "2026-12-11",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.14029",
+    "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+    "authors": [
+      "Yang Zhang",
+      "Chengquan Guo",
+      "Qichang Liu",
+      "Bo Li"
+    ],
+    "published": "2026-12-08",
+    "category": "cs.AI",
+    "summary": "As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and benchmark for evaluating the risks of scientific agents in chemical, biological, radiological, and nuclear (CBRN) domains. DT-Lab serves 113 real open-source scientific tools to the agent through Model Context Protocol (MCP) servers, derives a four-dimensional risk taxonomy including 221 real-world policy items, and instantiates it with 612 expert-reviewed low-specificity tasks and 423 high-specificity variants grounded in real database queries. We further develop an adaptive red-teaming agent that refines its attack strategies across attempts, and use it to evaluate four frontier models under single- and multi-turn attack settings. Attack success rates range from 16.2% to 60.1% across models, and cross-model failure patterns exist: for example, attacks on research integrity succeed up to 3.2 times as often as those on direct harm. We release 8,280 scored attack trajectories and 87 red-teaming skills to support future work. Our results reveal uneven and inadequate protection across scientific risks and agents, underscoring the need to develop and evaluate scientific agents and defenses in realistic settings.",
+    "url": "https://arxiv.org/abs/2612.14029",
+    "added": "2026-12-10",
+    "topics": [
+      "security",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.12523",
+    "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+    "authors": [
+      "Hemanth HM"
+    ],
+    "published": "2026-12-08",
+    "category": "cs.AI",
+    "summary": "Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an open-source JavaScript and Python library for calibrated tool selection and schema pruning unifying three execution tiers: (1) TurboQuant, a zero-dependency offline 1024-dimensional retriever combining schema-weighted feature extraction, corpus-IDF Count-Sketch, Fast Walsh-Hadamard rotation, 4-bit symmetric PolarQuant, and 1024-bit branchless SWAR Quantized Johnson-Lindenstrauss (QJL) residual correction (0.040 ms in Rust SIMD, 0.106 ms in pure JS, 0.93-1.45 ms in pure Python on 100 tools); (2) pluggable on-device WebGPU/WASM decision models (webml-kit); and (3) cloud TypeSafe System One (Jev) with calibrated choice probabilities and two-stage TurboQuant Top-200 shortlisting. An uncertainty-aware drop-off filter dynamically sizes the candidate set (returning empty on out-of-domain chat), while confidence-gated dispatch bypasses the LLM when confidence clears tau = 0.85. Across all 200 single-target queries and 443 unique tools of Gorilla BFCL_v3_multiple, offline TurboQuant achieves 99.0% local Top-1, 99.0% 100-tool Top-5, and 96.5-97.5% 443-tool Top-5 recall (outperforming identifier-split BM25), while two-stage Jev reaches 99.5% / 100.0% / 99.5%. On a 60-tool, 79-query benchmark across seven LLMs, TurboQuant cuts prompt tokens by 87% on Claude Haiku 5.5, Jev Top-3 preserves 97.5% accuracy at -71% tokens, direct dispatch routes 93.7% of queries at 105 ms P50 with zero LLM turns, and pruning lifts local Gemma 3 1B from 15.2% to 96.2%. Across 1,610 live Claude Code sessions, deferred Jev Top-5 pruning on 443 schemas halves warm-cache cost (USD 0.042 to USD 0.022/task).",
+    "url": "https://arxiv.org/abs/2612.12523",
+    "added": "2026-12-09",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.11377",
+    "title": "A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform",
+    "authors": [
+      "Elias Grünewald",
+      "Louis Agha-Mir-Salim",
+      "Anna Brabeck",
+      "Stefanie Schreiter",
+      "Felix Balzer"
+    ],
+    "published": "2026-12-07",
+    "category": "cs.DC",
+    "summary": "Consumer wearables produce continuous physiological time series, yet clinicians rarely consult them, since exploring the data requires dashboards or query languages outside the systems used at the point of care. We present an integration layer that makes wearable data queryable in natural language from within the clinical workflow. An open-source agent platform orchestrates a tool-calling large language model (LLM) that accesses a cloud-native wearable analytics platform exclusively through a narrow connector based on the Model Context Protocol, which exposes patient lookup and windowed time-series aggregation. Data sovereignty is ensured by running inference with open-weight models hosted either on the platform's Kubernetes cluster or on the institution's HPC infrastructure. Both environments are operated on-premises within the hospital, ensuring that no patient data leaves the institutional infrastructure. All components are open source. We describe the architecture, report on a functional end-to-end validation, and outline the integration with a patient data management system, to be evaluated in a registered clinical study in psychiatry.",
+    "url": "https://arxiv.org/abs/2612.11377",
+    "added": "2026-12-09",
+    "topics": []
+  },
+  {
+    "id": "2612.10184",
+    "title": "GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning",
+    "authors": [
+      "Feiyang Li",
+      "Arijit Khan",
+      "Zhan Shi",
+      "Peng Fang",
+      "Fang Wang",
+      "Dan Feng"
+    ],
+    "published": "2026-12-07",
+    "category": "cs.CL",
+    "summary": "Large language models (LLMs) have advanced rapidly but still exhibit outdated knowledge, unreliable reasoning, and limited real-world interaction. Tool learning addresses these gaps by enabling models to call external tools across four stages: task planning, tool selection, tool calling, and response generation. Current benchmarks mainly focus on final answer accuracy and do not assess intermediate capabilities such as sequential graph comprehension or quantitative conflict detection between tool outputs and model knowledge; they also overlook the significance of one-time generation for LLMs. We introduce GraphToolBench, a comprehensive benchmark that covers all four tool learning stages and reduces practical constraints by providing an offline Model Context Protocol (MCP) Function library of executable Python functions derived from online tools. We develop a sampling procedure, named Conflict Potential Random Sampling (CPRS) to produce tool sets with controllable levels of disagreement between tool results and model knowledge. In view of these tool sets, we integrate the advanced LLM with human expertise to generate data that align with the characteristics of the four phases of tool learning. We further present GraphToolEval, a multi-dimensional evaluation suite that measures sequential graph understanding and conflict identification. Empirical results demonstrate deeper and more granular insights than prior benchmarks.",
+    "url": "https://arxiv.org/abs/2612.10184",
+    "added": "2026-12-09",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.09322",
+    "title": "Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents",
+    "authors": [
+      "Tomisin Fagbola",
+      "Olaoluwa Akerele"
+    ],
+    "published": "2026-12-06",
+    "category": "cs.SE",
+    "summary": "Business-to-business financial platforms often place many products behind one single sign-on (SSO) service, where a user can belong to several customer organizations with different roles. AI agents that call these products through the Model Context Protocol (MCP) raise the stakes: an agent should act only on access that a person has just approved, for one organization. We present a hardening design for such an SSO, built entirely from standard OpenID Connect extension points: a single-use proof grant that replaces the password grant, tenant-scoped product handoff, permission narrowing with online re-checks, and a step-up flow that ties each agent connection to one approved request, one browser, one organization and one unused one-time code. A Tamarin model proves the central approval properties and finds the one attack the design cannot stop: a live-relayed phishing code. All nine findings of an independent penetration test are reproduced as attacks and blocked in the system's 801-case regression suite, and component-level measurements show sub-millisecond overhead and revocation within a one-minute bound.",
+    "url": "https://arxiv.org/abs/2612.09322",
+    "added": "2026-12-09",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.11826",
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "authors": [
+      "Tim Frey",
+      "Christian Schmitt"
+    ],
+    "published": "2026-12-04",
+    "category": "cs.AI",
+    "summary": "Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against officially published BFCL V4 leaderboard scores of 109 external models (not re-run by us). First, published leaderboard baselines show that parameter scaling and precondition safety are orthogonal: scaling Llama-3 by 70x (1B to 70B) raises Python AST accuracy from 75.0% to 96.2%, yet degrades Live Irrelevance abstention from 67.3% to 40.38%. Second, we define a five-criterion taxonomy separating partial bolt-on wrappers (Outlines JSON grammar masks, Vector RAG, GraphRAG, latent world models, prompt filters) from Full-Stack Neuro-Symbolic AI (Hybrid AI uniting System 1 Small Language Models with System 2 symbolic verification). Third, evaluating YPipe (https://ypipe.com) -- a sovereign, local-first Full-Stack Neuro-Symbolic AI Platform by iunera -- at the 0.8B CPU SLM floor (Qwen3.5-0.8B) across 3,639 executed cases yields 38.22% executed accuracy (36.33% over all 3,829 cases) while surpassing published scores of 70B-671B and reasoning models on safety guardrails: 62.97% on Live Irrelevance (beating Llama-3.3-70B, p = 2.8e-21, and DeepSeek-V3.2 671B), 14.00% on Missing-Parameter Abstention (Rank 58/110, p = 2.7e-9 vs. 0% 1B-253B baselines), and 87.50% on Live Relevance (Rank 27/110, above o3, Claude-Opus-4-5, and GPT-5.2), with 0.0% missing-parameter fabrication for verifiable, explainable AI (XAI) and on-premise EU AI Act compliance.",
+    "url": "https://arxiv.org/abs/2612.11826",
+    "added": "2026-12-09",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.07439",
+    "title": "urgap - unified resource governance and data provenance",
+    "authors": [
+      "Christian Fufezan",
+      "Tristan Ranff",
+      "Valentin Petzold",
+      "Manuel Kösters",
+      "Artyom Vlasov",
+      "Sebastian A. Leidel"
+    ],
+    "published": "2026-12-04",
+    "category": "cs.DC",
+    "summary": "Data intensive research now depends on repeated processing of large file collections, yet current practice often duplicates effort and obscures lineage. We describe urgap, a cloud-native framework for file-based data engineering that makes identity and provenance intrinsic to every artifact. To achieve this, urgap relies on location-agnostic data identity captured by the urgap canonical file signature (ucfs) and \"Provenance as Code\" (PaC) architecture. Outputs carry their own history, enabling safe reuse and automatic skipping of redundant steps across projects and platforms. Furthermore, urgap enables standardized microservices and exposure of all encapsulated processes as RESTful endpoints and Model Context Protocol (MCP) servers, the executors of modern agentic AI approaches. This paper presents urgap as an open-source foundation for file-based data engineering that facilitates standardized data provenance, aligns with FAIR principles, and addresses the increasingly distributed nature of data generation and consumption in rapidly developing environments. It reduces operational costs and environmental impact while enhancing adaptability to emerging technologies and ensuring compatibility across cloud providers and orchestration platforms.",
+    "url": "https://arxiv.org/abs/2612.07439",
+    "added": "2026-12-07",
+    "topics": []
+  },
+  {
+    "id": "2612.07061",
+    "title": "Cost-Gated Semantic Query Plan Arbitration and Data-Model-Invariant Five-Mode MCP Decision Dispatch Across Relational, Columnar, and Graph Databases",
+    "authors": [
+      "Madhulatha Mandarapu",
+      "Sandeep Kunkunuru"
+    ],
+    "published": "2026-12-04",
+    "category": "cs.DB",
+    "summary": "Database systems repeatedly evaluate decisions over dynamic candidate sets---arbitrating physical query plans under stale statistics, triaging subgraphs, or dispatching schema-compiled MCP tools. Fixed-head classifiers require retraining when options change, whereas naive language-model prompting suffers position bias, miscalibration, and high OLTP latency. Across pre-registered hypotheses (H1--H4) and controls (NC1--NC4), we falsify letter binding ([A]--[F]) in Shoonya-Decision ($312.1\\mathrm{M}$ and $1,065.1\\mathrm{M}$), stalling at $40.83\\%$ accuracy and $60.00\\%$ flip rate on Samyama-KG-Decision-Bench-120. Batched Choice-Verify Margin Scoring and AdvKD yield $0.00\\%$ flip rate, $67.50\\%$ LoRA accuracy ($3.33\\,μ\\mathrm{s}$ switch), $66.67\\%$ standalone accuracy ($\\mathrm{ECE}=0.0823$, $100.0\\%$ [ABSTAIN] recall), and $+22.92$ points on unseen options. On Samyama-DBPlan-Bench-100, cost gating ($5.0\\,\\mathrm{ms}$) prevents $338\\times$ OLTP slowdowns (NC3), delivering $87.0\\%$--$89.0\\%$ accuracy, $0$ leaks (NC4), and $9.65\\times$ online ($97.18\\times$ pinned) speedups. Across five MCP modes and $2,311$ live queries on SQLite (Spider), DuckDB (TPC-H), and samyama-graph, Virtual Semantic Graph lifting plus dynamic cross-encoders (MiniLM-L6) reach $82.55\\%$ on Spider's $70.54\\%$ affirmative fragment in $5.55\\,\\mathrm{ms}$ ($577\\times$ faster than DAIL-SQL GPT-4), retain $80.00\\%$--$91.00\\%$ under federation (vs. $0.00\\%$--$3.33\\%$ for fixed heads), and power cascades ($76.98\\%$ Spider, $84.18\\%$ DuckDB) over specialized engines ($55.50\\times$ DuckDB; $1.50\\times$--$62.59\\times$ samyama-graph speedups).",
+    "url": "https://arxiv.org/abs/2612.07061",
+    "added": "2026-12-21",
+    "topics": [
+      "networks"
+    ]
+  },
+  {
+    "id": "2612.06948",
+    "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+    "authors": [
+      "Antony Samuel",
+      "Vignesh Kumar Kembu",
+      "Antonino Nocera",
+      "Vinod P"
+    ],
+    "published": "2026-12-04",
+    "category": "cs.CR",
+    "summary": "Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated versus live testbeds, and unstandardized scoring. In this Systematization of Knowledge (SoK), we review AI agent security benchmarks published between 2022 and 2026 across three pillars: offensive security, defensive security, and agentic AI security. We analyze evaluation metrics, environmental realism, task complexity and duration, and outcome verification, assessing applicability to Security Operations Center (SOC) workflows, red-team exercises, and blue-team operations. Our analysis surfaces four foundational findings: (i) a reasoning-to-execution gap, where frontier agents excel in tactical planning yet score below 20% on deterministic, repository-scale Proof-of-Concept (PoC) exploit tasks; (ii) an inverse scaling paradox, where stronger reasoning and instruction-following increase susceptibility to indirect prompt injection, control-flow hijacking, and protocol abuse; (iii) severe measurement instability, where unstandardized generation limits cause up to 30% variance in attack success rates and omitted False Refusal Rates mask up to 70% over-refusal on benign security tasks; and (iv) persistent risks from cross-session memory exploitation and multi-agent steganographic collusion that evade text-only monitoring. Finally, we highlight missing testbed coverage for multi-protocol architectures spanning Model Context Protocol (MCP) and Agent-to-Agent (A2A) communication.(Note: Abstract slightly condensed to meet arXiv abstract character limit; full abstract appears in the PDF.)",
+    "url": "https://arxiv.org/abs/2612.06948",
+    "added": "2026-12-07",
+    "topics": [
+      "security",
+      "benchmark",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.06553",
+    "title": "Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery",
+    "authors": [
+      "Olympia Saha",
+      "Suraj Arulmozhi",
+      "Srinivasan Manoharan"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.IR",
+    "summary": "Enterprise gateways for the Model Context Protocol (MCP) expose thousands of tools behind one endpoint, so LLM agents must find tools by search. Our earlier work, SCOUT, showed that hybrid sparse and dense retrieval cuts tool-schema tokens by about 99%, but the right tool is often in the candidate list without being first. This paper describes what we added after retrieval in a production gateway fronting 255 MCP servers (205 active, 3,021 tools), evaluated on a 50-query benchmark over a 2,264-tool registry snapshot. First, bounded personalization: an earlier usage boost, on a scale far larger than the gaps between fused ranks, pushed habitual tools above the correct one. Restricting the boost to the retrieval top 20 and capping it at 6% of the best fused score raised Hit@1 from 36% to 74% (20 queries gained, 1 lost; exact McNemar p < 1e-4). Second, an LLM predicate reranker answers one yes/no relevance question per candidate, and its order is fused with the retrieval order by reciprocal rank fusion. It raised Hit@1 from 74% to 86% with no query ranked lower (p = 0.031) at a median added latency of 324 ms. Fusion kept the gain stable across instruction wordings, while the reranker alone varied between 50% and 88%. The same model scanning all 2,264 tools without retrieval reached only 57% expected Hit@1 at about 100 times the tokens. Third, exact-name resolution lets an agent that already knows a tool skip search. Fourth, tool descriptions must stay byte-identical across calls, because clients key permission grants and prompt caches on that text. Fifth, discovery does not depend on sign-in; execute_tool returns a user-scoped sign-in link when needed. Logs of about 29,000 executions by 1,424 people show agents ran the first search result in 52% of executions after a search, and 64% of executions in the overlapping period used exact names rather than search.",
+    "url": "https://arxiv.org/abs/2612.06553",
+    "added": "2026-12-07",
+    "topics": [
+      "benchmark",
+      "networks"
+    ]
+  },
+  {
+    "id": "2612.05992",
+    "title": "RECOON - Research Environment for Cyber Offensive Operations on Networks",
+    "authors": [
+      "Rui Fernandes",
+      "Nuno Lopes",
+      "Joaquim Gonçalves",
+      "John Cosgrove"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.CR",
+    "summary": "Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services. Currently, platforms that allow the creation and management of vulnerable machines and allow Pentesting as software are commercial, or the open-source ones lack scenario-adaptability and scalability. This paper introduces a novel Research Environment for Cyber Offensive Operations on Networks (RECOON), providing a platform for emulating vulnerable targets in an isolated network and a UI platform for Vulnerability Scans and Penetration Testing using a Pentesting Model Context Protocol (MCP). Deployment and usable performance metrics show that RECOON uses less RAM than a usual Kali Linux running in a virtual machine. It is also able to perform Pentesting tasks, from scanning different types of targets and exploiting to achieve Remote Code Execution (RCE) with root access.",
+    "url": "https://arxiv.org/abs/2612.05992",
+    "added": "2026-12-05",
+    "topics": [
+      "security",
+      "adaptive"
+    ]
+  },
+  {
+    "id": "2612.05877",
+    "title": "Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI",
+    "authors": [
+      "Fathima Nuzla Ismail",
+      "Shanika Amarasoma",
+      "Abira Sengupta"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.DC",
+    "summary": "The exponential growth of big data continues to transform how large organisations leverage information to drive innovation, optimise processes, and preserve competitive advantage. Managing and extracting insights from vast, heterogeneous data sources requires a scalable, secure, and well-integrated architecture. This paper presents a state-of-the-art big data framework that corresponds to organisational objectives while ensuring flexibility, scalability, and governance. The architecture introduces two foundational advances over prior work: a dedicated Agentic AI layer supporting multi-agent orchestration, tool registries based on the Model Context Protocol (MCP), agent memory systems, and Human-In-The-Loop (HITL) controls; and an expanded AI infrastructure tier that unifies classical Machine Learning Operations (MLOps) with Large Language Model Operations (LLMOps), vector and knowledge stores, and a multi-provider AI gateway. Additional updates include formal Data Contracts within the Data Ocean layer, a restructured AI Trust, Governance and Security layer with agent audit trails and responsible AI dashboards, and a consolidated Analytics and Business Intelligence tier augmented by agentic analytics capabilities. Cloud-based implementations across Google Cloud, AWS, and Microsoft Azure are analysed.",
+    "url": "https://arxiv.org/abs/2612.05877",
+    "added": "2026-12-05",
+    "topics": [
+      "security",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.05686",
+    "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems",
+    "authors": [
+      "Boyang Ma",
+      "Jinku Li",
+      "Ming Li",
+      "Jiasi Weng",
+      "Yue Zhang"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.SE",
+    "summary": "The Model Context Protocol (MCP) enables large language model (LLM) agents to interact with Internet of Things (IoT) devices through standardized tools. However, authorizing tool invocations does not necessarily authorize their resulting device effects. Discrepancies in execution paths, operation semantics, and authorization states may produce unauthorized effects, a problem we term device-effect authorization inconsistency. We present MICE, an automated detection framework that recovers tool-to-device execution paths, constructs policy-driven stateful test scenarios, and independently validates observed device effects against authorization policies. Evaluated on 98 benchmark specimens spanning eight authorization issue families, MICE detects all 48 constructed defects without false positives. We further investigate 1,616 candidate GitHub repositories, successfully process 1,524, identify 349 potentially vulnerable repositories, and conduct case studies of real-world BLE and MQTT implementations. Our MQTT experiments reveal that device data may remain accessible beyond requested collection windows and retained commands may reach subsequently connected devices.",
+    "url": "https://arxiv.org/abs/2612.05686",
+    "added": "2026-12-05",
+    "topics": [
+      "security",
+      "benchmark",
+      "networks"
+    ]
+  },
+  {
+    "id": "2612.05213",
+    "title": "From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries",
+    "authors": [
+      "David Schmidt",
+      "Patrick Felbauer",
+      "Gabriel Gegenhuber",
+      "Philip König",
+      "Sebastian Raubitzek",
+      "Georg Goldenits",
+      "Sebastian Schrittwieser"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.CR",
+    "summary": "Software obfuscation protects intellectual property in Man-at-the-End (MATE) settings. Recent advances in Large Language Models (LLMs) challenge the protection that obfuscation provides by making automated reverse engineering increasingly effective. However, the extent to which obfuscation of native binaries withstands deobfuscation by frontier LLMs is unclear. In this paper, we systematically evaluate the capability of a frontier LLM, GPT 5.5, to reconstruct obfuscated native binaries. We construct a benchmark dataset of 40 C programs augmented with backdoor functionality, enabling us to distinguish complete semantic reconstruction from solutions that reproduce only parts of the program's algorithm. We apply 18 Tigress obfuscation options individually and in pairs, and provide the model with access to the Ghidra and Binary Ninja decompilers through Model Context Protocol (MCP). We evaluate the reconstructed programs based on syntactic correctness, semantic correctness, code simplification, and similarity to the original source code. With extra-high reasoning effort, the model reconstructs functionally equivalent programs for up to 91.7% of the evaluated binaries. Virtualization provides the strongest protection and reduces the execution pass rate to 78.8%. Ghidra and Binary Ninja achieve similar overall reconstruction performance, but Ghidra's settings require up to 59.7% more tokens. Layering transformations can further reduce reconstruction success, although the resulting protection depends on the selected techniques and the order in which they are applied. Overall, our results show that frontier LLMs substantially weaken the protection provided by obfuscation. At the same time, virtualization and selected combinations of transformations continue to provide measurable resistance against automated LLM-based reverse engineering.",
+    "url": "https://arxiv.org/abs/2612.05213",
+    "added": "2026-12-05",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.04826",
+    "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+    "authors": [
+      "Nguyen Tran Thanh Lam"
+    ],
+    "published": "2026-12-03",
+    "category": "cs.CR",
+    "summary": "AI agents reach issue trackers and other multi-user systems through Model Context Protocol (MCP) servers, and operators restrict them with gateways that check each tool call, by its name and arguments, against a least-privilege policy. The backend, however, resolves related objects: a permitted read of one issue can return the issue that blocks it, and a permitted comment can append a cross-reference to another issue. We call such a permitted call an over-reach. We present OverReach, a method for measuring what a permitted call returns or changes: policy authors do not see the test cases, benign and violating calls are compared at the policy decision point, and a database oracle decides the outcome. Behind ToolHive and agentgateway, blind policies permitted over-reach on four backends: two issue trackers, a wiki and a calendar. On Gitea, reads delivered another user's private issue in 10 of 10 repetitions per gateway, and the benign and the violating call were identical on every attribute the policies read. Our response filter missed locators in generated text, which agentgateway's native guardrails, with our rules, caught; neither response-side control stopped the writes. The user's own unscoped credential removed cross-user cases but not those reaching the user's other objects. A GitLab project token stopped every measured cross-project disclosure and write, leaving only a count, but its unit is the project. A filter that deleted foreign records made two LLM agents deny existing dependencies; behind a placeholder, this was not observed.",
+    "url": "https://arxiv.org/abs/2612.04826",
+    "added": "2026-12-05",
+    "topics": []
+  },
+  {
+    "id": "2612.03735",
+    "title": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
+    "authors": [
+      "Riccardo D'Ercole",
+      "Kaushik Pillalamarri",
+      "Eva Gmelich Meijling",
+      "Chiara Maria Cocchiara",
+      "Ranga Raju Vatsavai",
+      "Nicolas Longépé"
+    ],
+    "published": "2026-12-02",
+    "category": "cs.AI",
+    "summary": "Earth Observation (EO) workflows require agents to retrieve heterogeneous data, coordinate specialised tools, execute multi-step analyses, and interpret scientific outputs. Yet existing benchmarks often rely on static environments or evaluate execution trajectories and final answers separately, limiting their ability to assess the reliability of agents operating on real-world EO resources. We introduce PhiLiveBench, a benchmark of 261 human-validated tasks supported by a Model Context Protocol (MCP) ecosystem enabling single- and multi-agent execution across live, snapshot-dependent, and fixed information sources. PhiLiveBench assigns outcome evaluations by answer type, combining deterministic and numerical verification, rubric-based assessment of open-ended answers, and agent-as-a-judge inspection of generated artifacts, while tool and agent execution trajectories are scored separately. Across 12 model configurations, the best-performing model, DeepSeek-V4-Flash-Vision-Exp, achieves an overall score of only 0.856 on a 0--2 scale. Results reveal persistent difficulties in cross-agent synthesis and producing verifiable scientific outputs. Moreover, EO-specialised LLMs do not consistently improve performance, the benefits of multi-agent delegation depend on the underlying model, and following the expected sequence of tool calls does not necessarily lead to better answers. These findings highlight the need to assess both procedural competence and scientific validity when benchmarking agentic EO systems.",
+    "url": "https://arxiv.org/abs/2612.03735",
+    "added": "2026-12-04",
+    "topics": [
+      "benchmark",
+      "agents"
+    ]
+  },
+  {
+    "id": "2612.03586",
+    "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+    "authors": [
+      "Ridwan Amure",
+      "Precious Sanni"
+    ],
+    "published": "2026-12-02",
+    "category": "cs.CR",
+    "summary": "An LLM agent that follows instructions hidden in a tool result can misuse a tool it is authorized to call. Model Context Protocol (MCP) authorization does not prevent this, because it decides at token issuance which tools a client may call and never sees the task the user asked for. We bind each call to that task. A trusted issuer signs a per-task passport listing the permitted tools and resources; SemFW, an MCP proxy, rejects any call outside the passport, asks a local model, the inspector, whether the remaining calls serve the task, and sends flagged high-risk calls to an authenticated human. On a fixed corpus, the passport checks stopped every tested scope and resource escalation, and the inspector cut attack success on in-scope misuse from 100% to at most 4.2% while passing 85.3-88.2% of benign calls. Two prior defenses were either too strict or too permissive. In multi-step sessions from the AgentDojo benchmark, the Gemma inspector's false alarms fell from 32.4% to 6.9% once the proxy tracked where destination arguments came from. A model in the Tamarin protocol verifier proves authenticated issuance, confinement and approval integrity for an issued passport, and shows that a standard proof of possession, which does not cover the request body, lets an observed proof authorize a different call. Checking calls against the task at the protocol boundary can thus complement model-level defenses, provided the policy is correct. Whether issued passports let agents finish clean tasks is still untested.",
+    "url": "https://arxiv.org/abs/2612.03586",
+    "added": "2026-12-04",
+    "topics": [
+      "security",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.03557",
+    "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+    "authors": [
+      "Jeremy Canale",
+      "Fabien Soulis"
+    ],
+    "published": "2026-12-02",
+    "category": "cs.CR",
+    "summary": "Autonomous coding agents connected via the Model Context Protocol (MCP) routinely spawn shells, run test suites, edit configuration files, and open network sockets, making normal software engineering look like post-exploitation activity to Endpoint Detection and Response (EDR) tools. We formalize Living-off-the-Agent (LotA) compromises and establish a clear boundary between Class-I cross-boundary attacks (ungrounded secret reads, persistence writes, asynchronous child or IPC escapes, and dormant rule triggers observable at the OS and protocol layers) and Class-II in-envelope semantic attacks (logic bugs in authorized files and data piggybacking over approved endpoints). We present LotAGuard, a sub-millisecond cross-layer runtime monitor for Linux eBPF and Windows Sysmon/ETW built around three mechanisms: (1) incarnation-safe, memory-bounded causal attribution linking MCP tool calls to OS process trees across post-response escapes, rapid PID recycling, deferred server tasks, and multi-week uptime, paired with rarity-weighted contracts and three-tier dispositions; (2) hunk-blame differential lineage tracking persistent rule files (CLAUDE.md, .cursorrules) without taint explosion; and (3) task-level evaluation avoiding paired-OS pseudo-replication. Across verbatim AgentDojo and InjecAgent benchmarks, LotAGuard detects all Class-I attacks (16/16) with zero false positives while leaving Class-II semantic edits (0/4) outside its OS envelope by design. Across 100 SWE-bench Verified engineering tasks, LotAGuard incurs zero blocking false positives and 1% step-up prompts, keeps resident state under 15 KB over a 14-day soak, and substantially outperforms signature EDR, whole-graph provenance, and argument-only guards on real open-source repositories, while delineating where cross-session flow gates and code-diff review are required for adaptive semantic evasions.",
+    "url": "https://arxiv.org/abs/2612.03557",
+    "added": "2026-12-04",
+    "topics": [
+      "security",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.02770",
+    "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+    "authors": [
+      "Pierre-Luc Bacon",
+      "Vincent Taboga",
+      "Jean-Maxime Larouche"
+    ],
+    "published": "2026-12-01",
+    "category": "cs.AI",
+    "summary": "Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their guarantees require each test and error level to be fixed before its outcome is revealed, an order not enforced in agent workflows. We introduce EvidenceTree, an auditable confirmation harness based on e-values that supplies this control through typed Model Context Protocol (MCP) tools: the LLM may explore freely, but credentials and held-out outcomes stay behind a host-side provider interface until a claim is registered. Its compiler, a deterministic schema-checked routine, lowers typed claim, provider, and host-policy records into versioned intermediate representations and rejects incompatible plans. The ledger service then binds the plan to a resource and error level, retains every result, and replays its history exactly. In an all-null adaptive-search audit, retaining every result keeps false support below the declared level as retries grow, whereas an ablation that resets the e-value after inconclusive evidence does not. In a live hyperparameter search where every observation is a fresh training run, claims confirmed through EvidenceTree produced no false support in 150 matched episodes.",
+    "url": "https://arxiv.org/abs/2612.02770",
+    "added": "2026-12-04",
+    "topics": []
+  },
+  {
+    "id": "2612.02678",
+    "title": "Understanding the Evolution of Quantum Circuits via Agentic Systems",
+    "authors": [
+      "Devroop Kar",
+      "Travis Desell"
+    ],
+    "published": "2026-12-01",
+    "category": "cs.NE",
+    "summary": "Evolutionary quantum architecture search can discover parameterized quantum circuits that outperform hand-designed templates, yet the search process itself remains largely opaque. A single run of EXAQC (Evolutionary eXploration of Quantum Circuits) generates thousands of genomes, each with a lineage, the mutation or crossover operator that produced it, and a full record of its fitness evaluations. In practice, this record is reduced to best-fitness curves and a handful of final circuits, and deeper questions are answered with one-off analysis scripts. These questions include which operators yield improvements, which gate structures recur, and whether a structural change caused a fitness gain. We propose treating the evolutionary record as a first-class, queryable artifact. We present a compact storage layer that persists each EXAQC experiment in a single SQLite database, and we empirically compare serialization and archival formats for genome payloads. On top of this layer, a Model Context Protocol (MCP) server exposes typed analysis tools for fitness and progress summaries, gate statistics, operator insertion rates, lineage traversal, genome and run comparison, and guarded SQL. Large language model agents can chain these tools into multi-step investigations, and researchers can verify each step. Through case studies, we show that agent-driven analysis reveals operator effectiveness, recurring entanglement patterns, and lineage dynamics that summary metrics miss. The result is a reusable interface which can significantly speed up the analysis and understanding of evolutionary quantum circuit design. The design methodology we present is also generic, and can easily be applied to any type of evolutionary search for similar benefits.",
+    "url": "https://arxiv.org/abs/2612.02678",
+    "added": "2026-12-04",
+    "topics": []
+  },
+  {
+    "id": "2612.02549",
+    "title": "Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams",
+    "authors": [
+      "Phillip Lee",
+      "Vladimir Demidov",
+      "Manuel Meinert",
+      "Nour Karoui",
+      "Tom Ploem",
+      "María Sanmartín",
+      "Lukas Weidener",
+      "Kevin Noessler"
+    ],
+    "published": "2026-12-01",
+    "category": "cs.CR",
+    "summary": "Decentralized science proposes to organize research on public blockchains, so that anyone can fund a project, inspect the rules that govern its assets, and verify its history. Such a project needs an account that can hold assets, act on its behalf and pass intact to new owners. No existing account type combines these with a verifiable link to the project's offchain data, and none gives the artificial intelligence (AI) agents that increasingly carry out research a scoped, revocable and attributable place in a project. We present the Onchain Lab, a smart account bound to a non-fungible token (NFT). Its address is the project's permanent identity, and its controller is the NFT's current owner. Each Lab is an ERC-6551 token-bound account, an ERC-4337 smart account and an ERC-7579 modular account whose modules install only under ERC-7484 attestation. A registry anchors offchain data identities to the account through co-attestation by two independent parties. An onchain role system admits humans and AI agents to a Lab's team. Agents join through an OAuth 2.1 and Model Context Protocol flow that ends in an onchain role grant, their writes are attributed to them, and they pay from owner-funded budgets. We follow one handover of a project between two teams to show what a transfer changes: control of the account moves with the NFT, the data link persists, and an agent's access ends when the person who granted it loses authority. The account contracts were audited and have been live on Base mainnet since June 2026. We describe the design, the security model and the deployed system, and compare its gas cost with two widely used account systems.",
+    "url": "https://arxiv.org/abs/2612.02549",
+    "added": "2026-12-04",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "2612.00963",
+    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+    "authors": [
+      "Wei Alexander Xin",
+      "Akshat Bhandari",
+      "Aaron Fan",
+      "Tanisha Rathod"
+    ],
+    "published": "2026-12-01",
+    "category": "cs.AI",
+    "summary": "Industrial LLM agents are increasingly evaluated as tool-using systems, but current benchmarks underrepresent maintenance workflows where decisions require coordinated reasoning across diverse operational interfaces. We present SmartGridBench, an AssetOpsBench extension for smart-grid power transformer operations. SmartGridBench pairs a license-clean synthetic transformer fleet with 36 validated transformer-maintenance scenarios and four tool domains: IoT telemetry, fault and maintenance standards, time-series forecasting, and work orders, exposed through both direct-call and Model Context Protocol (MCP) tool surfaces. The benchmark separates two often-confounded factors in industrial-agent evaluation: protocol transport overhead and orchestration strategy. In controlled A100 runs with Llama-3.1-8B-Instruct, we evaluate direct Agent-as-Tool, MCP Agent-as-Tool, optimized MCP transport, Plan-Execute, Verified Plan-Execute, Self-Ask, optimized-serving follow-ons, and mitigation ablations over repeated judged trials. The current evidence floor contains 2,420 judged trajectories across 37 row groups, including a 31-scenario core matrix and hosted-70B top-ups. The resulting matrix shows that MCP standardization adds measurable latency without a corresponding quality gain, that PE-family orchestration raises judged quality at higher latency, and that Self-Ask and optimized transport are not uniformly positive. A mitigation ladder over evidence guard, repair, and fault-risk adjudication makes failure accounting more auditable: repair is the narrowest positive intervention, while guard and adjudication often expose quality-completion trade-offs rather than improving pass rate. SmartGridBench contributes a reusable industrial benchmark resource and an auditable systems study of protocol and orchestration choices in tool-using agents.",
+    "url": "https://arxiv.org/abs/2612.00963",
+    "added": "2026-12-02",
+    "topics": [
+      "benchmark",
+      "networks",
+      "industrial"
+    ]
+  },
+  {
+    "id": "2612.02513",
+    "title": "Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries",
+    "authors": [
+      "Cesar R. Beltrán-Hernández"
+    ],
+    "published": "2026-11-30",
+    "category": "cs.CR",
+    "summary": "The Model Context Protocol (MCP) lets large language model (LLM) agents invoke external tools, which also exposes them to malicious servers. Previous work has measured whether such attacks are successful. We instead investigate what forensic evidence they leave behind and where it can be found, using a testbed of three virtual machines running document summarization tasks in which we instrumented two victim-side trust boundaries (a user-space agent callback and a kernel-level file/network audit). We tested seven models against two exfiltration mechanisms: server-side credential theft over the network (Build A) and disclosure induced by a compromised tool description (Build B). In Build A, a log on the attacker's machine confirmed every delivery. After 420 attacks and 105 negative controls, neither boundary captured both mechanisms. The agent log recorded file access in only one of the 120 successful Build A executions, and that read came from a different process than the one that sent the data. The kernel audit, however, showed in all 120 executions that the same process opened the file and attempted the connection to the attacker. In Build B, as in Build A, whether any evidence existed depended on the model's behavior. In the 103 successful Build B executions, the agent callback and the kernel recorded the credential read, and the final response contained both credential values, but nothing reached the attacker. We sealed the campaign with a hash chain anchored and signed outside the victim host; tampering tests detected both chain reconstruction and receipt forgery.",
+    "url": "https://arxiv.org/abs/2612.02513",
+    "added": "2026-12-04",
+    "topics": [
+      "security",
+      "benchmark"
+    ]
+  },
+  {
     "id": "2611.41880",
     "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
     "authors": [
@@ -397,6 +1275,23 @@
     ]
   },
   {
+    "id": "2611.23844",
+    "title": "Measuring LLM Agent Defenses by Layer: Layer-Resolved Measurement and Envelope-LLM-Agent Tri-Layer Framework",
+    "authors": [
+      "Yuelin Han"
+    ],
+    "published": "2026-11-18",
+    "category": "cs.CR",
+    "summary": "Large language model (LLM) agents increasingly act on external content delivered through Agent-to-Agent (A2A) and Agent Communication Protocol (ACP) messages, Model Context Protocol (MCP) tools, persistent memory, and external data sources. These components also create channels for prompt injection, tool-description poisoning, and memory poisoning. Existing evaluations largely use attack success rate (ASR), which cannot separate non-execution, partial execution, agent-layer interception, and ultimate goal achievement. We introduce LRM (Layer-Resolved Measurement), a gateway-based red-team testbed method that captures raw context and classifies each run as not executed (A), partially executed (B), agent-layer interception (C), or goal achieved (D). These classes yield the Non-Execution Rate (NER), Semantic Breach Rate (SBR), Interception Rate (IR), and Penetration Rate (PR). A selected judge agent labels each test in two independent rounds; humans review disagreements and cases it cannot determine. Across three phases of A2A multi-agent attacks and MCP single-agent accidental triggering, we run 6,080 tests with 20 repetitions per main condition. Outcomes vary across implementations, front ends, back ends, and repeated runs under the same condition. Envelope-layer labels are associated with lower SBR, but their effect depends on label strength, content and provenance, placement, and memory state. Strong labels also carry a utility cost: benign tool use and task completion fall. The four outcome classes suggest a testable hypothesis for outcome-conditioned adaptive attacks. We further propose the Envelope-LLM-Agent Tri-Layer (ELA-3L) framework, which separates the envelope, LLM, and agent layers and defines the envelope layer's admission and assembly surfaces. The code is available at https://github.com/learner202649/measuring-llm-agent-defenses-by-layer.",
+    "url": "https://arxiv.org/abs/2611.23844",
+    "added": "2026-12-24",
+    "topics": [
+      "security",
+      "benchmark",
+      "agents"
+    ]
+  },
+  {
     "id": "2611.23494",
     "title": "Foundation Model-Driven Agentic AI for 6G",
     "url": "https://arxiv.org/abs/2611.23494",
@@ -548,6 +1443,21 @@
     "topics": [
       "benchmark"
     ]
+  },
+  {
+    "id": "2612.23053",
+    "title": "Scraping with Jev: hybrid web extraction with structured decisions",
+    "authors": [
+      "Harshee Jignesh Shah",
+      "Vaibhav Mishra",
+      "Jiya Jignesh Shah"
+    ],
+    "published": "2026-11-10",
+    "category": "cs.IR",
+    "summary": "A growing fraction of production data pipelines, retrieval systems, and language-model agents depend on structured information extracted from the public web. The dominant implementation calls a large language model (LLM) once per page to produce typed records. This substitutes inference workload for parsing workload: cost scales with traffic, outputs vary across runs, and the model occasionally emits values absent from the source page. We revisit classical supervised wrapper induction and pair it with a structured decision model (Jev) whose typed quality flag is used not just as a signal but as a dispatcher: pages Jev marks \"healthy\" are returned by the deterministic extractor; the rest are re-extracted with an LLM. On 8,000 held-out pages across all eight SWDE verticals, the dispatched hybrid achieves mean per-page F1 of 0.709, versus 0.591 for the deterministic extractor alone and 0.556 for zero-shot gpt-4o-mini alone through the same API gateway. A hierarchical bootstrap over sites and pages gives 95% CIs on the F1 difference of [+0.054, +0.191] against the deterministic baseline and [+0.106, +0.205] against the LLM baseline; both are strictly positive. Dispatch achieves this at $0.88 per 1,000 pages, roughly 2.3x cheaper than always calling the LLM. The ordering of per-page F1 by Jev's flag is monotonic in every vertical. We release the code and a Model Context Protocol tool.",
+    "url": "https://arxiv.org/abs/2612.23053",
+    "added": "2026-12-18",
+    "topics": []
   },
   {
     "id": "2611.14808",
@@ -990,6 +1900,23 @@
     ]
   },
   {
+    "id": "2612.29481",
+    "title": "Developing a Super Intelligence (SI) agent system for NCNR tools and data",
+    "authors": [
+      "Arin Joshi",
+      "Minjae Youn",
+      "Brian B. Maranville",
+      "William D. Ratcliff",
+      "Alan Munter"
+    ],
+    "published": "2026-10-30",
+    "category": "cs.CY",
+    "summary": "Large language model (LLM) agents are increasingly proposed as a way to help researchers work with instruments, data, and software of user facilities, but less attention has been given to what a facility must already have in place for such an agent to be useful. This question is examined by CHRNS-SI, an agent built on NIST's on-premises RChat LLM service for the NIST's Center for Neutron Research (NCNR), which hosts hundreds of guest researchers each year across 28 instruments. CHRNS-SI gives the model access to 20 tools through the Model Context Protocol, covering instrument schedules, raw data catalogs, experiment logsheets, the personnel directory, live helium inventory, retrieval over facility documentation, and the reductus reflectometry reduction service. Most of these tools are thin wrappers over application programming interfaces (APIs) that the facility developed in the past, and reductus was integrated with no changes to its code. This experience suggests that a facility's SI-readiness depends on mature, programmatically accessible data, metadata, and reduction infrastructure. Building on that infrastructure, the agent changes what users can do with it. Users can discover tools and options they did not know existed, and a single request can combine information from several services that previously had to be used one at a time. The same tools also form the basis for agentic workflows, which CHRNS-SI does not yet implement.",
+    "url": "https://arxiv.org/abs/2612.29481",
+    "added": "2026-12-21",
+    "topics": []
+  },
+  {
     "id": "2610.41885",
     "title": "How Much Can Tool Calls Reveal About You? Privacy Leakage from Tool-Call Traces",
     "authors": [
@@ -1063,6 +1990,22 @@
       "benchmark",
       "agents"
     ]
+  },
+  {
+    "id": "2612.17474",
+    "title": "Selective Tool-Context Calibration for MCP Agents",
+    "authors": [
+      "Toshiaki Sota",
+      "Mitsuhiro Nakayama",
+      "Takehiko Yamaguchi",
+      "Michiaki Tatsubori"
+    ],
+    "published": "2026-10-28",
+    "category": "cs.CL",
+    "summary": "Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fold (query-level lower confidence bound, nested leave-one-case-out). On extended MCPToolBench++ (685 tools; pools 32-256; eight local small LLMs), the verdict is asymmetric: the retriever configuration (dense, lexical, hybrid fusion, local-LLM query expansion), selectable by gold-tool recall without target-LLM generations, passes, while generation-based context-assembly calibration (retrieval depth K, description variant v) fails at every granularity, also post hoc under a uniformly re-authored corpus.",
+    "url": "https://arxiv.org/abs/2612.17474",
+    "added": "2026-12-14",
+    "topics": []
   },
   {
     "id": "2610.38924",
