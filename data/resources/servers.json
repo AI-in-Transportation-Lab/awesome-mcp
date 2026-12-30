@@ -196,6 +196,15 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "NeoMundi Measurement MCP",
+      "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+      "description": "Measure an existing model response from an MCP client and inspect the availability and provenance of its signals.",
+      "tags": [
+        "evaluation"
+      ],
+      "official": true
     }
   ]
 }
