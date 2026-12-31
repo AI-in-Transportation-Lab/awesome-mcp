@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Bitpont MCP",
+      "url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "description": "Hosted server for comparing lending rates and swap quotes across chains, with separate tools to prepare transactions and submit signed transactions",
+      "tags": [
+        "finance",
+        "defi"
+      ],
+      "official": true
     }
   ]
 }
