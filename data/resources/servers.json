@@ -196,6 +196,16 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "EazyReader",
+      "url": "https://github.com/Chiadok/eazyreader",
+      "description": "Hosted MCP server that displays Markdown in a reading view, creates reading links, and publishes expiring documents.",
+      "tags": [
+        "docs",
+        "productivity"
+      ],
+      "official": true
     }
   ]
 }
