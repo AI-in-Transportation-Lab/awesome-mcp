@@ -196,6 +196,17 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Leadsets MCP Server",
+      "url": "https://github.com/leadsets/leadsets-mcp",
+      "description": "Searches and enriches B2B people and company data and verifies work emails through a hosted MCP server.",
+      "tags": [
+        "sales",
+        "data",
+        "enrichment"
+      ],
+      "official": true
     }
   ]
 }
