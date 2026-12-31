@@ -1,9 +1,10 @@
 # Published papers
 
-565 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+567 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (14)
+## December 2026 (16)
 
+- [INTEGRACIÓN DE AGENTES DE INTELIGENCIA ARTIFICIAL Y PROTOCOLO MCP EN LA EVALUACIÓN CONTINUA UNIVERSITARIA: ARQUITECTURA TÉCNICA, GOBERNANZA CONTEXTUAL Y REQUISITOS DE SEGURIDAD](https://doi.org/10.5281/zenodo.25731952) · Difusiones
 - [АВТОМАТИЗОВАНИЙ МЕТОД ОЦІНЮВАННЯ ВІДПОВІДНОСТІ АРХІТЕКТУРИ MCP-СЕРВЕРІВ ПАТЕРНАМ І ПРАКТИКАМ ПРОЄКТУВАННЯ](https://doi.org/10.52058/2695-1592-2026-12(67)-581-591) · Věda a perspektivy
 - [AGORA: A ‘Wise Radio’ Framework for Agentic AI Governance and Orchestration of Radio Access, Enabling Spectral Democracy via LLM, MCP, and SDR Convergence](https://doi.org/10.3390/s0004750511) · Sensors
 - [A review of Model Context Protocol (MCP) and MCP servers in building AI Agents and Agentic systems: Taxonomies, integration strategies and challenges](https://doi.org/10.1016/j.csi.2026.104227) · Computer Standards & Interfaces
@@ -18,6 +19,7 @@
 - [mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol](https://doi.org/10.1093/bioadv/vbag365) · Bioinformatics Advances
 - [LLM-MCP-based ship behavior recognition method](https://doi.org/10.1117/12.3136972) · International Conference on Intelligent Traffic Systems and Smart City (ITSSC)
 - [“Multimodal information synthesis for AI-assisted agricultural field assessment using model context protocol”](https://doi.org/10.1016/j.atech.2026.102830) · Smart Agricultural Technology
+- [MCP-DES: Bridging Natural Language and Discrete-Event Simulation via Model Context Protocol](https://doi.org/10.1109/wsc70548.2026.11857793) · Winter Simulation Conference
 
 ## November 2026 (27)
 
@@ -55,7 +57,7 @@
 - [Development of MCP-Based Natural-Language Simulation System for Mine-Truck Dispatch Analysis](https://doi.org/10.32390/ksmer.2026.63.5.586) · Journal of the Korean Society of Mineral and Energy Resources Engineers
 - [An Intelligent Workflow for Two-Dimensional Magnetotelluric Inversion Using the Model Context Protocol](https://doi.org/10.32390/ksmer.2026.63.5.526) · Journal of the Korean Society of Mineral and Energy Resources Engineers
 - [MCP SDK의 일관성과 적합성 분석](https://doi.org/10.13089/jkiisc.2026.36.5.1763) · 정보보호학회논문지
-- [Prospects for transforming user experience in web interfaces with ai assistants based on the Model Context Protocol](https://doi.org/10.32743/unitech.2026.151.10.23574) · Universum Technical sciences
+- [Prospects for transforming user experience in web interfaces with ai assistants based on the model context protocol](https://doi.org/10.32743/unitech.2026.151.10.23574) · Universum Technical sciences
 - [Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents](https://doi.org/10.70777/si.v3i4.18910) · SuperIntelligence - Robotics - Safety & Alignment
 - [Exploiting the Model-Context Protocol for Earth Observation Data Access and Workflow Orchestration](https://doi.org/10.22323/1.523.0003) · International Symposium on Grids and Clouds (ISGC)
 - [Model Context Protocol (MCP) for AI Systems: A Survey of Architectures and Applications](https://doi.org/10.47191/etj/v11i10.10) · Engineering and Technology Journal
