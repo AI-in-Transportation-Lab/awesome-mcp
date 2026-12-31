@@ -1,5 +1,24 @@
 [
   {
+    "id": "W7254896065",
+    "title": "INTEGRACIÓN DE AGENTES DE INTELIGENCIA ARTIFICIAL Y PROTOCOLO MCP EN LA EVALUACIÓN CONTINUA UNIVERSITARIA: ARQUITECTURA TÉCNICA, GOBERNANZA CONTEXTUAL Y REQUISITOS DE SEGURIDAD",
+    "authors": [
+      "Fabio Damian Argañaraz Azua",
+      "Gabriela Ester Bejarano",
+      "Samara Nur Zamar",
+      "Mariano Sumbaino",
+      "Gino Angelo Grosso"
+    ],
+    "published": "2026-12-28",
+    "venue": "Difusiones",
+    "type": "article",
+    "url": "https://doi.org/10.5281/zenodo.25731952",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2026-12-31",
+    "topics": []
+  },
+  {
     "id": "W7254773538",
     "title": "АВТОМАТИЗОВАНИЙ МЕТОД ОЦІНЮВАННЯ ВІДПОВІДНОСТІ АРХІТЕКТУРИ MCP-СЕРВЕРІВ ПАТЕРНАМ І ПРАКТИКАМ ПРОЄКТУВАННЯ",
     "authors": [
@@ -247,6 +266,21 @@
     "topics": []
   },
   {
+    "id": "W7255091751",
+    "title": "MCP-DES: Bridging Natural Language and Discrete-Event Simulation via Model Context Protocol",
+    "authors": [
+      "Jason Liu"
+    ],
+    "published": "2026-12-01",
+    "venue": "Winter Simulation Conference",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/wsc70548.2026.11857793",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2026-12-31",
+    "topics": []
+  },
+  {
     "id": "W7241964070",
     "title": "Integración de MCP y LLM para consultas conversacionales en bases de datos empresariales",
     "authors": [
@@ -455,7 +489,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3847352.3848107",
     "openAccess": true,
-    "citedBy": 9,
+    "citedBy": 13,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -476,7 +510,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3830454.3846789",
     "openAccess": true,
-    "citedBy": 1,
+    "citedBy": 2,
     "added": "2026-12-21",
     "topics": [
       "security"
@@ -638,7 +672,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3830467",
     "openAccess": true,
-    "citedBy": 6,
+    "citedBy": 7,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -813,7 +847,7 @@
   },
   {
     "id": "W7225572114",
-    "title": "Prospects for transforming user experience in web interfaces with ai assistants based on the Model Context Protocol",
+    "title": "Prospects for transforming user experience in web interfaces with ai assistants based on the model context protocol",
     "authors": [
       "urii Poliantsev"
     ],
@@ -896,7 +930,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 57,
+    "citedBy": 58,
     "added": "2026-11-25",
     "topics": []
   },
@@ -976,7 +1010,7 @@
     "type": "article",
     "url": "https://doi.org/10.3390/s26206472",
     "openAccess": true,
-    "citedBy": 0,
+    "citedBy": 1,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1815,7 +1849,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3796519",
     "openAccess": true,
-    "citedBy": 1243,
+    "citedBy": 1251,
     "added": "2026-11-25",
     "topics": [
       "security"

@@ -1,5 +1,110 @@
 [
   {
+    "id": "2612.48057",
+    "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents",
+    "authors": [
+      "Viet-Cuong Huynh",
+      "Han Vu",
+      "Phat Nguyen",
+      "Tai Huynh"
+    ],
+    "published": "2026-12-30",
+    "category": "cs.SE",
+    "summary": "Organisations run several language models and agent harnesses against the same business systems and replace them often. Each agent receives the knowledge that governs decisions in its own form, so the same case may be decided differently depending on the agent. We propose a shared decision ontology that is written once. It describes a decision by a requirements diagram of the Decision Model and Notation (DMN) and states for every node whether an agent, a rule or a person decides it. Any agent reads the ontology and submits typed proposals through the Model Context Protocol; a deterministic core applies the rules, decides and records. Replacing the agent can then change a decision only through the nodes left to agents. We measure how interchangeable agents become in four studies: published runs of 17 models on SOPBench and of four models on tau^2-bench, replayed against rules that an agent drafted; four agents on 200 Apache Jira bugs; and three agents on 207 enterprise approvals. Where a rule covers the case, agents converge: policy violations fall from 3.4-38.7% to 0.6-1.7% across the 17 models, and agreement on Jira priorities rises from kappa = 0.27 to 0.82. Where no rule applies, agents are no safer, and they do not become more accurate. A core cannot repair what an agent misreports: on the approvals one agent still differs from the reference in 28.5% of the cases. Reading the ontology brings much of the gain, and an external gate with the same rules matches the core on error rates; the core adds a guarantee, a record and a replay that do not depend on the agent. The weak point is the shared knowledge: 31 of 296 agent-drafted packages that pass every automatic check are wrong.",
+    "url": "https://arxiv.org/abs/2612.48057",
+    "added": "2026-12-31",
+    "topics": []
+  },
+  {
+    "id": "2612.47277",
+    "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+    "authors": [
+      "Puyu Wang",
+      "Yishun Lu",
+      "Hang Dong",
+      "Donna Kurtz",
+      "David De Roure"
+    ],
+    "published": "2026-12-29",
+    "category": "cs.AI",
+    "summary": "Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities. The framework also supports interactive use through a conversational interface or through a Model Context Protocol (MCP) server that integrates with external agentic tools such as Claude Code, enabling interactive, human-in-the-loop ontology engineering. It also supports a non-interactive mode, allowing external applications to invoke its capabilities programmatically and integrate ontology engineering tasks into automated workflows. To validate the framework, we developed an automated end-to-end functional test suite covering 28 ontology engineering tasks, ranging from ontology matching and concept placement to change review and question answering, using a mixture of synthetic and small, widely used ontologies. The evaluation was conducted using a lightweight off-the-shelf model, Claude Haiku~5.5, and Semantic-Agent passes 132 runs out of 139. We also evaluated Semantic Agents on two ontology matching tracks of the Ontology Alignment Evaluation Initiative (OAEI) 2026. For the Anatomy track, it reaches an F1 of 0.955, against 0.951 (the best system of OAEI 2026). For the Digital Humanities track, the best setup reaches a mean F1 of 0.81 with off-the-shelf models, and a mean F1 of 0.80 with an open-weight model, over the eight test cases, against 0.61 for the best system of OAEI 2026. The source code of Semantic-Agent is at \\href{https://github.com/Semantic-Agent/Semantic-Agent}{the GitHub Repository}.",
+    "url": "https://arxiv.org/abs/2612.47277",
+    "added": "2026-12-31",
+    "topics": []
+  },
+  {
+    "id": "2612.46586",
+    "title": "Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem",
+    "authors": [
+      "Daniel Ogenrwot",
+      "Woojoong Kim",
+      "John Businge"
+    ],
+    "published": "2026-12-29",
+    "category": "cs.SE",
+    "summary": "The Model Context Protocol (MCP) connects applications built on large language models to external tools and data. Its 2026-07-28 revision shipped with v2 of the official Python and TypeScript SDKs. We mined 32,939 GitHub repositories for v2 adoption signals, v1 ceilings, and source-inferred protocol support. Existing TypeScript server entry points retain legacy behavior after an upgrade. Manual inspection confirmed that at least 8.6% of classifiable TypeScript v2 servers still served only the legacy protocol. Inspected Python ceilings were mostly reported compatibility repairs. At 30 days, the share with v2 adoption signals among repositories that added a ceiling was similar to that of controls matched on the renamed import and recent activity (32.1% versus 31.0%), higher than that of broadly selected v1 controls, and lower than that of matched controls after excluding same-day signals. Assessing protocol migration requires interpreting dependency versions alongside SDK serving policies and repository evidence.",
+    "url": "https://arxiv.org/abs/2612.46586",
+    "added": "2026-12-31",
+    "topics": []
+  },
+  {
+    "id": "2612.46434",
+    "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+    "authors": [
+      "Shiwu Zhao",
+      "Yeting Li",
+      "Xingchen Chen",
+      "Ze Jin",
+      "Guoqiang Zheng",
+      "Yuheng Xie",
+      "Yuling Liu",
+      "Qixu Liu"
+    ],
+    "published": "2026-12-29",
+    "category": "cs.CR",
+    "summary": "Model Context Protocol (MCP) connects AI agents to external systems, but vulnerabilities in otherwise trusted server code can expose sensitive operations to untrusted inputs. Detecting such flaws is challenging because inputs arrive through multiple MCP capabilities and server interfaces, while their paths to sensitive operations depend on each repository's implementation. We present MCP-TRIDENT, a repository-adaptive approach to detecting vulnerabilities in MCP servers. It identifies externally influenced inputs in MCP capabilities and server-facing interfaces, combines reusable CodeQL models with repository-specific query generation to recover candidate data flows, and assesses each flow against capability intent and security checks. We also construct MCP-RepoCVE, a benchmark of 129 disclosed CVEs organized into 114 vulnerable-patched version pairs. On this benchmark, MCP-TRIDENT achieves a best-observed recall of 91.47% and F1 score of 79.46%, while avoiding false positives on patched versions for up to 90 of the 129 CVEs. An ablation study shows that repository-adaptive query generation improves detection, and further analysis shows strong performance across diverse MCP entry points and code-flow complexities.",
+    "url": "https://arxiv.org/abs/2612.46434",
+    "added": "2026-12-31",
+    "topics": [
+      "security",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "2612.45578",
+    "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+    "authors": [
+      "Muxin Zhou",
+      "Lechen Zhang",
+      "Dezhen Song"
+    ],
+    "published": "2026-12-28",
+    "category": "cs.RO",
+    "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench",
+    "url": "https://arxiv.org/abs/2612.45578",
+    "added": "2026-12-31",
+    "topics": [
+      "benchmark",
+      "robotics"
+    ]
+  },
+  {
+    "id": "2612.44375",
+    "title": "Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials",
+    "authors": [
+      "Ko Fujimura"
+    ],
+    "published": "2026-12-28",
+    "category": "cs.CR",
+    "summary": "A human who delegates work to an autonomous agent must be able to grant, inspect, time-bound and unilaterally revoke its authority across every tool it may touch: Model Context Protocol (MCP) servers, web APIs, smart contracts. Where authorization is administered application by application, each keeps its own subject-role list and revocation path, so one delegation is administered repeatedly and a stale copy outlives the principal's intent. We present an architecture in which role membership is ownership of an independently issued, non-transferable token credential. A protected target declares only which token types satisfy each local role; enforcement stays local, and a shared ledger is the one authorization state every target reads. We instantiate it with a gateway that wraps unmodified MCP servers and keeps their credentials from the agent, a role service, a wallet-authenticated web API and conformant contracts. A principal issues its own agent's token and revokes it by burning it, which needs no cooperation from the agent. A token can also carry an expiry, after which every target denies it with no further transaction. We evaluate reuse across enforcement points and organizations, administration cost, latency, propagation, faults and attacks, and a real coding agent whose authority is revoked and expired mid-task. The gateway adds 1.5 ms median per call locally and 46 ms on a public testnet, a burn takes effect at the first admission whose read includes it, and no denied call reached an upstream server in any fault scenario or agent trial.",
+    "url": "https://arxiv.org/abs/2612.44375",
+    "added": "2026-12-31",
+    "topics": [
+      "security",
+      "networks"
+    ]
+  },
+  {
     "id": "2612.43034",
     "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
     "authors": [
