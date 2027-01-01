@@ -196,6 +196,17 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "MOTSELL VPS Catalog MCP",
+      "url": "https://github.com/motsell/vps-catalog-mcp",
+      "description": "Read-only Go stdio MCP server exposing find_vps_plans to filter public KVM NVMe VPS specs and 1/3/6/12-month pricing from catalog.json without an API key or location filter",
+      "tags": [
+        "cloud",
+        "infrastructure",
+        "vps"
+      ],
+      "official": true
     }
   ]
 }
