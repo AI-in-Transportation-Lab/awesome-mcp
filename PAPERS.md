@@ -1,9 +1,11 @@
 # Preprints
 
-758 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+760 arXiv preprints on the Model Context Protocol, newest first. Generated from [`data/papers.json`](data/papers.json) and refreshed daily; searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (54)
+## December 2026 (56)
 
+- [Arena-OM: Agent Harness for Ontology Matching Evaluation](https://arxiv.org/abs/2612.50420) · Zhangcheng Qiang
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.50113) · Samed Saka
 - [Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents](https://arxiv.org/abs/2612.48057) · Viet-Cuong Huynh, Han Vu, Phat Nguyen et al.
 - [Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277) · Puyu Wang, Yishun Lu, Hang Dong et al.
 - [Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem](https://arxiv.org/abs/2612.46586) · Daniel Ogenrwot, Woojoong Kim, John Businge

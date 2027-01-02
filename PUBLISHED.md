@@ -1,9 +1,19 @@
 # Published papers
 
-567 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
+575 journal and conference papers about the Model Context Protocol, found through [OpenAlex](https://openalex.org), newest first. Generated from [`data/published.json`](data/published.json); searchable on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/). Back to the [README](README.md).
 
-## December 2026 (16)
+## January 2027 (2)
 
+- [NIMO controller: a self-driving laboratory orchestrator based on the model context protocol](https://doi.org/10.1039/d6dd00769d) · Digital Discovery
+- [A Two-Stage Decoupled Evaluation Based on the Model Context Protocol: Tool Routing and Factual Knowledge Augmentation for Large Language Models](https://doi.org/10.32604/cmc.2026.090741) · Computers, Materials & Continua
+
+## December 2026 (21)
+
+- [A ZERO-TRUST, EVIDENCE-GROUNDED MODEL CONTEXT PROTOCOL FRAMEWORK FOR SECURE AI-ASSISTED INCIDENT DIAGNOSIS IN ENTERPRISE CLOUD SYSTEMS](https://doi.org/10.21474/ijar01/24762) · International Journal of Advanced Research
+- [Data Bites Back: Data-Plane Attacks and Defenses for MCP Tool Interactions](https://doi.org/10.57159/jcmm.5.6.261885) · Journal of Computers Mechanical and Management
+- [PACT: A Provenance-Aware Cybersecurity Proxy for Defending MCP/A2A Ecosystems Against Logic-Layer Prompt Injection](https://doi.org/10.67231/ae6y6614) · International Journal of Artificial Intelligence and Agent Systems
+- [HRG-MCP: A Hybrid Retrieval and Guarded Gateway for Context-Efficient and Secure Tool Access in the Model Context Protocol](https://openalex.org/W7255525234) · International Innovative Research Journal of Engineering and Technology
+- [MCP Tabanlı Yapay Zekâ Destekli Otomatik PLC Kod Üretimi ve Sanal Devreye Alma Eğitim Altyapısının Geliştirilmesi](https://openalex.org/W7255584119) · International Journal of Advanced Natural Sciences and Engineering Researches
 - [INTEGRACIÓN DE AGENTES DE INTELIGENCIA ARTIFICIAL Y PROTOCOLO MCP EN LA EVALUACIÓN CONTINUA UNIVERSITARIA: ARQUITECTURA TÉCNICA, GOBERNANZA CONTEXTUAL Y REQUISITOS DE SEGURIDAD](https://doi.org/10.5281/zenodo.25731952) · Difusiones
 - [АВТОМАТИЗОВАНИЙ МЕТОД ОЦІНЮВАННЯ ВІДПОВІДНОСТІ АРХІТЕКТУРИ MCP-СЕРВЕРІВ ПАТЕРНАМ І ПРАКТИКАМ ПРОЄКТУВАННЯ](https://doi.org/10.52058/2695-1592-2026-12(67)-581-591) · Věda a perspektivy
 - [AGORA: A ‘Wise Radio’ Framework for Agentic AI Governance and Orchestration of Radio Access, Enabling Spectral Democracy via LLM, MCP, and SDR Convergence](https://doi.org/10.3390/s0004750511) · Sensors
@@ -51,7 +61,7 @@
 - [An MCP-style modular multi-view RAG-fusion method for question answering over HAZOP reports](https://doi.org/10.1088/2631-8695/aebaee) · Engineering Research Express
 - [Industrial Model Context Protocol (I-MCP): LLM-enabled conversational robotics for next-generation manufacturing systems](https://doi.org/10.1016/j.jii.2026.101236) · Journal of Industrial Information Integration
 
-## October 2026 (44)
+## October 2026 (45)
 
 - [Evaluating Security and Reliability of Stateless Model Context Protocol Gateways](https://openalex.org/W7225034338) · Journal of Computer Science and Technology Studies
 - [Development of MCP-Based Natural-Language Simulation System for Mine-Truck Dispatch Analysis](https://doi.org/10.32390/ksmer.2026.63.5.586) · Journal of the Korean Society of Mineral and Energy Resources Engineers
@@ -97,6 +107,7 @@
 - [Automated FPGA Vulnerability Discovery with Reinforcement Learning and Model Context Protocol](https://doi.org/10.1109/cars70730.2026.11826959) · Cyber Awareness and Research Symposium (CARS)
 - [AER-MCP: Permission-Aware Semantic Retrieval for Secure Enterprise Agentic AI](https://doi.org/10.1109/cars70730.2026.11826751) · Cyber Awareness and Research Symposium (CARS)
 - [Learning Quantum Through Agents: A Model Context Protocol Server for Agent-Mediated Access to Real Quantum Hardware](https://doi.org/10.1109/iceta72242.2026.11839238) · International Conference on Emerging eLearning Technologies and Applications (ICETA)
+- [MCP-OutcomeMap: A Lifecycle Benchmark for Building MCP Servers from Natural-Language Requirements](https://doi.org/10.1109/ai2a72259.2026.11858722) · International Conference on Artificial Intelligence, Automation and Algorithms (AI2A)
 
 ## September 2026 (40)
 

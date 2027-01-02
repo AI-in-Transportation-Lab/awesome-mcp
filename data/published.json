@@ -1,5 +1,133 @@
 [
   {
+    "id": "W7161538517",
+    "title": "NIMO controller: a self-driving laboratory orchestrator based on the model context protocol",
+    "authors": [
+      "Naruki Yoshikawa",
+      "Ryo Tamura"
+    ],
+    "published": "2027-01-01",
+    "venue": "Digital Discovery",
+    "type": "article",
+    "url": "https://doi.org/10.1039/d6dd00769d",
+    "openAccess": true,
+    "citedBy": 6,
+    "added": "2027-01-02",
+    "topics": []
+  },
+  {
+    "id": "W7240075413",
+    "title": "A Two-Stage Decoupled Evaluation Based on the Model Context Protocol: Tool Routing and Factual Knowledge Augmentation for Large Language Models",
+    "authors": [
+      "Shuhan Lv",
+      "Yong Li",
+      "YuAng Chen",
+      "Fang Lin",
+      "Guantong Cheng"
+    ],
+    "published": "2027-01-01",
+    "venue": "Computers, Materials & Continua",
+    "type": "article",
+    "url": "https://doi.org/10.32604/cmc.2026.090741",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2027-01-02",
+    "topics": []
+  },
+  {
+    "id": "W7255266624",
+    "title": "A ZERO-TRUST, EVIDENCE-GROUNDED MODEL CONTEXT PROTOCOL FRAMEWORK FOR SECURE AI-ASSISTED INCIDENT DIAGNOSIS IN ENTERPRISE CLOUD SYSTEMS",
+    "authors": [
+      "Wasif Faruk Mukadam"
+    ],
+    "published": "2026-12-31",
+    "venue": "International Journal of Advanced Research",
+    "type": "article",
+    "url": "https://doi.org/10.21474/ijar01/24762",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2027-01-02",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "W7255400189",
+    "title": "Data Bites Back: Data-Plane Attacks and Defenses for MCP Tool Interactions",
+    "authors": [
+      "Vanshik Waghela",
+      "Nishtha Panchal",
+      "Shruti Mathur",
+      "Poonam Samir Jadhav"
+    ],
+    "published": "2026-12-31",
+    "venue": "Journal of Computers Mechanical and Management",
+    "type": "article",
+    "url": "https://doi.org/10.57159/jcmm.5.6.261885",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2027-01-02",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "W7255416670",
+    "title": "PACT: A Provenance-Aware Cybersecurity Proxy for Defending MCP/A2A Ecosystems Against Logic-Layer Prompt Injection",
+    "authors": [
+      "Harshad N. Deshpande"
+    ],
+    "published": "2026-12-31",
+    "venue": "International Journal of Artificial Intelligence and Agent Systems",
+    "type": "article",
+    "url": "https://doi.org/10.67231/ae6y6614",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2027-01-02",
+    "topics": [
+      "security",
+      "agents"
+    ]
+  },
+  {
+    "id": "W7255525234",
+    "title": "HRG-MCP: A Hybrid Retrieval and Guarded Gateway for Context-Efficient and Secure Tool Access in the Model Context Protocol",
+    "authors": [
+      "Syaku Uba Haruna",
+      "Wiwied Virgiyanti"
+    ],
+    "published": "2026-12-30",
+    "venue": "International Innovative Research Journal of Engineering and Technology",
+    "type": "article",
+    "url": "https://openalex.org/W7255525234",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2027-01-02",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": "W7255584119",
+    "title": "MCP Tabanlı Yapay Zekâ Destekli Otomatik PLC Kod Üretimi ve Sanal Devreye Alma Eğitim Altyapısının Geliştirilmesi",
+    "authors": [
+      "Halil İbrahim Şeker",
+      "Ahmet Fatih YAVUZ",
+      "Cihan ÖZDEMİR",
+      "Ramazan DEMİRCİ"
+    ],
+    "published": "2026-12-30",
+    "venue": "International Journal of Advanced Natural Sciences and Engineering Researches",
+    "type": "article",
+    "url": "https://openalex.org/W7255584119",
+    "openAccess": true,
+    "citedBy": 0,
+    "added": "2027-01-02",
+    "topics": [
+      "industrial"
+    ]
+  },
+  {
     "id": "W7254896065",
     "title": "INTEGRACIÓN DE AGENTES DE INTELIGENCIA ARTIFICIAL Y PROTOCOLO MCP EN LA EVALUACIÓN CONTINUA UNIVERSITARIA: ARQUITECTURA TÉCNICA, GOBERNANZA CONTEXTUAL Y REQUISITOS DE SEGURIDAD",
     "authors": [
@@ -489,7 +617,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3847352.3848107",
     "openAccess": true,
-    "citedBy": 13,
+    "citedBy": 14,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -872,7 +1000,7 @@
     "type": "article",
     "url": "https://doi.org/10.70777/si.v3i4.18910",
     "openAccess": true,
-    "citedBy": 57,
+    "citedBy": 58,
     "added": "2026-11-25",
     "topics": [
       "security"
@@ -930,7 +1058,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3858625",
     "openAccess": true,
-    "citedBy": 58,
+    "citedBy": 64,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1194,7 +1322,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1145/3822455.3830317",
     "openAccess": true,
-    "citedBy": 3,
+    "citedBy": 4,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1359,7 +1487,7 @@
     "type": "conference-paper",
     "url": "https://doi.org/10.1109/icoco71370.2026.11792702",
     "openAccess": false,
-    "citedBy": 0,
+    "citedBy": 1,
     "added": "2026-11-25",
     "topics": [
       "benchmark"
@@ -1588,6 +1716,24 @@
     "topics": []
   },
   {
+    "id": "W7255038062",
+    "title": "MCP-OutcomeMap: A Lifecycle Benchmark for Building MCP Servers from Natural-Language Requirements",
+    "authors": [
+      "Bowei Xia",
+      "Kexin Li"
+    ],
+    "published": "2026-10-01",
+    "venue": "International Conference on Artificial Intelligence, Automation and Algorithms (AI2A)",
+    "type": "conference-paper",
+    "url": "https://doi.org/10.1109/ai2a72259.2026.11858722",
+    "openAccess": false,
+    "citedBy": 0,
+    "added": "2027-01-02",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
     "id": "W7134266029",
     "title": "Real Faults in Model Context Protocol (MCP) Software: a Comprehensive Taxonomy",
     "authors": [
@@ -1600,7 +1746,7 @@
     "type": "article",
     "url": "https://doi.org/10.1145/3850159",
     "openAccess": true,
-    "citedBy": 17,
+    "citedBy": 20,
     "added": "2026-11-25",
     "topics": []
   },
@@ -1696,7 +1842,7 @@
     "type": "article",
     "url": "https://doi.org/10.64388/irev10i3-1723420",
     "openAccess": true,
-    "citedBy": 0,
+    "citedBy": 1,
     "added": "2026-11-25",
     "topics": [
       "security"

@@ -25,7 +25,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open p
 
 Everything below is searchable on the **[website](https://ai-in-transportation-lab.github.io/awesome-mcp/)**, and papers are refreshed from arXiv every day.
 
-**758** preprints · **567** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
+**760** preprints · **575** published papers · **251** survey references · **22** servers · **10** clients · **15** SDKs and frameworks
 
 <details>
 <summary><b>Contents</b></summary>
@@ -51,10 +51,12 @@ Everything below is searchable on the **[website](https://ai-in-transportation-l
 
 ## Latest preprints
 
-New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 758 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+New arXiv papers about the Model Context Protocol, newest first. The scope is computer science and electrical engineering papers that name the protocol in the title or abstract. The full list of 760 preprints, grouped by month, is in **[PAPERS.md](PAPERS.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Authors |
 | --- | --- | --- |
+| 2026-12-31 | [Arena-OM: Agent Harness for Ontology Matching Evaluation](https://arxiv.org/abs/2612.50420) | Zhangcheng Qiang |
+| 2026-12-31 | [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.50113) | Samed Saka |
 | 2026-12-30 | [Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents](https://arxiv.org/abs/2612.48057) | Viet-Cuong Huynh, Han Vu, Phat Nguyen et al. |
 | 2026-12-29 | [Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277) | Puyu Wang, Yishun Lu, Hang Dong et al. |
 | 2026-12-29 | [Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem](https://arxiv.org/abs/2612.46586) | Daniel Ogenrwot, Woojoong Kim, John Businge |
@@ -73,27 +75,25 @@ New arXiv papers about the Model Context Protocol, newest first. The scope is co
 | 2026-12-18 | [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927) | Dani Termaat, Marios Avgeris, Chrysa Papagianni |
 | 2026-12-17 | [Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy](https://arxiv.org/abs/2612.29724) | Madhulatha Mandarapu, Sandeep Kunkunuru |
 | 2026-12-17 | [CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents](https://arxiv.org/abs/2612.28569) | Xu Zheng, FeiYu Wu, YiMing Dai et al. |
-| 2026-12-17 | [AXN: an agent interconnection and exchange network architecture](https://arxiv.org/abs/2612.28070) | Zihao Shao, Zhengjie Sun, Juanjuan Chen et al. |
-| 2026-12-15 | [AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](https://arxiv.org/abs/2612.25601) | Saloni Garg, Amit Sagtani |
 
-<sub>Last updated 2026-12-31.</sub>
+<sub>Last updated 2027-01-02.</sub>
 
 ## Latest published papers
 
-Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 567 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
+Journal and conference papers found through [OpenAlex](https://openalex.org), newest first. All 575 are in **[PUBLISHED.md](PUBLISHED.md)** and on the [website](https://ai-in-transportation-lab.github.io/awesome-mcp/).
 
 | Date | Title | Venue |
 | --- | --- | --- |
+| 2027-01-01 | [NIMO controller: a self-driving laboratory orchestrator based on the model context protocol](https://doi.org/10.1039/d6dd00769d) | Digital Discovery |
+| 2027-01-01 | [A Two-Stage Decoupled Evaluation Based on the Model Context Protocol: Tool Routing and Factual Knowledge Augmentation for Large Language Models](https://doi.org/10.32604/cmc.2026.090741) | Computers, Materials & Continua |
+| 2026-12-31 | [A ZERO-TRUST, EVIDENCE-GROUNDED MODEL CONTEXT PROTOCOL FRAMEWORK FOR SECURE AI-ASSISTED INCIDENT DIAGNOSIS IN ENTERPRISE CLOUD SYSTEMS](https://doi.org/10.21474/ijar01/24762) | International Journal of Advanced Research |
+| 2026-12-31 | [Data Bites Back: Data-Plane Attacks and Defenses for MCP Tool Interactions](https://doi.org/10.57159/jcmm.5.6.261885) | Journal of Computers Mechanical and Management |
+| 2026-12-31 | [PACT: A Provenance-Aware Cybersecurity Proxy for Defending MCP/A2A Ecosystems Against Logic-Layer Prompt Injection](https://doi.org/10.67231/ae6y6614) | International Journal of Artificial Intelligence and Agent Systems |
+| 2026-12-30 | [HRG-MCP: A Hybrid Retrieval and Guarded Gateway for Context-Efficient and Secure Tool Access in the Model Context Protocol](https://openalex.org/W7255525234) | International Innovative Research Journal of Engineering and Technology |
+| 2026-12-30 | [MCP Tabanlı Yapay Zekâ Destekli Otomatik PLC Kod Üretimi ve Sanal Devreye Alma Eğitim Altyapısının Geliştirilmesi](https://openalex.org/W7255584119) | International Journal of Advanced Natural Sciences and Engineering Researches |
 | 2026-12-28 | [INTEGRACIÓN DE AGENTES DE INTELIGENCIA ARTIFICIAL Y PROTOCOLO MCP EN LA EVALUACIÓN CONTINUA UNIVERSITARIA: ARQUITECTURA TÉCNICA, GOBERNANZA CONTEXTUAL Y REQUISITOS DE SEGURIDAD](https://doi.org/10.5281/zenodo.25731952) | Difusiones |
 | 2026-12-27 | [АВТОМАТИЗОВАНИЙ МЕТОД ОЦІНЮВАННЯ ВІДПОВІДНОСТІ АРХІТЕКТУРИ MCP-СЕРВЕРІВ ПАТЕРНАМ І ПРАКТИКАМ ПРОЄКТУВАННЯ](https://doi.org/10.52058/2695-1592-2026-12(67)-581-591) | Věda a perspektivy |
 | 2026-12-23 | [AGORA: A ‘Wise Radio’ Framework for Agentic AI Governance and Orchestration of Radio Access, Enabling Spectral Democracy via LLM, MCP, and SDR Convergence](https://doi.org/10.3390/s0004750511) | Sensors |
-| 2026-12-18 | [A review of Model Context Protocol (MCP) and MCP servers in building AI Agents and Agentic systems: Taxonomies, integration strategies and challenges](https://doi.org/10.1016/j.csi.2026.104227) | Computer Standards & Interfaces |
-| 2026-12-16 | [MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers](https://doi.org/10.1016/j.cose.2026.105283) | Computers & Security |
-| 2026-12-16 | [STLF-MCP: a model context protocol server for short-term electrical load forecasting](https://doi.org/10.1016/j.softx.2026.103353) | SoftwareX |
-| 2026-12-15 | [Análisis empírico de la adopción del Model Context Protocol (MCP) en el ecosistema de desarrollo de software: Un estudio basado en repositorios públicos de GitHub](https://doi.org/10.22305/ict-unpa.v18.n3.1355) | Informes Científicos - Técnicos UNPA |
-| 2026-12-15 | [Análisis estático comparativo de servidores Model Context Protocol orientados a bases de datos e implementados en Java](https://doi.org/10.22305/ict-unpa.v18.n3.1362) | Informes Científicos - Técnicos UNPA |
-| 2026-12-11 | [An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs](https://doi.org/10.48084/etasr.21077) | Engineering, Technology & Applied Science Research |
-| 2026-12-11 | [A Security Middleware as a Modular Tool and MCP Server for Detecting Image-Scaling Attacks in Agentic Multimodal AI](https://doi.org/10.3390/engproc2026169021) | Summer School on Artificial Intelligence in Cybersecurity |
 
 ## Survey references
 
