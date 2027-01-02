@@ -68,6 +68,15 @@
       "tags": [
         "list"
       ]
+    },
+    {
+      "name": "PlugMCP",
+      "url": "https://plugmcp.ai",
+      "description": "Directory of MCP servers and agent skills, with a directory MCP server that lets an agent search, compare, and get install configs.",
+      "tags": [
+        "registry"
+      ],
+      "official": false
     }
   ]
 }

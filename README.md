@@ -266,6 +266,7 @@ Where to find more servers and clients
 | [awesome-mcp-servers (wong2)](https://github.com/wong2/awesome-mcp-servers) | Curated list of MCP servers | `list` |
 | [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) | Collection of MCP clients | `list` |
 | [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | Collection of remote MCP servers | `list` |
+| [PlugMCP](https://plugmcp.ai) | Directory of MCP servers and agent skills, with a directory MCP server that lets an agent search, compare, and get install configs. | `registry` |
 
 ## Benchmark and reference server
 
