@@ -196,6 +196,18 @@
       "tags": [
         "payments"
       ]
+    },
+    {
+      "name": "Shelf Travel",
+      "url": "https://github.com/CYSCYS14/seoulshelf-mcp",
+      "description": "Hosted read-only MCP server with day-by-day trip plans for Korea and 21 other countries, estimated travel times and costs, duty-free rules and booking links; free, no account or key, 7 tools",
+      "tags": [
+        "travel",
+        "transportation",
+        "itinerary",
+        "remote"
+      ],
+      "official": true
     }
   ]
 }
